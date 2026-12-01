@@ -764,4 +764,98 @@ Deepak's cautions:
 - [ ] Add the page on why this opportunity and the high-level solution
 - [ ] Prepare the skit and decide who presents on Sunday
 `,
+
+  "2026-11-30": `
+# Week 2 Kickoff: Restaurant Discovery and the Week 1 Retro
+
+> **Objective:** open the week 2 case study on restaurant discovery, look back honestly at how week 1 went, and fix how the team runs its sessions.
+
+> **Deliverable:** one restaurant visit per person to find pain points, a chosen city tier and user segment, a time-boxed session plan from Sohan, and presentation work starting Thursday.
+
+## Key learnings
+
+1. **Same playbook as week 1: dissect the problem statement word by word before touching a solution.** The team read the case study together on a shared screen and highlighted the terms to unpack.
+2. **Narrow the scope before designing.** Pick one city tier (Tier 1 or Tier 2) and one user segment (for example college students or IT professionals), then design one end-to-end flow.
+3. **Structure would have saved week 1.** With no weekly plan, sessions ran to 2–3 AM and the presentation turned into a 3–4 AM Friday crunch.
+4. **A group becomes a team in two steps:** understand each other's strengths, then work together toward one shared goal.
+5. **Great teams put the shared goal ahead of individual glory.** Deepak's cricket example: Dhoni letting Kohli finish his century.
+6. **Don't wait to feel ready.** AJ's advice was to keep learning and keep applying from day one; jobs come as a by-product of the learning.
+
+## How the team will work this week
+
+- **Start at 8:30 PM.** Most members agreed; Sarin and Himanshi will join late
+- **Hard stop for work at 1:00–1:30 AM.** Social chat after that is optional
+- **A Scrum-style plan for each session** (Sohan): timed objectives, voting rounds and a defined outcome per session
+- **Rotate roles weekly** (research, design and so on) so everyone has covered each one by week 5–6 — proposed, not yet fixed
+- **Start the presentation on Thursday**, not Friday night
+
+## The case study: restaurant discovery
+
+- **Fieldwork:** each person visits one restaurant and notes the pain points
+- **Scope:** one city tier and one user segment, then an end-to-end flow
+
+### Terms flagged in the read-through
+
+| Term | What it means |
+|---|---|
+| **QSR** (Quick Service Restaurant) | McDonald's, Burger King, KFC, Subway. Assembly-line model with minimal waiting |
+| **Casual dining** | Sit-down restaurants where the experience matters |
+| **Ticket machine ordering** | No waiters; food comes on a conveyor belt; minimal human contact |
+| **Open tab** | A company-sponsored tab at a restaurant. New to most of the group |
+| **WhatsApp ordering** | Scan a QR code, send "Hi" and the full menu opens. Seen in Pune restaurants |
+
+### Pain points named in the case study
+
+- Having to call waiters over manually
+- OTP-based login getting in the way of ordering
+- Cluttered menus, either a PDF or a messy web page
+
+## Week 1 retro
+
+### What worked
+
+- **The presentation drew no negative feedback.** The team credited Deepak's direction: text-light slides with clear keywords
+- **Keerthi and Sarin led the group without being asked**, and Deepak called them out for it
+- **The collaboration itself stood out:** empathy and cohesion came naturally even though everyone was new to each other
+- Several members said the group's energy kept them engaged on days they felt out of their depth
+
+### What to improve
+
+- **No weekly plan**, so sessions were vague and ran late
+- **Set the plan at the start of the week** and work against it (Osho)
+- **Long nights have a cost at home.** Several members talked about the gap between the hours they expected and the hours the week actually took
+- **Comfort with the tools varies.** Some members still find the tech side hard going and committed to engaging more
+- **Structure versus open exploration:** Sohan's consultant instinct is to define point A, point B and the outcome; he said he now sees value in the more fluid approach
+
+### Sohan's reflections
+
+- Built a LinkedIn habit: about 12 posts in 7 days on varied topics. Posting forces deep study of a topic before publishing, and it has started conversations well beyond consulting
+- GitHub and AI terminals still feel daunting; Anil walked him through the login basics
+
+## AJ: life after the program
+
+- He never felt "market ready" and kept learning every day until opportunities started coming to him; his current job came through LinkedIn
+- He was turned down in the final rounds by several companies and says that built his resilience
+- **Three changes he noticed in himself:**
+  1. He learned to guard and value his time
+  2. Gratitude and empathy, which he called a "package deal"
+  3. Much more confidence in his own skills
+- **His advice:** apply continuously from day one, don't wait to feel ready, and focus on learning
+- AI readiness will feel more real once the program is finished, plus a week or two
+
+## Deepak: from a group to a team
+
+- **Week 1 was a group; from week 2 the goal is a team**
+- Everyone has a distinct strength, and Deepak will help surface them. His example: Anil on the backend and technical side, building and pushing PRs
+- **1-on-1s this week go deeper:** career planning for the next two years, including childhood context
+- **His promise:** about two months of consistent effort brings a confidence shift the people around you will notice; six to seven months can make Google-level roles possible
+- He will share an 8-minute video on how learning actually works
+
+## Next steps
+
+- [ ] **Build the Scrum plan with time-boxed objectives for daily sessions** (Sohan), with voting rounds, defined outcomes and the 1:00–1:30 AM cutoff
+- [ ] **Visit one restaurant each this week** and note the pain points for the problem statement
+- [ ] **Start the presentation by Thursday**
+- [ ] **Share the 8-minute learning video** (Deepak)
+`,
 };

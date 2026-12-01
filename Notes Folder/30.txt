@@ -1,0 +1,82 @@
+### Session Logistics and Time Management
+
+- Consensus to shift daily start time to 8:30 PM (most members okay; Sarin and Himanshi joining late)
+- Hard cutoff set at 1:00–1:30 AM for actual work; social chat after that is optional
+- Sohan to build a Scrum plan with timed objectives, voting rounds, and defined outcomes per session
+- Proposal to rotate roles (research, design, etc.) weekly so everyone covers each aspect by week 5–6
+- Presentation creation to start Thursday to avoid another 3–4 AM Friday crunch
+
+### Case Study Kickoff: Restaurant Discovery
+
+- Case study requires visiting one restaurant per person to identify pain points
+- Scope: pick one city tier (Tier 1 or Tier 2, e.g. Bangalore, Mumbai) and one user segment (college students, IT professionals, etc.), then design an end-to-end flow
+- Group read-through with shared screen; key terms highlighted for dissection (same approach as last week)
+- Notable terms flagged:
+  - QSR (Quick Service Restaurant): McDonald’s, Burger King, KFC, Subway; assembly-line model, minimal wait
+  - Casual dining: sit-down, experience-oriented
+  - Ticket machine ordering: no waiters, conveyor-belt delivery, minimal human interaction
+  - Open tab: company-sponsored tab at a restaurant; new concept for most of the group
+  - WhatsApp ordering: scan QR, send “Hi,” full catalog opens; seen in Pune restaurants
+- Pain points in the case study: calling waiters manually, OTP-based login friction, cluttered menus (PDF or messy web page)
+- Follow last week’s playbook: dissect problem statement word by word before touching solutions
+
+### Week 1 Retro: What Worked
+
+- Presentation received no negative feedback; credited to Deepak’s direction (text-light slides, clear keywords)
+- Keerthi and Sarin led the group voluntarily in week 1; Deepak gave them a specific callout
+- Group collaboration was a standout: empathy and cohesion felt natural despite everyone being new
+- Himanshi: group energy pulled her back in even when she felt out of place
+- Keerthi: didn’t feel the usual introvert barriers; quietly catching up on news/X to close GK gaps
+- Abhinav: first week was chaos (new office, new skills, managing family expectations on hours)
+- Osho: less time with his kid was the hardest personal cost; Deepak reframed it as investing in family’s future
+
+### Week 1 Retro: What to Improve
+
+- Lack of a structured weekly plan led to ambiguous, late-running sessions (2–3 AM common)
+- Osho: would have preferred a plan set at the start of the week and worked against it
+- Abhinav: wife expected 9–11 PM; reality was 9 PM–2/3 AM; managing social circle’s perception was hard
+- Himanshi: felt out of place with tools and tech; not enjoying it at points, but committed to more engagement
+- Sohan: struggled with unstructured approach (consultant instinct is to define point A → B → outcome); now sees value in fluid thinking
+
+### Sohan’s Personal Reflections
+
+- LinkedIn posting habit formed: ~12 posts in 7 days across varied topics
+  - Key insight: posting forces deep study of each topic before publishing
+  - Opened conversations across domains beyond consulting peers
+- GitHub and AI terminals remain a fear; Anil walked him through login basics
+- Noted that his humor/one-liner style can be misread in new groups; felt accepted here without judgment
+
+### AJ’s Reflections: Life After the Program
+
+- Never felt “market ready”; kept learning daily until opportunities came inbound (current job via LinkedIn)
+- Rejected by 8 companies, all in final rounds; built resilience through that process
+- 3 personal changes post-program:
+  - Learned to guard and value his time
+  - Developed gratitude and empathy (called it a “package deal”)
+  - Confidence in his own skills went from low to ~90% resolved
+- Advice to the group: apply continuously from 0%, don’t wait to feel ready; focus on learning, jobs come as a byproduct
+- Finishing the program + 1–2 weeks after will make AI readiness feel more real
+
+### Deepak’s Framing: Team vs. Group
+
+- Week 1 = group; goal for week 2+ = become a team
+- Each member has a distinct strength; Deepak knows them and will surface them
+  - Anil: backend/technical, building and pushing PRs
+- Cricket analogy: Dhoni let Kohli finish his century; great teams subordinate individual glory to collective vision
+- Two steps to becoming a team:
+  1. Understand peers’ strengths
+  2. Work cohesively toward a shared goal
+- Deepak to share an 8-minute video on how learning actually works
+- 1-on-1s this week will go deeper: career planning for the next 2 years, including childhood context
+- Promise on record: consistent effort for 6–7 months → Google-level roles possible; 2 months → visible confidence shift noticed by people around you
+
+### Next Steps
+
+- **Build a Scrum plan with time-boxed objectives for daily sessions** (Sohan)
+  - Include voting rounds and defined outcomes; target cutoff of 1:00–1:30 AM for work.
+- **Start case study restaurant visits this week**
+  - One restaurant per person; identify pain points to feed into the group's problem statement.
+- **Begin presentation creation by Thursday**
+  - Avoids the 3–4 AM Friday crunch that hit the group last week.
+- **Share the 8-minute learning video with the group** (Deepak)
+  - Came up organically in his feed; intended to answer questions about how learning works.
