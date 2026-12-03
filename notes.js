@@ -1128,4 +1128,220 @@ The restaurant visit as a system, in eleven stages:
 - [ ] **Homework: find opportunity spaces across the restaurant ecosystem** — end to end, not just ordering; look for value that exists but is underserved
 - [ ] **Be more active on WhatsApp and in sessions.** The agent tracks activity daily; low engagement over the next week brings individual flags from Deepak or Aprameya
 `,
+
+  "2026-12-03": `
+# Choosing the Opportunity: From Decision Intelligence to One Problem
+
+> **Objective:** converge discovery. Pick one opportunity space, one restaurant category and one user-level problem, so that solution design can start tomorrow.
+
+> **Deliverable:** everyone brings **one solution idea** to the 4 December call. **4 December:** pick the solution, write the user journey, design and prototype. **5 December:** PRD, structured solution document and presentation. This week's submission is a **design-heavy, built solution** (Claude Code or Codex); no pricing section is needed.
+
+## Key learnings
+
+1. **Clubbing opportunities is a bet on what moves the business metric.** Aprameya's rule: if one opportunity alone will move the metric, pick it alone. If it won't, bring back sub-opportunities from the same category and bet on them together.
+2. **Narrow, then check what is connected.** Sarin challenged the team for re-combining pain points after diverging. Deepak: both routes are valid. The team stepped back once to see what is interconnected, then cut what is not needed now.
+3. **Users give you observations; going deeper is your job.** A diner may say "technology isn't important", but a pub with 1,000 people and room to serve 250 on a Friday night cannot run without it.
+4. **Zoom out on every problem.** Trace how one small failure reaches the guest, the waiter, the kitchen, the owner and the tech vendor. The pattern that keeps repeating is your opportunity; that is how "decision intelligence" got its name.
+5. **Rank problems by frequency first.** Then the cognitive or emotional burden, then the influence on the purchase, then whether an alternative already exists.
+6. **Separate the observed behaviour from the human problem.** Observed: too many choices. Underneath: the guest cannot predict what will satisfy them before committing money to it.
+7. **The opportunity is decision confidence.** To raise confidence you reduce cognitive overload, not the number of options.
+
+## Reading the research scores
+
+Anil's document scores ten opportunity spaces from the primary research, weighted on evidence (how often it came up), pain, paying market and tailwind.
+
+- **Sarin's question:** the document opens with "food first, technology second", yet the top opportunity is "give guests visibility and control after the order". Isn't that a contradiction, and why is food not an opportunity space?
+- **Anil:** the opening list is the most striking findings in the order the questions were asked, not a ranking. The scored table is the ranking
+- Anil then consolidated the ten into three, using labels Aprameya had suggested (decision intelligence, collective ordering, adaptive hospitality, demand orchestration, menu intelligence, service allocation):
+
+| Consolidated space | Built from | Note |
+|---|---|---|
+| **Hospitality across the entry-to-exit journey** | Spaces 1, 3, 6, 7, 8, 10 | Combined score 92, the highest |
+| **Menu decision intelligence** | Spaces 2 and 5 | |
+| **Collective ordering and coordination** | The rest | |
+
+- **Abhinav and Keerthi:** menu intelligence and visibility after ordering both sit inside decision intelligence. A guest who knows a dish takes 10 minutes waits without anxiety
+- **Sonam:** decision intelligence does not leave ordering out. Guests with a QR menu still ask the waiter what is most reordered and whether it is spicy. An estimated time shown while ordering makes the decision better too
+
+## The debate: should opportunity spaces be clubbed?
+
+**Sarin's position**
+
+- After diverging to find every pain point, the team should converge on **one** that truly hurts, and put its whole attention there
+- Combining ten into three reverses that, and a combined score should not decide the choice
+- A single problem ships faster and gets customer feedback sooner; adjacent problems carry thin evidence
+
+**Deepak's answer**
+
+- Both are right. The team looked wide, went deep, and found that restaurant problems are interconnected: solve the menu and you touch the kitchen POS
+- Clubbing here is one step back to see those links. The team will still go forward with one, and exclude what does not belong (for example "simple tools for small teams")
+- A PRD has to stand on its own for a reader who was not on the calls. "Visibility after ordering" must say visible **to whom, where and how**. Last week's PRDs lost marks for missing pieces that only made sense on the call
+- **In the real world:** for an MVP, know what else lies in the space, because an investor will ask why the same product is not solving four connected things. In a large company a PM must club, because only large markets get funded
+
+**Aprameya's answer: business outcome and product outcome**
+
+- A business outcome (say, revenue) moves only when a product change shifts user behaviour
+- **If picking point one alone moves the business metric, do it.** That is the bet
+- If it will not, add sub-opportunities from the same category, including ones cut during prioritisation
+- These are not adjacent problems; they belong to the same category as the validated bet
+
+Deepak offered to continue with Sarin on a separate call so the group could move on, and then ran the rest of the session **Sarin's way**: category first, then narrowing step by step.
+
+## How mentors spot the pattern
+
+Anil asked how to get there unaided: nobody used the words "decision intelligence" until Aprameya did, and the team then mapped its findings onto them.
+
+- **Repetition.** Aprameya has solved roughly 250–300 problem statements across 6–8 categories. Deepak: it is buildable in about 25 cases, not 250
+- **Zoom out and make the connections.** One failed QR order hurts the tech partner, the restaurant, the guest's feedback, the waiter and eventually the owner
+- **Mentors come prepared.** Deepak spends 20–25 minutes on the problem with Claude before each call. The brain supplies the patterns; the AI turns them into a name. He and Aprameya reached the same phrase because they asked similar questions
+- Aprameya will share two Claude skills that question your document until you and Claude agree: one for solution and interaction-design specs, one for product documents
+
+### Ambiguity is normal
+
+Deepak, to those who were quiet: a conclusion that changes fifteen minutes later is what real problem-finding looks like, and founders live with it daily for years. If you feel lost, say so in the group or privately.
+
+## Category: casual dining
+
+| Attribute | Decision |
+|---|---|
+| **Category** | Casual dining, 49% of the market by size |
+| **Spend** | About ₹500–1,000 per person |
+| **Example** | Dhaba 1947, Bangalore |
+| **Alcohol** | Included. One more workflow, not a different product |
+| **Capacity** | About 200 guests, roughly 40 tables |
+
+- **Why alcohol matters:** behaviour changes. A family restaurant at 10:30 PM is predictable and wraps up in an hour. Where alcohol is served, a failed QR code can turn into a security problem, which the owner will weigh when buying
+- **Sonam:** excluding alcohol limits scale. **Abhinav:** resto bars in Pune and Mumbai are casual dining with liquor, and families go there, often to a separate family section. Deepak: the data supports it, so don't limit
+- **Why 200 and not 50–75:** a restaurant needs volume before it adopts a tech system. Write the reason into the PRD
+- **Aprameya:** these products price per seat, among other factors such as QR scans. **Deepak:** every installation is customised per restaurant (Petpooja-type software); there is no one-size-fits-all
+
+## Opportunity spaces within casual dining
+
+1. **Order management:** the right order to the right table when the room is full
+2. **Decision intelligence:** helping guests order what is more to their liking, a little faster, with the taste they expect
+3. **Staff behaviour** (what the team called hospitality): not feeling left out in a crowd
+4. **Decision fatigue:** nobody at the table knows what to eat
+
+- "A better-looking menu" is a **solution** inside space 2, not a space of its own
+- **Sonam:** the brief says we are not asked to build a prettier QR menu. Deepak: that constrains the solution space. In the problem space anything can be examined, and the answer may be to remove the menu altogether
+- An opportunity space should cover several problems and make sense for **business, product and systems**
+- **Chosen: decision intelligence**
+
+### Objective
+
+> Help different users, individuals and groups, make decisions by solving coordination for them.
+
+### Why people come to casual dining
+
+In luxury dining the core intent is recognition and exclusivity. In casual dining the team listed:
+
+- Speed and accuracy
+- Convenience, and quick food at a reasonable price
+- Inclusive, shared time: groups with different needs, social interaction, shared ambience
+- Food and taste
+- Familiarity and status: Deepak's father visits the same old Bangalore restaurant every year and has known the owner for about 40 years
+- Occasions such as birthdays
+
+**Takeaway:** even in casual dining people come for an experience, not only food. That is what separates it from QSR.
+
+## Narrowing inside decision intelligence
+
+What could "decision" cover, end to end?
+
+| Sub-opportunity | What it means |
+|---|---|
+| **Faster decisions** | Less time deciding what to order, less anxious waiting |
+| **Customer confidence** | The guest understands the menu; fixes information asymmetry |
+| **Group ordering** | Many people, many preferences, reaching consensus |
+| **Payment** | Who pays and how to split |
+| **Staff intelligence** | Waiters serve many tables and may not grasp what a guest wants; resource allocation, crowd and waitlist management |
+| **Kitchen decisions** | What the chef prepares, and in what quantity |
+| **Information loss at peak hour** | 200 seated, 50 waiting, the same staff: information drops at every handoff. Coordination belongs here |
+| **Inventory** | With enough data, prepare to demand and cut wastage (Sarin) |
+
+- **Sarin:** peak-hour data is the easiest thing to sell to a business, though he flagged it as personal bias
+- **Abhinav:** staff intelligence, because trained staff can handle coordination, information loss and payment
+- **Captains** already hold the menu knowledge in many restaurants (Abhinav). Deepak: write everything down first, eliminate later
+- You can build for the busy hour alone; you need not build for the whole day
+
+### Ideas raised (parked as solutions)
+
+Deepak stopped the group more than once: these are solutions, and the team was still in the problem space.
+
+- **Food passport:** a personal food database, as fitness apps keep your macros, shared with any restaurant in one tap so the menu reorders itself for the table (Deepak)
+- **Random pick or swipe:** Netflix's "play something" idea applied to food; swipe left and right on dishes (Anil)
+- **Heat or infrared sensors** that count people without cameras, to predict peak hours and table occupancy; already a business abroad, where photographing guests is a legal risk (Sarin)
+- **Batch pricing:** like Bar Stock Exchange, discount the next orders of a dish the kitchen is already cooking in volume (Abhinav)
+- **Order status and ETA,** Swiggy-style, from the average time per dish and visible to guest and kitchen (Sonam, Keerthi)
+- **Visit history:** suggestions from past orders, group size and budget, with no form to fill (Abhinav). Objection: next time the group is different
+- **Near-expiry discounts,** as supermarkets do with marinated meat (Anil). Risk: the restaurant's reputation
+- **Sarin's caution:** collecting preferences is the friction point. A hungry guest will not fill in a form
+
+## The user-level problems
+
+Sarin pulled the group back: the question is where guests find it hard to decide, because that is what the data supports.
+
+1. **Too many choices:** browsing 100 items causes fatigue
+2. **Not knowing if the taste will match**
+3. **Playing it safe:** ordering the familiar dish to avoid wasting money
+4. **No clarity** on portion size, quantity, ingredients or calories
+5. **Group decisions:** suppressing your own choice, or everyone saying "I'm fine with anything"
+6. **Mood** changes what you want
+
+**Chosen (proposed by Sarin, backed by Deepak and Keerthi):**
+
+> Uncertainty about what I, or my group, will enjoy from this menu.
+
+It is frequent, the burden is high, it weighs heavily on the purchase, and it is unmet. Get it right and the guest trusts the restaurant.
+
+## From observed behaviour to opportunity
+
+| Step | Finding |
+|---|---|
+| **Observed behaviour** | Abundance: too many choices |
+| **Human problem** | Cannot predict what will satisfy mind, heart and stomach before committing to a choice |
+| **Effect** | Cognitive overload |
+| **What people do** | Order the familiar dish; ask each other (overload becomes collective); resist unfamiliar choices because money is at stake |
+| **Opportunity** | Increase decision confidence by reducing cognitive overload |
+
+- Most people will not spend first and think later; the exception is the "experiencer" persona
+- **Keerthi:** would we get here alone, without the questions? **Deepak:** repetition. Use the same mental models for eight weeks
+
+### Deepak's reading habit: one hour a day
+
+1. Evolutionary biology
+2. Fundamentals of neuroscience, psychology and philosophy
+3. Basics of human behaviour: attention and how the mind works
+4. What is happening in product: Product Hunt, model updates
+5. Physics, if you can face the maths
+
+Ask ChatGPT to teach you daily as if you were a 15-year-old beginner. The difference shows in two months.
+
+## Preparing the solution
+
+- **Design-heavy is more than UI.** The information matters as much: if deciding takes longer with your app, it has failed
+- **Think beyond the screen.** Interfaces include graphical, terminal, voice, API and command line. A guest will use graphical or voice, so why design only graphical? Voice options: ElevenLabs, Fish Audio, or models through OpenRouter
+- **Think agentic,** and watch Deepak's five videos on interfaces. Nobody had
+- **Consider gamification.** Food and games go together; a gamified menu lets a table play together and points to retro, sticker-pop design choices
+- A first prototype was already started during the call from the transcript: "find my dishes", matches, a taster option and portions
+- Deepak will walk through useful websites and skills tomorrow
+
+### Rules for tomorrow
+
+- Bring **one** idea each. Ten minutes to choose
+- Don't expect your idea to be selected; it is not "your" solution
+- **The only negative vote you may cast is against your own idea**
+- **Nothing reopens.** Sohan, Himanshi and Osho missed the call: they read the document first and get 15 minutes of explanation
+
+## Next steps
+
+- [ ] **Bring one solution idea to the 4 December call,** for the problem "uncertainty about what I or my group will enjoy"
+- [ ] **Absent members read the shared document before the call;** the group briefs them in 15 minutes
+- [ ] **4 December:** finalise the solution, write the user journey, design, build the prototype
+- [ ] **5 December:** PRD, structured solution document and presentation, due 11:59 PM IST
+- [ ] **Write the category definition into the PRD:** casual dining, alcohol included, about 200 guests, and why
+- [ ] **Deepak or Aprameya to call Sarin** on clubbing opportunity spaces
+- [ ] **Deepak to share his list of websites and tools** (OpenRouter and others)
+- [ ] **Watch Deepak's five videos on interfaces**
+`,
 };
