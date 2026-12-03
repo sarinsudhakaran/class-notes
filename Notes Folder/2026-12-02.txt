@@ -1,0 +1,134 @@
+### Icebreaker and Intros
+
+- Group shared “what would you do with enough money” answers:
+  - Abhinav: settle back in hometown, start something of his own
+  - Himanshi: travel, beach, villas, food, people
+  - Vikas: unsure, misses having problems to solve
+  - Keerthi: work a few more years, then open KBA (Kirti Badminton Academy)
+  - Anil: travel the world and write, publishes on Medium occasionally
+  - Sohan: independent political journalism, travel cities, take interviews, data analysis, inspired by Sandeep Bhatia
+- Mumbai local train tangent: Aprameya’s one trip was enough to never go back; Anil’s off-peak Kochi ride was a highlight; Kochi water metro praised as solar-powered, AC, calm
+
+### Session Goals (set by Aprameya)
+
+Three deliverables by end of call:
+
+1. Finalize restaurant category to work on
+2. Finalize the persona
+3. Finalize common pain points from user research
+
+Tomorrow’s plan: solution design in depth on the call, then build a prototype or working solution by end of week
+
+### Collating User Research
+
+- Team asked to paste raw transcripts into a shared Google Doc (created by Anil)
+- Transcription tips shared: Gemini for Android, WhisperFlow for regional languages (Malayalam confirmed working by Keerthi)
+- TurboScribe suggested as fallback
+- Himanshi had no interviews done due to moving; advised to do the exercise independently for practice, but data won’t feed this week’s solution
+- Keerthi: 3 phone interviews, 4 via WhatsApp chat, 16 pages of transcript
+- Sonam: spoke to 2-3 family members only; has F&B industry contacts who could give deeper access later
+- Abhinav: took a leave for his son’s birthday, managed to interview people in between
+
+### Key Observations from User Research
+
+- QR vs. physical menu split clearly demographic:
+  - Older/retired crowd (e.g., Pune’s Kotrud area): demand physical menus, no QR adoption
+  - New outlets and younger users: moving to QR or WhatsApp ordering
+  - Introverts prefer QR: less judgment, less social exposure (Anil’s Bangalore colleague example: orders via QR to avoid being recognized eating non-veg)
+  - Osho’s engineering manager liked QR at food courts via “Drop the Queue” app, stopped when they started charging ₹20/order
+- Haldiram vs. Burger King (Osho’s observation):
+  - Haldiram: broken QR, paper menu, manual ordering, yet more crowded
+  - Burger King: strong kiosk and table QR, everything working, fewer people
+  - Core insight: food quality drives footfall, not design
+- Group ordering pain point (Sohan): 5 people talking over each other, confusion, 15-minute ordering process, split-bill complexity
+
+### Restaurant Category Definition
+
+- Deepak led a Socratic discussion to land on a working definition
+- Agreed definition: a commercial establishment where the primary business is preparing and serving food/drinks to paying customers
+- Key keyword: “primary business” (rules out paanwala, sutte wala, chemist with snacks)
+- Cloud kitchens excluded: no dine-in, delivery only
+- Drive-throughs debated: borderline, excluded from dine-in focus
+- Categories listed in the Google Sheet:
+  - Fine Dine, Casual Dine, QSR, Cafes, Street Food, Pubs/Bars/Breweries
+  - Also discussed: Dhabas, food courts, food carts/trucks, canteens (institutional: corporate, hospital, education), supper clubs (Sonam flagged as emerging, ₹4-5K/head, invite-only, growing in Bangalore/Mumbai/Delhi/Goa)
+  - Food in transit (railways) noted but not formally categorized
+
+### Human Journey Framework (Deepak)
+
+Deepak walked through the full restaurant experience as a system:
+
+1. Attention: smell first, then vision (lighting, people, staff expressions), then sound/music
+2. Expectation: first impression sets service and food quality expectations
+3. Comfort: seating, AC, social familiarity (e.g., chopstick comfort in Japanese restaurant)
+4. Exploration: menu scan, observing other tables’ food
+5. Desire: craving triggered by seeing others’ food, hormonal/chemical response
+6. Conflict: internal negotiation between options, budget, companions
+7. Commitment: decision made, order placed
+8. Confirmation and anticipation: waiting for food
+9. Consumption: full sensory experience, elevation or degradation of mood
+10. Post-meal conflict: dessert? order more? (greed channeled by staff with dessert trays)
+11. Payment and review
+
+- Key insight: ordering is just one small part of the full experience; restaurants sell intimacy, interaction, and convenience, not just food
+- Treating customers transactionally is a design failure
+
+### Ecosystem and Incentives
+
+Actors and their North Stars:
+
+- Customer: good end-to-end experience
+- Restaurant owner: revenue
+- Waiter: effective, consistent table service
+- Manager: consistency in service quality (CSAT/no-complaint rate)
+- Kitchen staff: accuracy and completeness of dishes (consistency is the core challenge)
+- Tech/product vendor (QR systems): adoption by restaurant staff
+- Indirect: external vendors (groceries), cleaning staff
+- B2B adoption discussion: Osho’s example of a Coca-Cola bottling plant owner who loved the product ($200K/year license) but couldn’t get his team to use it
+- Deepak’s point: in B2B, behavior drives adoption, not cost-benefit; bias and relationships matter more than price
+
+### AI Builder vs. AI Transformation Consultant (Sohan’s Question)
+
+- Sohan asked Aprameya to compare two emerging roles:
+  - AI Transformation Consultant: deployed on clients, maps AI interventions, needs LLM knowledge, governance/compliance awareness
+  - AI Builder (PM Builder): ships V0/V1 products end-to-end, owns discovery to delivery
+- Aprameya’s view: AI builder role is hotter, more job prospects, not always posted publicly, referrals matter more than resumes
+- Anil’s view: depth matters long-term; using AI like a library without understanding it has limits; those who understand the internals will survive post-bubble
+- Aprameya cited Atlassian product leader podcast (2 weeks prior): contrarian view that full-time builder roles won’t last, PMs and engineers will revert to traditional split when AI stops being commoditized
+- Satya Nadella quote referenced: future is managing agents, not people
+- Consensus: next 5-10 years favor the AI builder; after that, only those who can ship production-level code with strong product thinking will survive
+
+### Participation, Scoring, and Program Rules (Deepak)
+
+- Shravan flagged low participation in some groups; G4 is 50/50 on engagement
+- An AI agent summarizes group activity daily and reports to Shravan; trend graphs built over 4 weeks
+- What is tracked:
+  - Camera on/off (counted)
+  - Words spoken, frequency, formal vs. informal
+  - Sentiment of language (negative words like “fail” flag orange category)
+  - WhatsApp group activity
+  - Peer-to-peer feedback scores
+- Peer feedback criteria (5 dimensions, scored):
+  1. Availability to the group
+  2. Uplifting vs. degrading behavior
+  3. Participation engages or disengages others
+  4. Follows value principles when mentors aren’t present
+  5. Transactional vs. non-transactional (6 points; a “no” here = 0, drops score below 50%)
+- Target score: ~85% to stay in good standing in the PR/referral funnel
+- Debarment threshold: mentor feedback below 3.5 AND group average below 3.5
+- Mid-weekly feedback coming; Shravan is tagged directly on individual feedback
+- Buildathon in 4-5 weeks: groups shuffled, max 2 people from current group per new team, Shark Tank-style pitching
+- Deepak’s ask: speak up if confused, don’t save it for session feedback forms; session feedback that surprises mentors is hard to act on
+
+### Next Steps
+
+- **Finalize restaurant category, persona, and pain points**
+  - Three deliverables due by end of today's session; use collated transcripts in Anil's Google Doc as source of truth.
+- **Paste all interview transcripts into Anil's shared Google Doc**
+  - Each person in a separate tab; raw transcript first, then observations below.
+- **Come to tomorrow's call with one proposed solution**
+  - Team will assess feasibility, viability, and monetization of each solution, then pick one to deep-dive and prototype.
+- **Find opportunity spaces in the restaurant ecosystem (homework)**
+  - Think end-to-end, beyond just the ordering flow; identify where value exists but is underserved.
+- **Increase WhatsApp group and session participation**
+  - Agent tracks activity daily; low engagement over the next week will trigger individual flags from Deepak or Aprameya.

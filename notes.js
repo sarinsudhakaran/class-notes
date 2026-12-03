@@ -982,4 +982,150 @@ Three interviews ran live on the call. Each time one teammate asked the question
 - [ ] **Answer Deepak's discovery framework questions in the shared Excel**, using the collated keyword document as the baseline. Record the group's answer to each question in column G
 - [ ] **Prepare keyword definitions before the next call**, so call time goes on discussion and agreement, not individual research (AJ)
 `,
+
+  "2026-12-02": `
+# Defining a Restaurant, the Human Journey and How We Are Scored
+
+> **Objective:** finish discovery for the restaurant case study. Aprameya set three outcomes for the call: **finalise the restaurant category, finalise the persona, and finalise the common pain points** from user research.
+
+> **Deliverable:** all interview transcripts collated in Anil's shared Google Doc, and one proposed solution per person for tomorrow's call. Tomorrow is solution design in depth; a prototype or working solution follows by the end of the week.
+
+## Key learnings
+
+1. **A definition turns on its keyword.** A restaurant is a commercial establishment whose **primary business** is preparing and serving food or drink to paying customers. "Primary business" is what rules out the paanwala or a chemist selling snacks.
+2. **Food quality drives footfall, not design.** Osho's comparison: Haldiram's, with a broken QR code and paper menus, was busier than a Burger King where every kiosk and QR code worked.
+3. **QR versus paper menus splits by demographic.** Older and retired diners want physical menus; new outlets and younger diners are moving to QR or WhatsApp; introverts like QR because it means less social exposure.
+4. **Ordering is one small part of the meal.** Deepak's human journey has eleven stages, from smell at the door to payment and review. Restaurants sell intimacy, interaction and convenience, not just food.
+5. **Treating a diner transactionally is a design failure.**
+6. **In B2B, behaviour drives adoption, not cost-benefit.** A buyer can love a product and still fail to get the team to use it; bias and relationships matter more than price.
+7. **Speak up when you are confused.** Deepak: feedback that surprises mentors in a session form is hard to act on.
+
+## Icebreaker: what would you do with enough money?
+
+| Who | Answer |
+|---|---|
+| **Abhinav** | Move back to his hometown and start something of his own |
+| **Himanshi** | Travel: beaches, villas, food, people |
+| **Vikas** | Not sure; misses having problems to solve |
+| **Keerthi** | Work a few more years, then open KBA, the Kirti Badminton Academy |
+| **Anil** | Travel the world and write; already publishes on Medium |
+| **Sohan** | Independent political journalism: travel, interviews and data analysis, inspired by Sandeep Bhatia |
+
+## Collating the user research
+
+- Everyone pastes **raw transcripts into Anil's shared Google Doc**, one tab per person: transcript first, observations below
+- **Transcription tools:** Gemini on Android; WhisperFlow for regional languages (Keerthi confirmed it works for Malayalam); TurboScribe as a fallback
+- **Keerthi:** 3 phone interviews and 4 over WhatsApp chat — 16 pages of transcript
+- **Sonam:** 2–3 family members so far; she has F&B industry contacts who could give deeper access later
+- Members without interviews this week were advised to do the exercise anyway for practice, though that data won't feed this week's solution
+
+## What the research showed
+
+### QR or paper menu?
+
+| Group | What they do |
+|---|---|
+| **Older and retired diners** (e.g. Kothrud, Pune) | Ask for physical menus; no QR adoption |
+| **New outlets and younger diners** | Moving to QR or WhatsApp ordering |
+| **Introverts** | Prefer QR: less judgement, less exposure. Anil's example: a colleague orders by QR so no one notices what they order |
+| **Paying for convenience** | Osho's manager liked the "Drop the Queue" app at food courts, but stopped when it began charging ₹20 per order |
+
+### Haldiram's versus Burger King (Osho)
+
+- **Haldiram's:** broken QR, paper menu, manual ordering — and more crowded
+- **Burger King:** working kiosks and table QR — and fewer people
+- **Insight:** food quality drives footfall, not design
+
+### Group ordering (Sohan)
+
+Five people talking over each other, confusion, a 15-minute ordering process, and a complicated split bill.
+
+## What counts as a restaurant?
+
+Deepak led a Socratic discussion to reach a working definition.
+
+> A commercial establishment whose **primary business** is preparing and serving food or drinks to paying customers.
+
+- **Cloud kitchens are out:** delivery only, no dine-in
+- **Drive-throughs** were debated; borderline, and left out of the dine-in focus
+- **Categories listed in the Google Sheet:** fine dining, casual dining, QSR, cafés, street food, pubs, bars and breweries
+- **Also discussed:** dhabas, food courts, food carts and trucks, institutional canteens (corporate, hospital, education) and **supper clubs** — Sonam flagged these as emerging: invite-only, about ₹4–5K a head, growing in Bangalore, Mumbai, Delhi and Goa
+- Food in transit, such as on railways, was noted but not categorised
+
+## Deepak's human journey framework
+
+The restaurant visit as a system, in eleven stages:
+
+1. **Attention** — smell first, then sight (lighting, people, staff expressions), then sound and music
+2. **Expectation** — the first impression sets expectations of service and food
+3. **Comfort** — seating, air conditioning, social familiarity (comfort with chopsticks in a Japanese restaurant)
+4. **Exploration** — scanning the menu, looking at other tables' food
+5. **Desire** — a craving triggered by seeing what others are eating
+6. **Conflict** — weighing the options, the budget and the company
+7. **Commitment** — the decision is made and the order placed
+8. **Confirmation and anticipation** — waiting for the food
+9. **Consumption** — the full sensory experience, lifting or lowering the mood
+10. **Post-meal conflict** — dessert? order more? Staff channel this with dessert trays
+11. **Payment and review**
+
+> Ordering is only one small part of this. Restaurants sell intimacy, interaction and convenience, not just food — and treating diners transactionally is a design failure.
+
+## The ecosystem and what each actor wants
+
+| Actor | North Star |
+|---|---|
+| **Customer** | A good experience from start to finish |
+| **Restaurant owner** | Revenue |
+| **Waiter** | Effective, consistent table service |
+| **Manager** | Consistent service quality (CSAT, no-complaint rate) |
+| **Kitchen staff** | Accurate, complete dishes — consistency is the core challenge |
+| **Tech vendor** (e.g. QR systems) | Adoption by restaurant staff |
+| **Indirect** | Grocery suppliers, cleaning staff |
+
+**B2B adoption:** Osho's example was a Coca-Cola bottling plant owner who loved a product (a $200K-a-year licence) but could not get his team to use it. Deepak's point: in B2B, behaviour drives adoption, not cost-benefit.
+
+## AI builder or AI transformation consultant? (Sohan's question)
+
+| Role | What it involves |
+|---|---|
+| **AI transformation consultant** | Placed with clients; maps where AI fits; needs LLM knowledge and an eye on governance and compliance |
+| **AI builder (PM builder)** | Ships V0 and V1 products end to end, owning everything from discovery to delivery |
+
+- **Aprameya:** the builder role is hotter with more openings, many not posted publicly. Referrals matter more than résumés
+- **Anil:** depth matters long term. Using AI like a library without understanding it has limits; those who understand the internals will last beyond the bubble
+- **A contrarian view** Aprameya cited from an Atlassian product leader's podcast: full-time builder roles won't last, and PM and engineering will split again once AI is no longer a novelty
+- Satya Nadella was quoted: the future is managing agents, not people
+- **Where the room landed:** the next 5–10 years favour the AI builder; after that, it takes production-quality code plus strong product thinking
+
+## Participation and scoring (Deepak)
+
+- Shravan flagged low participation in some groups; **G4 is about 50/50 on engagement**
+- **An AI agent summarises each group's activity daily** for Shravan, building trend graphs over four weeks. It tracks:
+  - camera on or off
+  - words spoken, how often, formal or informal
+  - the sentiment of language — negative words such as "fail" put you in the orange category
+  - WhatsApp group activity
+  - peer feedback scores
+
+### Peer feedback: five scored dimensions
+
+1. Available to the group
+2. Uplifting or degrading
+3. Participation that engages or disengages others
+4. Lives the values when mentors aren't present
+5. Transactional or not — worth 6 points; a "no" here scores 0 and pulls the total below 50%
+
+- **Target:** about 85% to stay in good standing for PR and referrals
+- **Debarment:** mentor feedback below 3.5 **and** group average below 3.5
+- Mid-week feedback is coming, with Shravan tagged on individual feedback
+- **Buildathon in 4–5 weeks:** groups reshuffled, at most two people from the current group per new team, Shark Tank-style pitches
+
+## Next steps
+
+- [ ] **Finalise the restaurant category, persona and pain points** by the end of today's session, using the transcripts in Anil's Google Doc as the source of truth
+- [ ] **Paste every interview transcript into Anil's Google Doc** — one tab each, raw transcript first, observations below
+- [ ] **Bring one proposed solution to tomorrow's call.** The team will judge each on feasibility, viability and monetisation, then pick one to prototype
+- [ ] **Homework: find opportunity spaces across the restaurant ecosystem** — end to end, not just ordering; look for value that exists but is underserved
+- [ ] **Be more active on WhatsApp and in sessions.** The agent tracks activity daily; low engagement over the next week brings individual flags from Deepak or Aprameya
+`,
 };
