@@ -1,0 +1,104 @@
+### Session Overview
+
+- G4 daily building session focused on restaurant-tech case study discovery
+- Case study: “Reimagining Restaurant Ordering,” due 11:59 PM IST, Saturday 5th December 2026
+- Core mandate: redesign the guest journey from sit-down to exit, one restaurant category and one guest persona
+- Scope boundary: from the moment a guest enters the restaurant to when they leave; restaurant discovery and home delivery are explicitly out of scope
+
+### First Principles Exercise: Keywords
+
+- Group had highlighted keywords from the case study document the previous day
+- AJ’s recommendation: each person individually write their understanding of every keyword, then collate into one shared artifact via Claude
+- Group voted to do it jointly (as last week), with 20-25 minutes of individual work followed by group discussion
+- Key guidance from AJ:
+  - Frame a question around each keyword, even obvious ones (e.g. “Is eating out only dine-in, or does it include drive-throughs?”)
+  - Use LLMs to find factual definitions; use your own thinking for the “5 Whys”
+  - Do not copy-paste LLM output without reviewing it
+- Sohan used Claude to pre-fill the keyword sheet with a large prompt, then manually reviewed and marked key insights in green
+- AJ’s takeaway: identifying what to search is the human job; LLMs accelerate the lookup, not the thinking
+
+### Problem Framing Document (Sonam’s Artifact)
+
+- Sonam fed the keyword sheet and case brief into Claude to produce a collated keyword definition document
+- Document also maps answers to Deepak’s product discovery framework questions
+- Framing document conclusions (from screen share):
+  - “Why this?” plausible but unproven
+  - “Why now?” strongest gate (COVID-era tools adopted under pressure, now creating friction)
+  - “Why us?” weakest, needs confirmation via friction log and user interviews
+- Core hypothesis: dine-in tools work individually but the guest journey breaks at every handoff because no one owns it end to end; the phone took over the waiter’s task but not the waiter’s help
+- Journey map with failure points:
+  - Sit down → find QR → WhatsApp → OTP → menu/cart → kitchen → UPI payment → leave
+  - Failures: waiter dependence, spam-like opt-in, delayed OTP, menu usability, missing kitchen acknowledgement, waiter visibility loss, payment/billing desync
+
+### Mandate and Scope Discussion
+
+- Mandate agreed: improve the guest experience from entering the restaurant to leaving
+- Actors in scope: guests, waiters, kitchen staff, restaurant managers (all actors within the journey boundary)
+- Out of scope: restaurant discovery, third-party aggregator flows (Zomato/Swiggy), home delivery
+- Sohan raised whether payment via aggregator discounts (Zomato offers, card discounts) should be in scope
+  - Sonam’s view: keep payment in scope but not aggregator discovery; a single device could surface offers at checkout without broadening scope
+  - Group consensus: aggregator discovery stays out; payment experience stays in
+- Digitization came from COVID necessity; now shifting back toward experience, but payment convenience has stuck
+- Anil’s framing: design something intentional rather than patching tools adopted under pressure
+
+### User Interviews: Sohan’s Wife (Vanita)
+
+- Conducted live on the call; Sohan asked questions, group observed and took notes
+- Key insights:
+  - Starbucks experience: values seamless counter ordering, physical menu, and face-to-face checkout
+  - Dislikes QR-code ordering: poor UX, confusing checkout flow, keeps her on her phone
+  - Prefers speaking to a person for payment: “more efficient to just speak with the person and get it done”
+  - Group dining pain point: collating orders for a large family is stressful; wants food delivered on time, especially for elderly guests
+  - Sticks to the same order; unlikely to switch for seasonal specials
+- AJ debrief: Sohan’s open-ended question (“tell me about your restaurant experience”) let Vanita self-select Starbucks as her most frequent venue, revealing genuine behavior without bias
+
+### User Interviews: Osho’s Wife (Seema)
+
+- Conducted live; Osho asked questions, group observed
+- Key insights:
+  - Recent dining: wedding banquet; pain points were cold food, unclean plates, slow service
+  - Top priorities: prompt service and food quality, across all restaurant types
+  - QR ordering at Haldiram’s: finds it a hassle; going to a restaurant means putting the phone down, but QR ordering defeats that
+  - Food court pain: ordering from multiple counters and collecting separately is cumbersome
+  - Prefers to be present when ordering because she often changes her mind after seeing other dishes
+  - Fine dining differentiator: proactive staff who explain the menu, accommodate dietary needs (no onion/garlic), and offer welcome drinks/desserts
+  - Tier 2 city experience: food quality (dhabas) is high, but service and personalization differ significantly by region
+  - Booking: uses Swiggy Diner or DineOut for offers; prefers paying via those platforms for discounts
+- AJ highlight: Seema’s point that QR ordering keeps you on your phone and leads to Instagram scrolling was called out as a standout insight
+
+### User Interviews: Himanshi’s Friends (Nal and Mahi, Canada-based)
+
+- Conducted live; Himanshi asked questions, group observed
+- Key insights from Nal:
+  - Values waiter assistance for unfamiliar menus; prefers asking the waiter over Googling
+  - Bad experiences: loud music/birthday disruptions, food arriving late, orders mixed up, being ignored when restaurant is busy
+  - Budget is not the deciding factor; bad service happens at premium locations too
+- Key insights from Mahi:
+  - Italian restaurant (Goodfellas): great first experience because waitress proactively explained the entire menu
+  - Language barrier in Quebec: couldn’t understand waiter’s accent, felt like a burden asking repeatedly
+  - QSR behavior: uses mobile ordering for drive-through; prefers not walking in; values speed and convenience
+  - Drive-through frustration: wrong order discovered only after leaving, wasting the time saved
+  - Payment: tap-to-pay (Apple Pay, Interac) at end of meal; can split by item or equally
+  - Specials discovery: TV screens in-restaurant or a separate paper insert
+- Post-interview observation (Sonam): people have a strong dependence on waiters to navigate menus, especially in specialty or fine dining; this dependence grows with menu complexity
+- Sonam’s personal note: now prefers tasting menus because deciding from a large menu is too cognitively heavy; the curated experience removes that friction
+
+### Key Themes Across All Interviews
+
+- Menu complexity is a recurring pain point across all restaurant types and geographies
+- Waiter dependence is high for unfamiliar cuisines; guests want human help, not just digital tools
+- QR ordering is divisive: convenient for some, but breaks the “put the phone down” intent of dining out
+- Group ordering amplifies every friction point: collating orders, splitting bills, waiting for food
+- Payment is the one digital touchpoint guests are most comfortable with (UPI, tap-to-pay)
+- Service consistency, not just food quality, drives repeat visits
+
+### Next Steps
+
+- **Complete discovery by Thursday 4th December**
+  - Deepak's directive: designs (solutions) must begin by Thursday, so discovery must be fully converged before then.
+- **Conduct further user interviews with family and friends**
+  - Cover all restaurant categories (QSR, casual dining, fine dining, café, food court) with at least 4-5 people across the group; take photos with consent for PRD personalization.
+- **Answer Deepak's product discovery framework questions in the shared Excel**
+  - Use the collated keyword document as the baseline; document group consensus against each question in column G of the sheet.
+- **Prepare keyword definitions individually before the next call**
+  - AJ's recommendation: do this work before the session so call time is used for discussion and consensus, not individual research.

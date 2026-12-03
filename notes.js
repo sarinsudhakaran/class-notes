@@ -858,4 +858,128 @@ Deepak's cautions:
 - [ ] **Start the presentation by Thursday**
 - [ ] **Share the 8-minute learning video** (Deepak)
 `,
+
+  "2026-12-01": `
+# Restaurant Discovery: Framing the Problem and First Interviews
+
+> **Objective:** define every keyword in the case study from first principles, agree the mandate and scope, and hear from real diners before any solution is discussed.
+
+> **Deliverable:** case study "Reimagining Restaurant Ordering", due **11:59 PM IST, Saturday 5 December 2026**. Redesign the guest journey from sit-down to exit for **one restaurant category and one guest persona**. Discovery must be converged by **Thursday 4 December**, when design starts.
+
+## Key learnings
+
+1. **Ask a question of every keyword, even the obvious ones.** AJ's example: is "eating out" only dine-in, or does it include drive-throughs?
+2. **Choosing what to search is the human job.** LLMs speed up the lookup of facts; the "5 Whys" thinking stays with you. Never paste LLM output without reviewing it.
+3. **The phone took over the waiter's task, not the waiter's help.** The team's core hypothesis: each dine-in tool works on its own, but the journey breaks at every handoff because nobody owns it end to end.
+4. **"Why now?" is the strongest case; "Why us?" is the weakest.** COVID-era tools were adopted under pressure and now create friction, but the team still has to prove it is the one to fix it.
+5. **Open questions surface real behaviour.** "Tell me about your restaurant experience" let one interviewee pick her most frequent venue herself, with no bias from the interviewer.
+6. **QR ordering works against why people eat out.** Going to a restaurant means putting the phone down; QR ordering puts it back in their hand. AJ called this the standout insight of the day.
+7. **Guests still want human help.** The more complex or unfamiliar the menu, the more people lean on the waiter.
+
+## The case study
+
+- **Mandate:** improve the guest experience from entering the restaurant to leaving
+- **Choose:** one restaurant category and one guest persona
+- **In scope:** everyone inside that journey — guests, waiters, kitchen staff, restaurant managers
+- **Out of scope:** restaurant discovery, aggregator flows (Zomato, Swiggy) and home delivery
+
+### Is payment in scope?
+
+Sohan asked whether aggregator and card discounts at payment belong in scope.
+
+- **Sonam:** keep payment, leave out aggregator discovery. One device could show offers at checkout without widening the scope
+- **Team decision:** aggregator discovery stays out; the payment experience stays in
+- Digitisation came out of COVID necessity. Dining is moving back toward experience, but the convenience of digital payment has stuck
+- **Anil:** design something intentional rather than patching tools adopted under pressure
+
+## First principles: the keyword exercise
+
+- The team had highlighted keywords in the case study the day before
+- AJ suggested everyone writes their own understanding of each keyword, then collates it into one shared document with Claude
+- The team voted to do it together, as in week 1: **20–25 minutes of individual work, then group discussion**
+- Sohan pre-filled the keyword sheet with Claude using one long prompt, then reviewed it by hand and marked the key insights in green
+
+## Sonam's problem-framing document
+
+Sonam fed the keyword sheet and the case brief into Claude to produce a collated set of definitions, mapped against Deepak's product discovery framework.
+
+| Question | Verdict |
+|---|---|
+| **Why this?** | Plausible but unproven |
+| **Why now?** | Strongest. COVID-era tools adopted under pressure now cause friction |
+| **Why us?** | Weakest. Needs a friction log and user interviews to confirm |
+
+### The journey today and where it breaks
+
+**Sit down → find the QR code → WhatsApp → OTP → menu and cart → kitchen → UPI payment → leave**
+
+- Still depends on the waiter
+- Opt-in feels like spam
+- OTPs arrive late
+- Menus are hard to use
+- No acknowledgement from the kitchen
+- The waiter loses sight of the table
+- Payment and the bill fall out of sync
+
+## User interviews
+
+Three interviews ran live on the call. Each time one teammate asked the questions while the rest observed and took notes.
+
+### Sohan's interview: a regular at Starbucks
+
+- Likes Starbucks for smooth counter ordering, a physical menu and face-to-face checkout
+- **Dislikes QR ordering:** poor design, a confusing checkout, and it keeps her on her phone
+- Prefers paying through a person: *"more efficient to just speak with the person and get it done"*
+- **Group dining is stressful:** collating orders for a large family, and wanting food on time, especially for elderly guests
+- Sticks to the same order and rarely switches for seasonal specials
+
+### Osho's interview: service and food quality first
+
+- Most recent meal out was a wedding banquet: cold food, unclean plates, slow service
+- **Prompt service and food quality** matter most, in every kind of restaurant
+- **QR ordering at Haldiram's is a hassle.** Going out means putting the phone down, and QR ordering defeats that — it ends in Instagram scrolling
+- **Food courts:** ordering from several counters and collecting each one separately is cumbersome
+- Wants to be present when ordering because she often changes her mind after seeing other dishes
+- **What sets fine dining apart:** staff who explain the menu, handle dietary needs (no onion or garlic) and offer welcome drinks or desserts
+- In Tier 2 cities the food (dhabas) is good, but service and personalisation vary a lot by region
+- Books through Swiggy Dineout for offers and prefers paying there for the discounts
+
+### Himanshi's interviews: two diners in Canada
+
+**First interviewee**
+- Would rather ask the waiter about an unfamiliar menu than Google it
+- Bad experiences: loud music and birthday interruptions, late food, mixed-up orders, being ignored when the restaurant is busy
+- Budget doesn't decide it — bad service happens at premium places too
+
+**Second interviewee**
+- A great first visit to an Italian restaurant because the waitress explained the whole menu without being asked
+- **Language barrier in Quebec:** could not follow the waiter's accent and felt like a burden asking again
+- **Quick service:** orders on mobile for the drive-through and would rather not walk in. Speed and convenience matter most
+- **Drive-through frustration:** a wrong order is only discovered after driving off, wiping out the time saved
+- Pays by tap (Apple Pay, Interac) at the end of the meal, split by item or equally
+- Finds out about specials from in-restaurant TV screens or a paper insert
+
+### After the interviews
+
+- **Sonam:** people depend heavily on waiters to navigate menus, especially in specialty and fine dining, and that dependence grows with menu complexity
+- She now prefers tasting menus herself: choosing from a large menu is too much mental effort, and a curated menu removes it
+
+## Themes across all interviews
+
+| Theme | What we heard |
+|---|---|
+| **Menu complexity** | A pain point in every type of restaurant and every country |
+| **Waiter dependence** | High for unfamiliar cuisines; guests want human help, not only digital tools |
+| **QR ordering divides people** | Convenient for some, but it breaks the "put the phone down" intent of eating out |
+| **Group ordering** | Makes every friction worse: collating orders, splitting bills, waiting for food |
+| **Payment** | The one digital step guests are comfortable with (UPI, tap to pay) |
+| **Consistency** | Consistent service, not only food quality, drives repeat visits |
+
+## Next steps
+
+- [ ] **Converge discovery by Thursday 4 December.** Deepak: design starts Thursday
+- [ ] **More interviews with family and friends**, covering every category (QSR, casual dining, fine dining, café, food court), at least 4–5 people across the group. Take photos, with consent, for the PRD
+- [ ] **Answer Deepak's discovery framework questions in the shared Excel**, using the collated keyword document as the baseline. Record the group's answer to each question in column G
+- [ ] **Prepare keyword definitions before the next call**, so call time goes on discussion and agreement, not individual research (AJ)
+`,
 };
