@@ -183,6 +183,14 @@
   [data-theme="light"] .pad { --r:#0d0d0d; --b:#0d0d0d; color:#fff; }
   .pad .sc { display:flex; gap:5px; } .pad .sc i { width:14px; height:14px; border:2px solid currentColor; } .pad .sc i.on { background:currentColor; }
 
+  .xo { display:grid; grid-template-columns:repeat(3, 1fr); gap:14px 10px; max-width:330px; margin:0 auto; }
+  .sq { --d:6px; aspect-ratio:1; width:calc(100% - var(--d)); display:grid; place-items:center; font:800 2.9rem/1 Inter, sans-serif; color:var(--c); padding:0; }
+  .sq[disabled] { opacity:1; cursor:default; }
+  .sq.down { animation:pop .25s cubic-bezier(.2,1.7,.4,1); }
+  .sq.win { background:var(--lime); color:#0d0d0d; animation:wiggle .4s 2; }
+  .vs { display:flex; align-items:center; justify-content:center; gap:10px; margin:0 0 16px; font-weight:800; }
+  .vs .av { --s:32px; } .vs .on { outline:3px solid var(--hi); outline-offset:3px; }
+
   /* bill + pay */
   .share { display:grid; grid-template-columns:auto 1fr auto; gap:4px 12px; align-items:center; padding:12px 0; border-top:1px solid var(--soft); } .share:first-child { border-top:0; padding-top:0; } .share:last-child { padding-bottom:0; }
   .share .av { --s:36px; grid-row:span 2; } .share b.amt { font-variant-numeric:tabular-nums; font-size:1.05rem; }
@@ -272,7 +280,7 @@
   }
 
   const fresh = () => ({ guests: [], cart: [], sent: [], ok: [], round: 1, stage: 0, run: 0, adding: false, draft: { name: "", diet: null, allergens: [] }, newGuest: null,
-    waiter: false, mode: "items", method: "upi", useCoins: true, paying: false, earned: 0, paidAmt: 0, paidIds: [], fb: {}, g: null });
+    waiter: false, mode: "items", method: "upi", useCoins: true, paying: false, earned: 0, paidAmt: 0, paidIds: [], fb: {}, g: null, x: null, game: "xo", gameCoin: false });
   let S = { p: newProfile(), screen: stored() ? "tap" : "signup", saved: false, su: { name: "", phone: "" }, code: 0, justBuilt: false, busy: null, deck: [], i: 0, gain: [], reveal: false, fresh: null, back: "tap", edit: false,
             sound: localStorage.getItem("fp.sound") !== "off", ...fresh() };
 
@@ -449,9 +457,10 @@
     },
 
     game: () => {
+      if (S.game === "xo") return xoScreen();
       const g = S.g, lead = g.winner && g.players.find(p => p.id === g.winner);
       const head = { idle: "Phone in the <em>middle.</em>", wait: "Wait for the <em>bell…</em>", go: "<em>Order up!</em>", over: `<em>${esc(lead?.name || "")}</em> ${lead?.id === "you" ? "win." : "wins."}` }[g.phase];
-      return `<div class="label">Order up! · first to 3 · ${g.players.length} players</div><h2>${head}</h2>
+      return `${gamePick()}<div class="label">Order up! · first to 3 · ${g.players.length} players</div><h2>${head}</h2>
         <div class="bell ${g.phase === "go" ? "go" : ""}">${iso(g.phase === "go" ? "🔔" : g.phase === "over" ? "🏆" : "🍽️", g.phase === "go" ? "#e5fe40" : g.phase === "over" ? "#6a35ff" : "#3a3a3a", 130)}</div>
         <div class="pads">${g.players.map(p => `<button class="pop pad" style="--c:${p.color}" data-act="hit" data-val="${p.id}" ${p.bot || g.phase === "over" || g.phase === "idle" ? "disabled" : ""}>${esc(p.name)}
           <span class="sc">${[0, 1, 2].map(i => `<i class="${i < g.score[p.id] ? "on" : ""}"></i>`).join("")}</span></button>`).join("")}</div>
@@ -531,9 +540,46 @@
   function gameHit(id) { const g = S.g, p = g.players.find(x => x.id === id); if (!p || g.phase === "idle" || g.phase === "over") return; stopGame();
     if (g.phase === "wait") { g.score[id] = Math.max(0, g.score[id] - 1); g.msg = `${p.name} jumped the bell.`; SFX.nope(); g.phase = "idle"; render(); gT.push(setTimeout(gameRound, 1300)); return; }
     g.score[id]++; SFX.like();
-    if (g.score[id] >= 3) { g.phase = "over"; g.winner = id; g.msg = id === "you" ? "+10 coins on your passport." : "Bragging rights only.";
-      if (id === "you") { S.p.coins += 10; persist(); SFX.coin(); } SFX.win(.1); confetti(.1); render(); return; }
+    if (g.score[id] >= 3) { g.phase = "over"; g.winner = id; g.msg = id !== "you" ? "Bragging rights only." : S.gameCoin ? "Champion of the table." : "+10 coins on your passport.";
+      if (id === "you" && !S.gameCoin) { S.gameCoin = true; S.p.coins += 10; persist(); SFX.coin(); } SFX.win(.1); confetti(.1); render(); return; }
     g.phase = "idle"; g.msg = `${p.name} got it.`; render(); gT.push(setTimeout(gameRound, 1100)); }
+
+  // ---- game: X and O. Pass the phone; with three or more at the table the winner stays on. ----
+  const LINES = [[0, 1, 2], [3, 4, 5], [6, 7, 8], [0, 3, 6], [1, 4, 7], [2, 5, 8], [0, 4, 8], [2, 4, 6]];
+  const gamePick = () => `<div class="chips" style="margin-bottom:18px">${chip("pick", "xo", "X and O", S.game === "xo")}${chip("pick", "bell", "Order up!", S.game === "bell")}</div>`;
+  function newXO(next) {
+    const q = members().map(m => ({ id: m.id, name: m.name, color: m.color }));
+    if (q.length < 2) q.push({ id: "chef", name: "Chef", color: "#ff8744", bot: true });
+    let pair = [q[0], q[1]];
+    const last = next && S.x && S.x.pair.every(p => q.some(m => m.id === p.id)) ? S.x.pair : null;
+    if (last && q.length === 2) pair = [last[1], last[0]];                       // two players: swap who starts
+    if (last && q.length > 2) {                                                  // winner stays, next person in
+      const stay = last.find(p => p.id === S.x.winner) || last[0], out = last.find(p => p.id !== stay.id), i = q.findIndex(m => m.id === out.id);
+      let inn = out; for (let k = 1; k < q.length; k++) { const c = q[(i + k) % q.length]; if (c.id !== stay.id) { inn = c; break; } }
+      pair = [stay, inn];
+    }
+    S.x = { pair, board: Array(9).fill(null), turn: 0, winner: null, line: null, over: false, msg: q.length > 2 ? "X goes first. Winner stays on." : "X goes first." };
+  }
+  function xoMove(i) { const x = S.x; if (!x || x.over || x.board[i] !== null) return;
+    x.board[i] = x.turn; tone(x.turn ? 330 : 520, .09, "square", .04); buzz(10);
+    const line = LINES.find(l => l.every(k => x.board[k] === x.turn));
+    if (line) { const w = x.pair[x.turn]; x.over = true; x.line = line; x.winner = w.id; x.msg = w.id === "you" ? (S.gameCoin ? "Champion of the table." : "+10 coins on your passport.") : "Bragging rights only.";
+      if (w.id === "you" && !S.gameCoin) { S.gameCoin = true; S.p.coins += 10; persist(); SFX.coin(); } SFX.win(.1); confetti(.1); }
+    else if (x.board.every(v => v !== null)) { x.over = true; x.msg = "Nobody wins. Go again."; SFX.nope(); }
+    else { x.turn = 1 - x.turn; x.msg = ""; if (x.pair[x.turn].bot) gT.push(setTimeout(xoBot, 650)); }
+    render(); }
+  function xoBot() { const x = S.x, me = x.turn, b = x.board, free = b.map((v, i) => v === null ? i : -1).filter(i => i >= 0);
+    const finish = who => { for (const l of LINES) { const got = l.filter(k => b[k] === who), gap = l.filter(k => b[k] === null); if (got.length === 2 && gap.length === 1) return gap[0]; } return -1; };
+    let m = finish(me); if (m < 0) m = finish(1 - me); if (m < 0 && b[4] === null) m = 4; if (m < 0) m = free[Math.floor(Math.random() * free.length)];
+    xoMove(m); }
+  function xoScreen() { const x = S.x, cur = x.pair[x.turn], win = x.winner && x.pair.find(p => p.id === x.winner);
+    const head = x.over ? (win ? `<em>${esc(win.name)}</em> ${win.id === "you" ? "win." : "wins."}` : "It's a <em>draw.</em>") : cur.id === "you" ? "<em>Your</em> move." : `<em>${esc(cur.name)}</em>'s move.`;
+    return `${gamePick()}<div class="label">X and O · pass the phone</div><h2>${head}</h2>
+      <div class="vs">${x.pair.map((p, k) => `<i class="av ${!x.over && k === x.turn ? "on" : ""}" style="--c:${p.color}">${k ? "O" : "X"}</i><span>${esc(p.name)}</span>${k ? "" : '<span class="label">vs</span>'}`).join("")}</div>
+      <div class="xo">${x.board.map((v, i) => { const p = v === null ? null : x.pair[v];
+        return `<button class="pop sq ${p ? "down" : ""} ${x.line && x.line.includes(i) ? "win" : ""}" style="--c:${p ? p.color : "var(--text)"}" data-act="xo" data-val="${i}" aria-label="Square ${i + 1}${p ? ": " + (v ? "O" : "X") : ""}" ${p || x.over || cur.bot ? "disabled" : ""}>${p ? (v ? "O" : "X") : ""}</button>`; }).join("")}</div>
+      <p class="fine" style="text-align:center;min-height:1.2em">${esc(x.msg)}</p>
+      <div class="stack">${x.over ? cta("xoNext", members().length > 2 ? "Next player" : "Rematch") : ""}<button class="pop white btn" data-act="to" data-val="wait">Back to the table</button></div>`; }
 
   function stampReveal() { S.reveal = true; go("reveal"); S.reveal = false; }
   function joinGuest(f, via) { const g = { id: f.name.toLowerCase(), name: f.name, color: FCOL[f.name], p: f.p, via }; S.guests.push(g); S.newGuest = g.id; award("table");
@@ -549,7 +595,7 @@
   const ACT = {
     to: v => { SFX.tap(); if (v === "swipeStart") return S.edit ? go("passport") : ACT.startSwipe();
       if (S.screen === "passport" && (v === "safe" || v === "history")) S.edit = true;
-      if (v === "game" && (!S.g || S.g.phase === "over")) newGame(); go(v); },
+      if (v === "game") { if (!S.g || S.g.phase === "over") newGame(); if (!S.x || !S.x.pair.every(p => p.bot ? members().length < 2 : who(p.id))) newXO(); } go(v); },
     leave: () => { SFX.tap(); go(S.back); },
     sound: () => { S.sound = !S.sound; localStorage.setItem("fp.sound", S.sound ? "on" : "off"); SFX.tap(); render(); },
     theme: () => { const t = document.documentElement.dataset.theme === "dark" ? "light" : "dark"; document.documentElement.dataset.theme = t; localStorage.setItem("fp.theme", t); SFX.tap(); render(); },
@@ -594,7 +640,7 @@
       const p = Object.assign(newProfile(), { diet: S.draft.diet, allergens: [...S.draft.allergens], confirmed: true });
       const g = { id: "g" + Date.now().toString(36), name, color: GCOL[S.guests.filter(x => x.via === "manual").length % GCOL.length], p, via: "manual" };
       S.guests.push(g); S.adding = false; S.newGuest = g.id; award("table"); SFX.like(); render(); S.newGuest = null; S.fresh = null; },
-    kick: id => { S.guests = S.guests.filter(g => g.id !== id); S.cart = S.cart.map(c => ({ ...c, for: c.for.filter(x => x !== id) })).filter(c => c.for.length); S.ok = []; S.g = null; SFX.tap(); render(); },
+    kick: id => { S.guests = S.guests.filter(g => g.id !== id); S.cart = S.cart.map(c => ({ ...c, for: c.for.filter(x => x !== id) })).filter(c => c.for.length); S.ok = []; S.g = null; S.x = null; SFX.tap(); render(); },
     toOrder: () => { SFX.tap(); go("order"); },
 
     // order
@@ -617,6 +663,9 @@
     // game
     gameStart: () => { if (S.g.phase === "over") newGame(); SFX.tap(); gameRound(); },
     hit: id => gameHit(id),
+    pick: v => { if (S.game === v) return; stopGame(); if (S.g && S.g.phase !== "over") S.g.phase = "idle"; S.game = v; SFX.tap(); render(true); },
+    xo: i => { if (!S.x.pair[S.x.turn].bot) xoMove(+i); },
+    xoNext: () => { SFX.tap(); newXO(true); render(true); },
 
     // bill + pay
     mode: v => { S.mode = v; SFX.tap(); render(true); },
@@ -689,7 +738,7 @@
 
   // ?demo#screen jumps straight to a screen with sample state (used for the flow doc screenshots).
   if (DEMO) {
-    const screen = location.hash.slice(1) || "order", at = s => ["table", "order", "wait", "game", "bill", "pay", "paid"].indexOf(s);
+    const hash = location.hash.slice(1) || "order", screen = hash === "xo" ? "game" : hash, at = s => ["table", "order", "wait", "game", "bill", "pay", "paid"].indexOf(s);
     S.sound = false; S.p = returningGuest(); S.p.name = "Sam"; S.p.stamps = ["history", "taste", "safe"];
     if (screen === "signup") S.su = { name: "Sam", phone: "9876543210" };
     if (screen === "verify") { S.su.phone = "9876543210"; S.code = 3; }
@@ -706,7 +755,8 @@
     const order = [{ id: "lotus-stem", for: ["you", "aman", "riya", "g1"] }, { id: "chilli-paneer", for: ["you", "riya", "g1"] }, { id: "kimchi-rice", for: ["you"] }, { id: "chole-kulche", for: ["aman"] }, { id: "dal-makhani", for: ["g1", "riya"] }];
     if (screen === "order") { S.cart = order; S.ok = ["you", "g1", "aman"]; }
     if (at(screen) >= 2) { S.sent = order.map(c => ({ ...c, round: 1 })); S.round = 2; S.stage = 1; S.p.stamps.push("order"); }
-    if (screen === "game") { newGame(); S.g.phase = "go"; S.g.score = { you: 2, aman: 1, riya: 2, g1: 0 }; S.g.msg = ""; }
+    if (hash === "xo") { newXO(); S.x.board = [0, 1, 0, null, 0, 1, 1, null, null]; S.x.turn = 1; S.x.msg = ""; }
+    if (hash === "game") { S.game = "bell"; newGame(); S.g.phase = "go"; S.g.score = { you: 2, aman: 1, riya: 2, g1: 0 }; S.g.msg = ""; }
     if (screen === "paid") { S.p.stamps.push("paid"); S.earned = 37; S.paidAmt = 749; S.p.coins = 37; S.paidIds = ["aman"]; S.fb = { "kimchi-rice": "love" }; }
     S.screen = screen === "adding" ? "table" : screen;
   }
