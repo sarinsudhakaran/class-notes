@@ -1344,4 +1344,212 @@ Ask ChatGPT to teach you daily as if you were a 15-year-old beginner. The differ
 - [ ] **Deepak to share his list of websites and tools** (OpenRouter and others)
 - [ ] **Watch Deepak's five videos on interfaces**
 `,
+
+  "2026-12-04": `
+# From the User Journey to the Food Passport
+
+> **Objective:** lay out the dine-in journey as a list of jobs, pick the one problem to solve, and agree on a single solution so the team can split the work.
+
+> **Deliverable:** three things due on **5 December**: the built solution, the PRD and the presentation. **Sohan** leads the solution (with Osho, Anil and Keerthi), **Abhinav** leads the PRD, **Vikas** leads the presentation and skit with Sarin supporting.
+
+## Key learnings
+
+1. **A user journey lists the jobs, not the medium.** Whether the menu is paper or digital does not matter yet. You write down what people do, then decide which steps your solution covers and how each interaction works.
+2. **Ordering is a loop.** Order, wait, eat, order again. It ends only when the group agrees it is done.
+3. **The user and the buyer are different people.** The guest uses the product; the restaurant pays for it. That is why seating, which is the restaurant's job, stays out.
+4. **Write the journey for the problem you scoped, not for the whole visit.** Deepak: the full restaurant journey was day one. Redoing it is repeated work when the team has already narrowed to group decisions.
+5. **A fix for decision fatigue must not add a decision.** Asking guests for their favourite foods is a choice. Offering the product beside the QR code and the paper menu is a third choice. Product design is removing friction; UI is only part of it.
+6. **The solution must be the obvious replacement,** for the restaurant, the guest and the waiter alike.
+7. **Think first, then give it to AI.** AI is a thinking partner, not a substitute for thinking. Connecting dots, nuance and systems thinking are still yours.
+
+## Mapping the journey (Aprameya)
+
+Aprameya had the team write out every step of a group meal, with no solution in mind.
+
+1. Enter the restaurant
+2. Find seating
+3. Menu discovery: physical or digital
+4. **Food discovery and first order placement**
+   - Read the menu
+   - Pass the menu to others
+   - Ask everyone for preferences and agree on common choices
+   - Finalise the items
+   - Place the order
+   - Confirm that the correct order was placed
+5. Wait for the food
+6. Start eating
+7. **Second order placement:** the same sub-steps again
+8. Wait, eat, and repeat
+9. Get the group's consensus to stop the ordering loop
+10. Ask for the bill
+11. Wait for the bill
+12. Verify the ordered items on the bill
+13. Pay the bill
+14. Leave
+
+- **Sarin:** desserts and drinks are ordered after the main course, not at the start. That is why step 4 became "first order placement": the first order need not hold everything
+- Waiting belongs after the order, not inside food discovery
+- Edge cases, such as over-ordering, were set aside for later
+
+## Choosing the problem
+
+The candidates came from yesterday's list. One correction: "too many choices" does not need a menu of hundreds. Browsing the available items is tiring in itself.
+
+| Who | Pick | Why |
+|---|---|---|
+| **Rohit** | The menu experience | The journey starts at the menu, so improve it first |
+| **Keerthi** | Group decisions | With friends, agreeing on the order takes the most time |
+| **Abhinav** | Too many choices | Twenty kinds of paneer on one menu; show the most preferred items |
+| **Anil** | Group decisions plus portion clarity | Groups over-order or under-order because nobody knows the quantities |
+| **Vikas** | Group decisions | Chaotic, and the waiting gaps could be filled with something engaging |
+| **Sarin** | Group decisions | |
+| **Sohan** | Clarity on portion size | Every restaurant differs, so you always ask the waiter if one curry feeds two |
+| **Osho** | Waiting time | The biggest impact: it wastes many people's time at once |
+
+**Chosen: group decisions** (suppressing your own choice, or everyone saying "I'm fine with anything").
+
+- **Aprameya:** the wait for food is by design when a group orders more. Cutting it needs kitchen efficiency, which is out of scope
+- **Who pays the bill** also belongs to the group problem (Rohit)
+- Everyone drops the bias for their own pick and works on the chosen problem
+
+### Which steps belong to the problem?
+
+| Step | In or out | Reason |
+|---|---|---|
+| **Seating** | Out | A guest just says "we are five"; finding the table is the restaurant's job. Sohan: seating choice matters in fine dining, not in casual dining |
+| **Menu discovery** | Out | Paper or digital is the restaurant's choice, not a group decision |
+| **Read and pass the menu** | In | People say "I'm fine with anything" when they cannot see the menu (Keerthi) |
+| **Ask for preferences, finalise** | In | Finalising is itself a loop of decisions |
+
+**Sohan's observation:** the prototypes follow two different approaches, and the team must choose a direction.
+
+- **Pick from the menu** (Anil, Abhinav, Sonam): order butter chicken, get butter chicken
+- **Describe what you want** (Sarin): "a buttery chicken gravy" is matched against the menu by likelihood, like prompt search on Amazon or Swiggy. The dish still comes from the menu
+
+## Deepak's redirect
+
+Deepak rejoined and stopped the exercise.
+
+- The team had already decided to solve group decisions. The journey on screen was that of one person entering a restaurant, which is day one's work
+- **Either write the journey for the group decision, or go straight to solutions.** With 90% of the discovery done, he chose solutions
+- Designs should have been finished by now
+
+## The solutions on the table
+
+### Sarin's prototype
+
+Two paths, "find your dishes" or "talk about it". It asks a few questions, names the guest's taste and recommends dishes, also drawing on Google reviews.
+
+Deepak's feedback:
+
+- **Remove the questions.** Asking for favourite foods makes the guest choose, which is the fatigue being solved
+- **Start a table session:** guests tap their phones together, the taste profiles combine, and recommendations follow
+- Build the profile from existing order data instead of asking
+- Work on the design
+
+**Sarin's questions**
+
+- *Where does a stranger's data come from?* Deepak: that is the funnel you have to build. The demo can show the end state
+- *What if I always eat noodles and the restaurant has none?* You take the next best option. A recommender shows nearby tastes, as Instagram shows nutrition and running reels to someone who follows fitness
+
+### Anil's swipe prototype
+
+- The menu is shortlisted to 15–20 dishes per person; each guest swipes, and matches become the order
+- **Quantities are now smarter:** four people agreeing on a drink means four drinks; a curry that serves two means two for four people
+- Anil felt Sarin's version needs too many clicks and his own struggles with large groups. Deepak: group size is an engineering problem; what you must show is how a group uses it. **Combine the two**
+
+### Abhinav's taste graph
+
+Guests are seated, each gets a food ID, the table's taste graph is built, and dishes are shown with a match percentage.
+
+Deepak's feedback: the idea is good, but the design looked "spiritual". Too much text; fix the colours, fonts and micro-animations. Do not show the guest a graph. A notification asking "match with the people near you?" is enough.
+
+### Where does the product sit?
+
+Anil proposed offering it beside the QR menu: full menu or the easier, gamified view.
+
+- **Deepak: that will be very hard.** Half the guests choose paper and half choose QR. A third option gives people a decision to make before they have ordered anything
+- Cafés with no paper menu exist, but casual dining serves all ages
+- **Two routes:** the passport idea made larger than life, or an app the restaurant provides where scanning lands you straight in it, with the paper menu kept for special cases and an incentive not to use it
+
+## The food passport
+
+**The vision:** a personal taste graph for everyone on the planet. Deepak called it "Obsidian for food" and compared it with Spotify's graph of music preferences.
+
+- **Portable taste identity:** each person carries a food profile that a participating restaurant can read with consent
+- **It records why you enjoyed something,** not only what you ordered: flavour, spice, sweetness, richness, texture, cuisine, ingredients, appetite for new things, spend, restrictions and allergies
+- **At the table:** guests tap their phones on an NFC device. First-time and returning guests are handled differently
+- **Collective taste graph:** individual profiles combine while respecting dietary constraints
+- **Output:** a personalised menu with individual picks, shared dishes and curated combinations
+- **What the restaurant gains:** personalised hospitality at scale, relevant recommendations instead of generic bestsellers, less ordering uncertainty, less staff intervention, more repeat visits
+- **The long-term advantage** is the understanding of individual and group taste across restaurants, not the ordering interface
+
+Deepak produced this in two minutes from one prompt containing the call's conversation and the four ideas. **The team agreed that all four combine into one solution:** the passport and the graph are the data, and the swipe is how a first-time guest's taste is captured.
+
+- **Anil:** a collaborative recommender is simpler. Cluster guests by the dishes they order; if two people share a cluster, recommend what one has tried and the other has not. Deepak: add it as a feature
+- **Osho:** for the MVP, a tasting menu could build the profile, and the product can be sold to many restaurants
+- **Show the big vision in the presentation and the first step in the product.** Roadmaps come in week 7
+
+### Data and privacy
+
+- **Osho** raised the new data protection laws
+- **Deepak:** take consent, and keep the profile anonymous: a unique ID, gender, a rough age, allergies and preferences, with no name or date of birth. Food data carries less risk than fintech or health data, where credit and insurance are at stake
+- **Sourcing:** the Zomato and Swiggy MCPs are built around delivery and location, and will not export order history (Anil). Order emails in Gmail can be read by an agent instead
+
+### Sarin's passport prototype
+
+Built during the call from Deepak's prompt:
+
+1. Pulls data from Zomato, Swiggy and Gmail
+2. Builds the passport and shows the taste profile
+3. The guest scans at the table
+4. Chooses the full menu or the passport
+5. Shows the table's graph and a label such as "smoky seeker"
+6. Shows the table's order, then each person's share
+7. Sends to the kitchen
+
+- **Deepak:** the understanding is good. Cut the steps and work on the UI
+- **Sohan:** guests will not understand a graph. Make it visual
+- **Keerthi:** is the result a fixed order, or a filtered menu to choose from? A menu to choose from is safer
+- **Sarin's open question:** what makes a guest install or tap the passport? It needs an incentive, and that costs money. Deepak: you will be asked this, and the team has to answer it
+- Sarin also proposed a group game for the wait after ordering
+
+## Design direction
+
+- **Dark theme, modern, Gen Z,** a mix of premium and playful
+- **References:** CRED for premium, Playful (a New York events app) for playful, Duolingo for gamification. Duolingo's strength is its grasp of human psychology, not its UI
+- **Where to look:** Dribbble, Behance, Mobbin
+- **Micro-animations** with three.js, and sound effects
+- Use Claude's design skill when building
+
+## Deepak's advice
+
+- **Take notes by hand.** Note-takers miss context, and writing it yourself is what makes it stick. Do not delegate your learning to AI
+- **Why his AI output is better** (Sohan asked): memory plus prompt. Chat history is switched on and he dislikes answers he does not want, so it has learned what he expects
+- **Ambiguity is the training.** Repeat this for seven more weeks and the dots start to connect in the eighth
+- Weeks get harder from here; week 3 is tougher than week 2. Every group is at the same stage
+- Mentors stepped in again this week. Next week the team does it alone
+
+## Who does what
+
+| Workstream | Lead | With |
+|---|---|---|
+| **Solution** | Sohan (this week's second builder) | Osho, Anil, Keerthi. Sarin walks them through the build |
+| **PRD** | Abhinav | |
+| **Presentation and skit** | Vikas | Sarin |
+
+- Osho leads the solution next week; roles swap every week
+- The group is two people down: Shiva Priya has moved out of the group and Himanshi is busy with work
+- Deepak and Aprameya will both be on and off on 5 December
+
+## Next steps
+
+- [ ] **Build the food passport prototype** (Sohan with Osho, Anil and Keerthi): fewer steps, no graph shown to the guest, dark and playful design, micro-animations
+- [ ] **Sarin to walk the solution team through the build** in a 15–20 minute call
+- [ ] **Write and submit the PRD** (Abhinav)
+- [ ] **Prepare the presentation and skit** (Vikas, with Sarin): the big vision first, then the first step
+- [ ] **Answer the adoption question:** why would a guest create or tap a passport, and what is the incentive?
+- [ ] **Divide the remaining team** across the three workstreams
+- [ ] **Deepak to share his generated solution document** with the group
+`,
 };
