@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Food Passport — prototype</title>
-<script>document.documentElement.dataset.theme = new URLSearchParams(location.search).get("theme") || localStorage.getItem("fp.theme") || "dark";</script>
+<script>document.documentElement.dataset.theme = new URLSearchParams(location.search).get("theme") || "dark";</script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;1,9..144,600&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
@@ -263,7 +263,9 @@
   const FCOL = { Aman: "#ff8744", Riya: "#ff4f9a", Rahul: "#3ecbff" }, GCOL = ["#b48cff", "#2fbf71", "#ffd23f"];
   const JOURNEY = { signup: 0, verify: 0, history: 0, swipe: 0, safe: 0, reveal: 0, tap: 1, table: 2, order: 3, wait: 4, game: 4, bill: 5, pay: 5, paid: 6 };
   const STEPS = ["Sign up", "Tap in", "Table", "Order", "Wait and play", "Split and pay"];
-  const stored = () => { try { return JSON.parse(localStorage.getItem(KEY)); } catch { return null; } };
+  // Nothing is kept between visits: every page load is a new guest starting at sign-up.
+  try { [KEY, "fp.sound", "fp.theme"].forEach(k => localStorage.removeItem(k)); } catch {}   // clear what older versions saved
+  const stored = () => null;
   const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 
   const iso = (glyph, hue, size = 52, style = "") => `<svg class="iso" viewBox="0 0 64 64" width="${size}" height="${size}" style="${style}" aria-hidden="true">
@@ -282,7 +284,7 @@
   const fresh = () => ({ guests: [], cart: [], sent: [], ok: [], round: 1, stage: 0, run: 0, adding: false, draft: { name: "", diet: null, allergens: [] }, newGuest: null,
     waiter: false, mode: "items", method: "upi", useCoins: true, paying: false, earned: 0, paidAmt: 0, paidIds: [], fb: {}, g: null, x: null, game: "xo", gameCoin: false });
   let S = { p: newProfile(), screen: stored() ? "tap" : "signup", saved: false, su: { name: "", phone: "" }, code: 0, justBuilt: false, busy: null, deck: [], i: 0, gain: [], reveal: false, fresh: null, back: "tap", edit: false,
-            sound: localStorage.getItem("fp.sound") !== "off", ...fresh() };
+            sound: true, ...fresh() };
 
   // Sound: short synthesised tones, no audio files. Starts on the first tap, can be muted.
   let ctx;
@@ -309,7 +311,7 @@
     print: () => Array.from({ length: 14 }, (_, i) => tone(1800 + (i % 3) * 200, .02, "square", .012, i * .1)),
   };
 
-  const persist = () => { if (S.saved) localStorage.setItem(KEY, JSON.stringify(S.p)); };
+  const persist = () => {};
   const go = screen => { if (screen === "passport" && !S.edit && S.screen !== "passport") S.back = S.screen; if (screen === "passport") S.edit = false;
     if (S.screen === "game" && screen !== "game") stopGame(); S.screen = screen; render(true); window.scrollTo(0, 0); };
   const award = k => { if (!S.p.stamps.includes(k)) { S.p.stamps.push(k); S.fresh = k; persist(); } };
@@ -511,7 +513,7 @@
       const mem = v => Object.keys(S.p.memory).filter(id => S.p.memory[id] === v).map(id => dish(id).name).join(", ") || "—";
       const toggle = (k, title, sub) => `<div class="row"><div><b>${title}</b><small>${sub}</small></div>
         <button class="switch" role="switch" aria-checked="${S.p.share[k]}" aria-label="Share ${title}" data-act="shareSet" data-val="${k}"></button></div>`;
-      return `<div class="label">${S.saved ? "Saved on this phone" : "Guest · not saved"}</div><h2>My <em>passport.</em></h2>
+      return `<div class="label">${"This visit only · nothing is stored"}</div><h2>My <em>passport.</em></h2>
         ${passCard()}${signals(S.p) ? wheel([{ p: S.p, color: "var(--you)" }]) + cuisines() : ""}
         <div><h3>Wallet</h3><div class="box"><div class="row"><span>Passport wallet</span><b class="n">${rupee(S.p.wallet)}</b></div><div class="row"><span>Reward coins</span><b class="n">${S.p.coins}</b></div></div></div>
         <div><h3>What ${REST} can see</h3>
@@ -597,8 +599,8 @@
       if (S.screen === "passport" && (v === "safe" || v === "history")) S.edit = true;
       if (v === "game") { if (!S.g || S.g.phase === "over") newGame(); if (!S.x || !S.x.pair.every(p => p.bot ? members().length < 2 : who(p.id))) newXO(); } go(v); },
     leave: () => { SFX.tap(); go(S.back); },
-    sound: () => { S.sound = !S.sound; localStorage.setItem("fp.sound", S.sound ? "on" : "off"); SFX.tap(); render(); },
-    theme: () => { const t = document.documentElement.dataset.theme === "dark" ? "light" : "dark"; document.documentElement.dataset.theme = t; localStorage.setItem("fp.theme", t); SFX.tap(); render(); },
+    sound: () => { S.sound = !S.sound; SFX.tap(); render(); },
+    theme: () => { const t = document.documentElement.dataset.theme === "dark" ? "light" : "dark"; document.documentElement.dataset.theme = t; SFX.tap(); render(); },
     waiter: () => { if (S.waiter) return; S.waiter = true; SFX.bell(); toast(`Waiter's coming to table ${TABLE}`); render(); setTimeout(() => { S.waiter = false; render(); }, 6000); },
     signup: () => { const name = S.su.name.trim(), digits = S.su.phone.replace(/\D/g, "");
       if (!name || digits.length < 10) { SFX.nope(); return toast("First name and a 10-digit mobile"); }
@@ -608,7 +610,7 @@
     tapIn: () => { SFX.done(); buzz(30); document.getElementById("puck").classList.add("go");
       setTimeout(() => { if (stored()) { S.p = Object.assign(newProfile(), stored()); S.saved = true; } S.back = "tap";
         const first = S.justBuilt; S.justBuilt = false; go(first ? "table" : "reveal"); }, 520); },
-    sample: () => { S.p = returningGuest(); S.p.name = "Sam"; S.p.stamps = ["history", "taste", "safe"]; S.saved = false; S.justBuilt = true; S.back = "tap"; stampReveal(); SFX.win(); confetti(); },
+    sample: () => { S.p = returningGuest(); S.p.name = "Sam"; S.p.stamps = ["history", "taste", "safe"]; S.saved = true; S.justBuilt = true; S.back = "tap"; stampReveal(); SFX.win(); confetti(); },
     import: k => { S.busy = k; SFX.load(); render(); setTimeout(() => { importHistory(S.p, k); award("history"); S.busy = null; persist(); SFX.done(); if (S.screen === "history") render(); S.fresh = null; }, 950); },
     shareSet: k => { S.p.share[k] = !S.p.share[k]; persist(); SFX.tap(); render(); },
     diet: v => { S.p.diet = v || null; SFX.tap(); render(); },
@@ -679,7 +681,7 @@
     convert: () => { if (!S.p.coins) return; S.p.wallet += S.p.coins; toast(`${rupee(S.p.coins)} added to your wallet`); S.p.coins = 0; persist(); SFX.coin(); render(); },
     rate: v => { const [id, r] = v.split("|"); S.fb[id] = r; r === "love" ? SFX.like() : r === "no" ? SFX.nope() : SFX.tap(); render(); },
     finish: () => { Object.entries(S.fb).forEach(([id, r]) => feedback(S.p, dish(id), { again: r !== "no", spice: "right", expect: r === "love" ? "better" : r === "no" ? "worse" : "same" })); persist(); ACT.end(); },
-    revoke: () => { localStorage.removeItem(KEY); ACT.end(); },
+    revoke: () => { ACT.end(); },
     end: () => { SFX.tap(); stopGame(); S = { ...S, ...fresh(), run: S.run + 1, p: newProfile(), saved: false, justBuilt: false, su: { name: "", phone: "" }, back: "tap", edit: false }; go(stored() ? "tap" : "signup"); },
   };
 
