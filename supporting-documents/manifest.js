@@ -208,7 +208,7 @@ const SUPPORTING = {
     {
      "name": "food-passport-prd.md",
      "path": "supporting-documents/week-2/prd/food-passport-prd.md",
-     "kb": 17
+     "kb": 32
     }
    ]
   },
