@@ -86,10 +86,11 @@
                  ["/assignment", "📋 26 Nov assignment", "Shareability demand/supply worksheet"],
                  ["/prd", "🧭 Discovery PRD", "Worker welfare, on the template"]] },
     2: { eyebrow: "Week 2 · Restaurant discovery · Food Passport",
-         intro: "The Food Passport PRD, the clickable prototype built from it, and the design flow that records every screen.",
-         note: "",
+         intro: "The Food Passport PRD, the clickable prototype, and the research the team gathered for the restaurant case study.",
+         note: "Raw interview recordings and the workbook of raw interview notes are not published here: they name interviewees, including children.",
          tiles: [["/food-passport", "🍽 Food Passport prototype", "Clickable MVP on mock data"],
-                 ["/supporting-documents/week-2/prototype/design-flow", "🗺 Design flow", "Screens, flow and what is not built"]] }
+                 ["/prd?week=2", "🧭 Food Passport PRD", "Helping a table decide together"],
+                 ["/supporting-documents/week-2/prototype/design-flow", "🗺 Design flow (first version)", "The earlier five-step prototype"]] }
   };
   const wk = WEEKS[new URLSearchParams(location.search).get("week")] ? new URLSearchParams(location.search).get("week") : "1";
   const W = WEEKS[wk];

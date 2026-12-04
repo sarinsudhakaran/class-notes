@@ -100,7 +100,15 @@
 
 <script>
   const slug = s => s.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
-  fetch("/prd.md")
+  const W2 = new URLSearchParams(location.search).get("week") === "2", SRC = W2 ? "/supporting-documents/week-2/prd/food-passport-prd.md" : "/prd.md";
+  if (W2) {
+    document.title = "Food Passport PRD";
+    document.querySelector(".hero .eyebrow").textContent = "Week 2 case study · PRD";
+    document.querySelector(".hero h1").textContent = "Food Passport PRD — helping a table decide together";
+    document.querySelector(".hero p").textContent = "Agreeing on what to order is the slow part of a group meal. This PRD covers the discovery, the hypothesis and how to test it, the journey, the solution and the first version.";
+    document.querySelector(".actions").innerHTML = '<a class="btn" href="/">&larr; Class notes</a><a class="btn" href="/food-passport">Open the prototype</a><a class="btn" href="/supporting?week=2">Week 2 documents</a><a class="btn" href="' + SRC + '" download="food-passport-prd.md">&darr; Download .md</a>';
+  }
+  fetch(SRC)
     .then(r => r.ok ? r.text() : Promise.reject(r.status))
     .then(md => {
       const doc = document.getElementById("doc");

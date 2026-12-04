@@ -1,0 +1,1401 @@
+Restaurant Interviews: Patterns and Observations
+Dec 3, 2026 · @Someone
+Final decision (3 December): casual dining with alcohol included, about 200 guests; the opportunity space is decision intelligence; the problem is uncertainty about what I, or my group, will enjoy from this menu. The doc reads in the order the work happened: research findings first, then the problem definition and first convergence, then the Final call.
+Summary
+People go to a restaurant for the food and the people serving it, not for the ordering technology. Digital ordering helps only when it removes a wait, and it hurts when it is half-built. These findings come from 32 interviews and field notes across 10 interviewers.
+1.  Food first, technology second. A broken QR code and a paper menu did not stop Haldiram's from out-drawing Burger King. Most people rank food, then service, then ambience.
+2.  The waiter is the menu guide. About 18 of 32 rows value a person who recommends dishes, explains unfamiliar names, handles dietary requests and checks back. QR ordering removes that, and people notice.
+3.  QR menus fail in predictable ways. Login or OTP walls, dead phones or poor network, PDF or WhatsApp menus, items shown as available when they are not, and "view on phone, order with waiter" half-flows.
+4.  Waiting with no visibility is the most common pain. People wait for a table, a waiter, the food and the bill, and nobody tells them how long. One note puts it plainly: "zero visibility post ordering".
+5.  Group ordering is a real job with no good tool. The host collects everyone's choices. Physical menus win when parents are at the table. QR wins for a group of peers, because everyone adds to one cart. There is no single way a group orders, and each persona prefers a different one.
+6.  Special requests get lost. Spice level, no onion or garlic, vegan and allergens travel by word of mouth to the kitchen. Wrong items, including meat served to a vegan twice, break trust for good. The cause is coordination between table staff and the kitchen: there is no structured way to take special requests. 
+7.  Paying works; billing does not. UPI is seamless. The friction is waiting for the bill, checking a bill against a digital order, service charge, tips, and dine-out discounts the restaurant refuses to honour. The bill is not transparent and nobody tracks who ordered what, so the payer is left anxious and frustrated. 
+No one in the data described an actual fine-dining visit. Fine-dining findings below are expectations only.
+Who we spoke to
+32 rows: 24 customers, 7 owners or staff, and 1 field observation. Casual dining dominates. QSR, cafes and bakeries are well covered. Pubs and breweries come up only as side mentions, and fine dining only as an expectation.
+Interviewer
+Rows
+Who
+Categories covered
+Keerthi
+7
+Customers (Users 1–7)
+Casual dining, Cafe, Pub/Brewery, QSR
+Sohan
+5
+2 store managers, 1 owner, 1 customer, Vanita (customer)
+Cafe, Bakery, South Indian QSR, Legacy eatery
+Anil
+4
+3 customers, 1 barista (Santosh)
+Casual dining, Roadside eatery, Cafe
+Sonam
+3
+Customers (Sarika, Shreya, ZooZoo)
+Casual dining (North Indian family), QSR
+Himanshi
+3
+Own visit, a friend, Mahi
+Casual dining, Restaurant-bar, QSR/drive-through
+Osho
+3
+Rahul, Seema, Haldiram's vs Burger King observation
+QSR/Food court, Casual dining, Dhaba
+Abhinav
+3
+1 store manager (Sujata), 1 operator voice note, Arnab
+Bakery, Casual dining (operator view), QSR
+Vikas Mayya
+2
+1 owner (Gangadhar), 1 customer (Pruthviraj)
+Udupi QSR, Casual dining
+Sarin
+1
+Customer (vegan)
+Casual dining (pizzeria), Vegan cafe
+Rohit
+1
+Friends + one restaurant
+Casual dining (inferred)
+The "On call interviews" tab holds short notes on Vanita, Seema and Himanshi's interviewees. These are merged into the matching rows. Arnab's transcript (Abhinav) cuts off after the first answer.
+Patterns and themes
+Ten themes came up. Each one lists roughly how many of the 32 rows raised it and who said it, with the counter-view where one exists.
+1. Food and taste decide; technology does not (about 13 of 32)
+• Haldiram's had a broken table QR ("store is closed" while open, plus a convenience charge) and a paper menu. Burger King opposite had a working kiosk and QR. Haldiram's still had more people (Osho, field observation).
+• "Good food matters, technology doesn't" (Rohit's friends). "OK with a digital menu as long as the food is good" (Keerthi, User 1).
+• People rank food first when choosing and when returning: Keerthi User 3, Sonam's ZooZoo and Shreya, the Nandhana family ("spicier, like home"), and Sarin's vegan interviewee.
+• At Anna's Idli there is no menu card, no tablet and no QR. The smell and the open counter bring people in (Sohan).
+• Owners say the same: "Quality cannot be compromised" (Gangadhar, Udupi). Bad food triggers a complaint; slow service is forgiven once good food arrives (Nandhana interviewee).
+2. People want a human guide, not just a menu (about 18 of 32)
+• Waiters recommend dishes, explain unfamiliar names and say what regulars order: Keerthi Users 5, 6 and 7, Mahi, Himanshi's friend, the Nandhana family, Sarika, ZooZoo, Vanita, Seema.
+• Small personal touches create loyalty. An Amritsar owner asked "Where are you from?" A Thai server noticed a guest searching ChatGPT and named the pea eggplant in the curry (Keerthi, User 6).
+• QR ordering removes this. "Waiters have no clue; we refer to Zomato" (User 6). "With QR, nobody gives an opinion; you have to call staff over" (ZooZoo).
+• A barista says tastings and suggestions move people off their default order and sold bulk coffee beans (Santosh, Anil).
+• Counter-view: some prefer no interaction. A guest at a new place wants to order without being judged by people who know her family (Anil, Nandhana interviewee). Others feel pressured by a waiting waiter (Keerthi, User 4), or Google a dish before asking anyone (Jyothis).
+3. QR menus break in predictable ways (about 17 of 32 raised a problem; about 8 liked QR)
+• Login walls. You need an OTP, an app download or a WhatsApp code just to read the menu (Keerthi Users 3 and 6, Burger King table QR, Vishnu). Some people share their number freely (Jyothis, Nandhana interviewee).
+• Phone, battery, network. Dead phones, a basement food court with no signal, slow loading, or no phone carried at all (Keerthi User 2, Vishnu, Rahul, Sarika).
+• Badly built menus. Menus open as a Google Drive file or are poorly structured, and checkout steps do not work (Vanita, Sohan's notes, Abhinav's operator).
+• Half-digital flows. View on the phone, then wait for a waiter to order, then wait again for the bill (Keerthi User 2, Shreya, User 6). "If you go QR, go QR the whole way" (Vishnu).
+• Stale stock. The QR shows everything as available, so staff must walk over and say an item is out (Santosh, Vishnu).
+• Phones at the table. The phone pulls diners into scrolling and away from each other (Seema, Himanshi, Mahi, Santosh).
+• Who liked QR: no waiting for a waiter to order or bring the bill (Jyothis, Keerthi Users 4 and 7). Better photos (User 5). One shared cart for a group of friends (User 5, Vishnu, Rahul). A fully online cafe was "smooth, no waiting for the bill" (User 2).
+4. Waiting, with no visibility, is the most common pain (about 15 of 32)
+• For a table. 10 minutes while three uncoordinated staff set a table (Keerthi User 2). Standing on the footpath at Truffles (User 6). Elders waiting outside even with a booking (Vanita). A Zomato time slot not honoured (Abhinav's operator).
+• For a waiter. Seated and then ignored (Nandhana interviewee). Calling repeatedly to place an order, or servers who stick to assigned tables (Seema). Overlooked when short-staffed (Mahi, Himanshi).
+• For food. Nobody states the wait, and patience ends at 15–20 minutes (Nandhana interviewee). One hour for food, all served at once (Keerthi User 3). A large reserved table served first (User 4).
+• For the bill. 10–15 minutes just to pay (Keerthi User 5). "I hate waiting for the bill" (Jyothis).
+• What works: Dough Bros hands out paper menus in the 30-minute queue and keeps checking back, so people do not leave (Sarin). A server who quotes "20 minutes" up front keeps guests patient (Keerthi User 4).
+5. Group ordering is a job, and the host does it (about 9 of 32)
+• One person orders for the whole table: the host at a 20-person birthday (Shreya), the daughter-in-law for family (Nandhana interviewee), Vanita making sure everyone has seen the menu and been captured.
+• Physical menus win when parents or elders are present. Elders are not comfortable with QR, and passing one phone around or logging in on every phone adds friction (Sarika, ZooZoo, Keerthi User 7).
+• QR wins for a group of peers. Everyone adds to one cart and nobody confuses the waiter (Keerthi User 5, Vishnu, Rahul).
+• Large orders taken by a waiter are prone to mistakes (Sohan's notes).
+6. Special requests and order accuracy (about 11 of 32)
+• People routinely ask for less spice, no onion or garlic, a specific rice, less oil, vegan swaps and allergen checks (Seema, Nandhana family, Sarin, ZooZoo).
+• These requests travel by word of mouth and often do not reach the chef (Abhinav's operator). Where online orders dominate, the kitchen makes a standard dish and customisation disappears (Keerthi, User 6).
+• Wrong orders: meat served to a vegan from two places, with the label saying vegan (Sarin). A wrong item found after leaving a drive-through (Mahi). Mixed-up orders (Himanshi). Bottled water charged when warm water was asked for (Keerthi, User 2).
+• A mistake on a QR order is harder to fix, because there is no familiar face to chase (Jyothis).
+7. Menus lack the information people need (about 12 of 32)
+• Photos: Nandan's Cafe customers, Pruthviraj ("pictures tell you what you'll eat"), Jyothis.
+• Ingredients and a one-line description: Pruthviraj, Jyothis, ZooZoo. "Names don't resonate with what they serve" (Nandhana interviewee).
+• Portion size: neither the menu nor the server knew it (Keerthi, User 6).
+• What is popular: people check Swiggy or Zomato for most-ordered items, even at a restaurant with a printed menu (Jyothis, User 6).
+• Clear diet labels: a clear veg and meat split made ordering easy (Himanshi). Vegans trust HappyCow because restaurants must register to be listed (Sarin).
+• Price: on QR "you don't notice the cost" (Keerthi, User 5). Digital menus stay up to date on new items and prices (Nandhana interviewee).
+8. Paying is solved; billing is not (about 16 of 32)
+• UPI, cards and Apple Pay are fast and trusted (Keerthi Users 1, 5 and 6, Vishnu, Gangadhar, Sarin, Himanshi).
+• Bill checks: with QR ordering the bill comes from the counter and cannot be checked against the order without logging in again. Staff sometimes add items, VAT or tips (Keerthi, User 3).
+• Service charge and tips: asking to remove a non-mandatory service charge feels awkward (User 6). Cashless avoids the "keep the change" moment after a bad meal (Nandhana interviewee).
+• Discount mismatch: a Zomato dine-out discount is refused at the door (Keerthi, User 5). Others use Swiggy Dineout or Zomato Gold for offers (User 7, Seema, User 4). Swiggy Pay is rising (Santosh).
+• Network: payment fails without network, and refunds come later (Sujata, Rahul).
+• Preferences differ: some prefer to pay at the counter, or before the service (Vanita, Sohan's notes). Splitting by share or item at the table works well (Mahi).
+9. Hygiene, ambience and basics (about 12 of 32)
+• A clean washroom is a test: one family checks it before ordering (Nandhana interviewee). Washrooms disappoint often (Keerthi Users 1, 3 and 4).
+• An open kitchen signals cleanliness (Keerthi User 1, Anna's Idli).
+• Noise matters: music should stay in the background (Keerthi Users 1 and 3). Loud celebrations and crying children spoil a meal (Mahi, Seema).
+• Missing napkins and cutlery mean the restaurant has "lost its fine-dine etiquette" (Keerthi, User 6). A well-dressed waiter signals training (Nandhana interviewee).
+• Ambience is now a differentiator in Bangalore: glass rooms, waterfalls, themes (Keerthi, User 7). Small gestures like a welcome drink make a large bill feel worth it (Seema).
+10. Operators struggle with staff, stock and delivery pressure (about 8 of 32)
+• Labour: finding staff is the main issue at an old eatery (Pushpavihar). One barista runs a cafe alone and misses QR orders while upstairs (Santosh).
+• Stock and inventory: no easy way to turn off an item on the QR menu (Santosh). No tracking of utensils, theft or ingredient expiry; spoiled stock is found in the morning (Abhinav's operator).
+• Delivery crowds out dine-in: 100 Zomato riders block the entrance at Meghana's; delivery bags fill the guest waiting bench at Truffles; one kitchen serving both means dine-in suffers (Keerthi, User 6).
+• Context sets readiness: Gangadhar sees little need for QR in a mid-level area. Self-service gets far fewer complaints than the table-service section.
+• Feedback shapes the menu: customers suggest items and the bakery stocks them (Sujata).
+Differences by restaurant category
+The format sets the expectation. At QSRs people want speed and accept screens. At sit-down places they want a person. Cafes sit in between.
+Category
+What people want
+Main friction
+Attitude to digital ordering
+Casual dining (no alcohol, all ages; family, North Indian, biryani, Italian)
+Taste, a waiter who recommends, room for dietary requests, a quiet table
+Waiting for a table, waiter, food and bill; host ordering for a big group; half-digital QR
+Split. Elders and big families prefer physical menus; young groups like a shared QR cart
+QSR and food court
+Speed, known items, pick up and go
+Collecting from several counters; queues; wrong items in drive-through; extra QR fees; network in basements
+Accepted. Kiosks and order-ahead apps are fine "for grab and go"
+Cafe and bakery
+Calm space, coffee smell, a small menu, staff who suggest
+One staff member misses QR orders; no out-of-stock toggle; phones pull people back in
+Mixed. Good for small fixed menus and introverts; some still prefer physical or wall menus
+Pub and brewery
+Fast reorders in a busy room
+Food takes 15–20 min; bill takes another 10–15 min; no waiter contact at all
+Most accepted. QR ordering at the table is expected here
+South Indian QSR, roadside, dhaba
+Fast, cheap, familiar food, open counter
+Few; owners cite labour shortage
+Little need. No menu, price known by habit, UPI at the end
+Fine dining (expectations only)
+Greeting, prompt menu, recommendations, attentive servers, napkins and cutlery
+Not observed directly
+Not discussed. Human service is the point
+The data has no direct fine-dining visit, and pubs and breweries appear only as side mentions. Both need dedicated interviews before drawing firm conclusions.
+Observations table
+One row per interview or observation. The interviewee is in brackets. Categories marked "inferred" were not stated and were judged from the notes.
+Interviewer
+Restaurant category
+Observations
+Keerthi (User 1)
+Casual dining (inferred)
+• Rated last visit 8/10 on ambience, food and service
+• Good restaurant = clean, open kitchen, background-level music, good washroom
+• Stays or leaves based on service, food, ambience, in that order
+• Physical menu is more tactile and creative; fine with digital if food is good
+• Expects staff to be polite; UPI payment is convenient
+Keerthi (User 2)
+Casual dining; also an all-digital cafe
+• Waited 10+ min while 3 uncoordinated staff set the table
+• Digital-only menu, but ordering still through the waiter; phones were low on charge, so ordered quickly
+• Asked for warm water, got Rs 150 bottled water poured anyway and still paid for it
+• Bill carried 10% service charge
+• Digital menus are a hassle with low battery or poor network
+• A fully online cafe (order + pay) was smooth with no wait for the bill; wants paperless billing
+• Leaves fast over poor hygiene, bad smell, indifferent staff
+Keerthi (User 3)
+Casual dining (family, group of 14)
+• 4-hour family dinner; staff did not disturb loud celebration; slow soft music liked
+• Food was average; food is the main reason to go
+• Prefers packaged water; dislikes smelly or marked glasses
+• Disturbed by crying kids, loud diners and staff moving around
+• Digital-menu place: food took ~1 hour, all served at once, told not to order in rounds
+• Having to download an app and register per table is a waste and brand promotion
+• Cannot cross-check a counter bill against a QR order; managers add items, VAT, tips
+• Restaurant washrooms are rarely clean
+Keerthi (User 4)
+Casual dining (inferred)
+• Told 20 min wait; a large reserved table was served first; waited patiently
+• Wash basin broken, temporary set-up disappointing
+• Wants calm, fast service, clean, enough waiters who listen
+• Prefers digital menu: more hygienic, faster, no pressure from a waiting waiter
+• Prefers paying via Swiggy or Zomato
+Keerthi (User 5)
+Cafe (pet cafe, Auroville); also biryani restaurants and pubs
+• Went for the cats and dogs for her daughter; food was average, ambience great
+• Staff walked them through the pets and the menu together; ordered what staff suggested without reading the menu
+• Big menus and new cuisines make guests easy to steer
+• South Indian biryani places: many staff, fast service, better food
+• Western places and pubs: 15–20 min for food, 10–15 min more for the bill
+• QR good for groups of 6–10: one shared cart, better photos
+• On QR you don't notice the price
+• Avoids McD and Burger King as processed; likes California Burrito build-your-own
+• Zomato dine-out discount sometimes refused by the restaurant
+Keerthi (User 6)
+Casual dining (everyday restaurant); fine-dine expectations
+• Scanned menu; waiters had no clue, so relied on Zomato reviews
+• OTP and WhatsApp login just to read the menu is inconvenient; fine with digital if no login
+• No portion size on the menu, and the server did not know it either
+• Customisation gone because the kitchen is busy with online orders
+• Awkward asking to remove a non-mandatory service charge
+• Dining standards worse than 2010: no napkins or cutlery on the table
+• Delivery riders block Meghana's entrance; delivery bags fill Truffles' waiting bench; queue on the footpath
+• Wants separate cloud kitchens for delivery
+• Personal touch builds loyalty: Amritsar owner's chat; Thai server naming the pea eggplant
+Keerthi (User 7)
+Casual dining (Pasta Street); also brewery (ICB) and QSR
+• Chose by Google reviews; staff gave a baby chair
+• Italian names unfamiliar; asked the waiter and stuck to known dishes
+• Paid via Swiggy Dineout for the discount
+• Digital menu at ICB: order instantly without waiting for a waiter
+• Bad side: passing phones or logging in on every phone; parents struggle
+• Hospitality = welcome, waiting area, specials, asking for feedback
+• Ambience is now the differentiator in Bangalore
+• QSRs are impromptu, food-court choices; value for money often poor; South Indian QSRs reliably good
+Sohan (Nandan's Cafe, store manager)
+Cafe
+• Customers prefer physical menus to see photos and ingredients, even when a QR is offered
+• Daytime crowd 20–35 years; evening crowd 30+
+Sohan (Benz Cookies, store manager)
+Bakery (counter)
+• Cookies displayed on the counter; small menu only on the wall
+• Offers and payment options also posted on the wall; works well for a small menu
+Sohan (Anna's Idli, customer)
+South Indian QSR (open counter)
+• No menu card, tablet or QR
+• The chutney and dosa aroma and the visible open counter are the draw
+Sohan (Pushpavihar, owner)
+Legacy eatery (casual dining, inferred)
+• Old place; customers are comfortable with the experience as it is
+• Main problem is labour shortage
+Sohan (Vanita)
+Cafe (Starbucks); casual dining with family
+• Starbucks counter is quick even with a queue; cashier takes a specific order and payment
+• Sticks to the same order; would sample a new flavour but not necessarily buy
+• Prefers physical menu and a person over QR; happy to pay by phone
+• QR problems: poorly structured menus, broken checkout pages
+• With family: wants seating without elders waiting outside, even with a booking
+• Collecting everyone's order is a task; food wait matters more with family
+• Notes: "zero visibility post ordering"; large orders invite waiter mistakes
+Anil (Jyothis)
+Casual dining (QR ordering)
+• Likes QR: order, reorder and request the bill from the phone; food in 5–10 min
+• Hates waiting to catch a waiter for the bill
+• QR loses the personal touch, but she can still ask for suggestions
+• Explorer; Googles unfamiliar dishes before asking staff
+• Wants food photos and 1–2 line descriptions like Swiggy
+• Checks Swiggy and Google for most-ordered items; saves Instagram reels
+• Mistakes on QR orders are harder to chase: no familiar face
+• Fine sharing phone number; rarely uses offers; not the group's orderer
+Anil (Vishnu)
+Roadside eatery; casual dining with QR (group); pubs
+• Eats at a cheap roadside stall daily: fixed meal, price told at the end, UPI
+• Not a fan of QR: no internet means no ordering
+• QR must show live stock; with a waiter you can ask what's available
+• QR fine at bakeries or small fixed menus
+• QR is easier for groups: everyone orders, no confusing the waiter
+• "Go QR the whole way": stock, table number, everything; not half-done
+• Avoids sharing phone number; gets monthly WhatsApp ads
+Anil (Nandhana family diner)
+Casual dining (biryani, family of 7); cafe in Pondicherry
+• Regular; same order each time; trusts one familiar waiter for new items
+• Orders for the whole family; asks about rice type, oil and spice
+• Menu names don't describe the dish; Googles or asks ChatGPT
+• Checks the washroom before ordering; judges staff by dress; avoids crowds
+• Nobody states the wait; patience ends at 15–20 min; has been seated and ignored
+• At new places prefers QR so nobody judges her choices
+• Digital menus are more up to date on new items and prices
+• Cashless avoids awkward tipping; fine sharing number for menus
+Anil (Santosh, barista)
+Cafe
+• Ex-Starbucks; now runs a QR-only cafe alone
+• QR lets one person run the cafe, but he misses orders when away
+• No easy way to mark items out of stock; has to tell guests after they order
+• Customers default to known drinks; suggestions and tastings drive upsell and bean sales
+• People come to escape phones, then order on phones; QR suits introverts
+• Payments: card, cash, digital; Swiggy Pay rising
+Sarin (Monika)
+Casual dining (Dough Bros pizzeria, Galway); vegan cafe
+• Vegan; chooses by vegan options and cleanliness; sticks to known places
+• No reservations; 30-min queue; staff hand out paper menus and check back so people stay
+• Asked staff to swap egg items and check allergens; paid by Apple Pay
+• Order taken only when a table frees; drinks immediate, food in 10–15 min
+• No feedback mechanism after the meal
+• Uses Google plus HappyCow; trusts HappyCow's registered vegan labels
+• Pays a premium at a vegan cafe for peace of mind
+• Served meat in vegan orders at two places; will never return
+Rohit (friends + one restaurant)
+Casual dining (inferred)
+• Good food matters; technology doesn't
+• Trust restaurants on food quality and quantity, not apps; unhappy with app charges
+• Empathy and instant serving improve the experience
+• Not everything is fresh; frozen food cooked on demand
+• Music and vibe make it better
+Himanshi (own visit)
+Casual dining (Italian, full service, Canada)
+• Chose by Google reviews and a friend; called ahead
+• Greeted, seated, assigned a server, given water
+• Physical menu clear, readable, gratuity rule shown, veg and meat clearly split
+• Server memorised the order; 15 min wait felt fresh
+• Physical menu kept them off phones
+• Server brought the bill with a POS; tip and Apple Pay at the table
+Himanshi (friend)
+Restaurant-bar (Cactus)
+• Reservation checked, table given, ordered with a waiter
+• Waiters checked in; food was fresh
+• Staff explained unfamiliar dishes patiently
+• Recalled waiting ~10 min for a menu at an Indian restaurant
+Himanshi (Mahi)
+Pub or bar (Goodfellas pizzeria and bar); QSR and drive-through
+• Walk-in, seated, menus, drinks asked; liked professional service
+• First visit: unfamiliar names; waitress helped him choose
+• Accent barrier in Quebec made repeated questions uncomfortable
+• Prefers asking a waiter over searching on the phone
+• Loud celebrations, late food, mixed orders, being overlooked when short-staffed
+• Quick stops: order ahead in app, pick up
+• Wrong drive-through item found later wipes out the time saved
+• Split bill by share or item with table POS
+Osho (Rahul)
+QSR and food court
+• Uses food courts for snacks, restaurants for birthdays and proper meals
+• Likes table QR: time to decide, nobody standing over you, bill on phone or WhatsApp
+• Liked DropTheQ concept (table number auto-filled, delivery to table) until fees reached Rs 20–25
+• Won't pay a fee when the counter is a few steps away
+• Basement food courts: no network, failed orders, delayed refunds
+• Starbucks Wi-Fi auto-connect solves this
+• "Order ready" WhatsApp messages remove queueing
+Osho (Seema)
+Casual dining; food court; QSR drive-through; dhaba; fine-dine expectations
+• Dining out is time together; QR pulls her into scrolling
+• Food court: likes variety, dislikes collecting from several counters
+• McD: knows the order, prefers drive-through
+• Fine dining: expects greeting, recommendations, clean table, prompt menu
+• Has to call repeatedly for service; servers stick to assigned tables
+• Asks for less spice for her child, no onion or garlic for her mother-in-law; not always accommodated
+• Welcome drink and a parting treat make a big bill feel worth it
+• Books via Swiggy Dineout or Zomato Gold and looks for offers
+Osho (Haldiram's vs Burger King observation)
+QSR (mall food court)
+• Haldiram's table QR broken ("store closed"), carries a convenience charge; paper menu and waiter
+• Burger King: working QR but needs login; kiosk with no login, QR or card pay, tent-card number
+• Haldiram's still had more people
+• Hypothesis: food and taste are the value; everything else is secondary
+Vikas Mayya (Gangadhar, owner)
+Udupi QSR (self-service + AC table service)
+• Self-service has almost no problems; AC service section has small issues
+• Complaints are about food, or 10–15 min delays at rush hour
+• Quality cannot be compromised; customers ask for exchanges
+• No QR menu: area and business level not ready; some guests just ask "what do you have?"
+• No billing or payment issues
+Vikas Mayya (Pruthviraj)
+Casual dining (full service)
+• Strongly dislikes QR menus; book-style physical menus are best
+• Wants ingredients listed under each dish
+• Likes food pictures (as at McDonald's)
+• Dislikes kiosks and fast-food chains; wants a seated table and a server
+Sonam (Sarika)
+Casual dining (North Indian family, group of 4); cafes
+• Greeted, seated, asked to scan the menu; it opened fine
+• Regular places: plays safe; good-vibe cafe: tries one new thing
+• Asks staff for specialities, regulars' picks, spice level
+• Bigger group = stronger need for a physical menu; family not comfortable with QR
+• QR can load slowly; doesn't always carry her phone, so waits for her husband's
+• QR content matches the physical menu; asks staff when unsure
+Sonam (Shreya)
+Casual dining (birthday, group of 20)
+• Poor service, slow food, small portions, average taste
+• Physical menu; staff asked about garlic preferences; nothing for kids
+• As host, had to decide for everyone; ordered repeats of the same dishes
+• Even after scanning, order is still taken in person
+• McD counter is slow; kiosk needs following steps but manageable; pays via GPay
+Sonam (ZooZoo)
+Casual dining (North Indian family, group of 10–15)
+• Service quick, ambience fine, food not up to the mark
+• Physical menu because parents don't use online menus
+• Waiter suggested dishes; his description didn't match the taste
+• Chef cut malai kofta into small pieces for a big group: disappointing
+• Asks for specialities and popular dishes; ingredients only at specialty places
+• Screens fine for fast food; physical menu with short descriptions for restaurants
+• QR gives information but no opinion; orders at least one new dish in four
+Abhinav (Sujata, store manager)
+Bakery (New Pune Bakery)
+• Expanded to tea, coffee, snacks and seating so families and office staff stay
+• Veg puff is the best seller
+• Customers suggest items from other brands; stocking them raises quality and footfall
+• Payments mostly online; only issue is network
+• Mix of repeat and new customers from mall, hospital and offices
+Abhinav (operator voice note)
+Casual dining (operator view, inferred)
+• Waiting list kept on paper; Zomato time slots not honoured
+• Customisations (e.g. not spicy) passed by word of mouth and lost before the chef
+• No tracking of utensils, theft, procurement or ingredient expiry
+• Staff are not tech-savvy; tools must be simple
+• QR that opens a Google Drive file is useless; wants QR ordering into the system with notes
+• Wants easy +/- reorder and smart add-on suggestions (roti, rice)
+Abhinav (Arnab)
+QSR (Burger King)
+• Likes specific Burger King items
+• Transcript cuts off after entry; ordering and payment not captured
+Opportunity spaces
+The biggest opportunity is not a better menu. It is closing the gaps around the order: what happens after you order, what reaches the kitchen, and how the bill comes. Nine spaces follow, ranked by how many rows support them and how well they fit the entry-to-exit ordering scope.
+#
+Opportunity (How might we…)
+Evidence from the interviews
+Rows
+Who benefits
+Best fit
+1
+…give guests visibility and control after they order: order status, expected wait, a call-waiter button, request the bill?
+"Zero visibility post ordering"; no one states the wait, and patience ends at 15–20 min; seated then ignored; 10–15 min wait just for the bill; waiter must be caught
+~15
+Families, groups, anyone in a busy room
+Casual dining, pubs, breweries
+2
+…make QR ordering complete or not at all: no login, live stock, table number, order straight to the kitchen, reorder with +/–?
+OTP and app walls; Google Drive menus; "view on phone, order with waiter"; items shown that are out of stock; "go QR the whole way"
+~17
+Guests and lean-staffed outlets
+Cafes, casual dining, pubs
+3
+…get special requests to the kitchen exactly as asked: spice, no onion or garlic, vegan, allergens?
+Requests passed by word of mouth and lost; vegan served meat twice; customisation dropped under delivery volume; families ask about rice, oil, spice
+~11
+Diet-restricted guests, families with elders and kids
+All sit-down formats
+4
+…let a table order together, including people who won't use a phone?
+Host orders for 7–20 people; elders struggle with QR; passing one phone or logging in on every phone; peers like one shared cart
+~9
+Hosts of family and group meals
+Casual dining (family)
+5
+…put the waiter's knowledge into the menu without removing the waiter: photos, a one-line description, portion size, most-ordered, staff picks?
+Unfamiliar names; no portion size; people check Swiggy or Zomato for popular dishes; QR "gives information, not opinion"; staff suggestions drive upsell
+~12 (18 value the human guide)
+Explorers, first-time visitors; outlets selling more
+Casual dining, cafes, specialty cuisines
+6
+…make the bill clear and easy to pay at the table: itemised, matching the order, split by item or share, discounts honoured?
+Can't check a counter bill against a QR order; extra items, VAT, tips added; awkward service charge talk; Zomato discount refused at the door
+~10
+Groups, price-conscious guests
+Casual dining, pubs
+7
+…turn waiting for a table into useful time: digital waitlist with ETA, menu or pre-order in the queue, bookings honoured?
+Footpath queues; elders standing outside despite a booking; Zomato slots not honoured; Dough Bros hands out menus in the queue so people stay
+~6
+Families with elders; busy outlets
+Popular casual dining
+8
+…give small teams simple tools: turn off an item in one tap, alert staff to new orders, track stock and expiry?
+Barista alone misses QR orders; no out-of-stock toggle; spoiled stock found in the morning; labour shortage; staff not tech-savvy
+~8
+Owners and staff
+Cafes, bakeries, small restaurants
+9
+…let food-court guests order from several outlets in one go and collect without queueing, at no extra fee?
+Collecting from many counters; DropTheQ liked until a Rs 20–25 fee; basement network failures; "order ready" WhatsApp messages valued
+~4
+Friends and families at malls
+QSR, food courts
+Where to start
+The build order is in Convergence, at the top of this doc.
+Guardrails from the data
+• Food comes first. No ordering feature brought people to Burger King over Haldiram's. Technology should remove friction, not try to be the draw.
+• Augment the waiter, don't replace them. About 18 of 32 rows value a human guide. Tools should free staff time for recommendations and check-ins.
+• No login to read or order. A login wall is the single most named QR complaint.
+• Keep a non-phone path. Elders, guests without a phone, low battery and basement network all need a physical or staff fallback.
+• Keep phones off the table where possible. Ordering should take seconds, then let people get back to each other.
+What would make these stronger
+• No fine-dining visits and only side mentions of breweries. Interview both before building for them.
+• Most evidence is from guests. Talk to more owners and kitchen staff to test 2, 3 and 8.
+Triangulation with market data
+The market data backs the focus on what happens around the order and points the build at casual dining, not pubs. Casual dining is 49% of the organised market and earns the most per outlet, which lifts visibility (1) and group ordering (4). One new space (10) comes from the delivery data.
+Source: India Restaurant Formats: Growth and Unit Economics, which draws on NRAI IFSR 2019 and 2024, FICCI-Technopak, Swiggy-Kearney 2025, ICRA, Redseer, MoSPI, ANAROCK and company filings. Post-COVID growth ranges are operator estimates, so read them as direction. Spend per person is read off a chart and rounded. No source publishes table turns or revenue per table.
+Formats: market against interviews
+Format
+Size (FY19, ₹ cr)
+Share of organised market (2025)
+Spend per person (₹, 2017)
+Seats per outlet (examples)
+Growth before → after COVID
+What the interviews say
+Read
+Casual dining (no alcohol, all ages)
+60,255 (largest)
+49%
+about 250–500 affordable, 500–1,000 premium
+about 100–200 at chains (Barbeque Nation 94–214); 30–60 at small standalones
+19.1% → 5–10%
+Most of our 32 rows. Waits, the waiter, group orders, special requests
+Half the market and the highest revenue per outlet (₹4.5 cr new, ₹7.1 cr mature at Barbeque Nation). Slow growth, so outlets compete on experience
+Cafés
+9,370
+8%
+about 50–250
+not published
+7.7% → 15–20% (biggest turnaround)
+Lean staff. One barista misses QR orders and has no out-of-stock toggle
+Best growth fit for complete QR. Low ticket, so tools must be cheap
+QSR
+32,880
+27%
+about 75–250
+15–25 at a medium outlet; 110–220 at McDonald's flagships; Domino's is 76% delivery
+19.1% → 15–20%
+Speed matters; kiosks are accepted; wrong items at drive-throughs
+Growth comes from new stores. Daily sales per listed-chain store fell from ₹88,000 to ₹84,000 (9M FY25), about ₹3.07 cr a year. Little ordering gap
+Frozen desserts and ice cream
+about 3,100 (2017 estimate)
+3%
+about 50–150
+not published
+15.2% → 15–20% (post-COVID range also includes bakeries)
+Wall menus work for small menus; network is the only payment issue
+Steady. Small fixed menus need little ordering tech
+Pubs, bars and lounges
+17,979
+9%
+about 750–1,500
+300–2,000+ at Bengaluru breweries
+22.8% → 0–5% (sharpest drop)
+QR is most accepted here, but only side mentions
+Conflict: high spend and highest acceptance, weakest growth. Do not lead with pubs
+Fine dining
+2,872 (smallest)
+2%
+over 1,000
+about 50–60
+2.7% → 10–15%
+Expectations only, no visit
+Growing, but tiny and unstudied. Hold
+Cloud kitchens and delivery
+928
+2%
+not published
+none (delivery only)
+new → 30–40%. Online grew 24% a year (2019–24) against 12% for dine-in
+Riders block entrances; delivery bags fill waiting benches; kitchens drop customisation
+Not a target, but a growing load on every dine-in kitchen
+Food courts
+not sized in any source
+not sized
+not published
+not published
+Mall F&B leasing share rose 8% → 12% (FY19–FY25), 16% projected by FY30
+4 rows. Collecting from several counters, basement network
+More mall space each year, still thin evidence
+Seats are examples from outlet launch announcements and planning guides, not format averages; no industry body publishes seats by format. Sources: Barbeque Nation launches at Bannerghatta Road (180), Kakinada (94), Kurla (110) and Sarjapur Road (214); McDonald's Nagpur (150); breweries BLR Brewing Bellandur (300), Brahma Brews (700+) and Suka (2,000+); small casual dining, QSR and fine dining from planning guides (Dineopen, Dineopen QSR); Domino's delivery share from Upstox.
+What the seat figures mean:
+• Casual dining: a typical chain outlet seats about 130–180. 200 is the top of the range (Sarjapur Road, 214). Small standalones seat 30–60.
+• QSR: dine-in is shrinking. Domino's India now takes 76% of sales from delivery, and its dine-in and takeaway grew only 2.4%. McDonald's flagships seat 110–220, but a medium QSR seats 15–25.
+• Pubs and breweries: Bengaluru breweries are an order of magnitude larger: 300 (BLR Brewing Bellandur) to 2,000+ (Suka). Ordering and paying at that scale is a different problem from casual dining.
+• Data quality: the figures span launches from 2019 to 2026 and single outlets, and some count guests per sitting rather than seats. Read them as examples, not benchmarks.
+• Caveat: the casual dining seat and revenue examples are Barbeque Nation, and many of its outlets serve alcohol (Whitefield listing; Jubilee Hills listing). Read them as the upper end of casual dining, not as our alcohol-free segment. Seat counts from alcohol-free chains are still needed.
+Opportunity spaces, re-read
+#
+Opportunity
+Interview rows
+Market signal
+Verdict
+1
+Visibility after ordering
+~15
+Casual dining is 49% of the organised market, spends ₹250–1,000 a person and earns the most per outlet. Table-turn gains are not measured anywhere
+Confirmed. Best fit: casual dining. Drop pubs
+2
+Complete QR: no login, live stock, straight to the kitchen
+~17
+Cafés grow 15–20% with lean teams. Organised share rises from 43.8% to a projected 52.8% by FY28
+Confirmed. Best fit: cafés, then casual dining
+3
+Special requests reach the kitchen
+~11
+Online grows twice as fast as dine-in, and one kitchen often serves both
+Strengthened. The problem grows as delivery grows
+4
+Group ordering: coordination inside the group
+~9
+Casual dining is half the market; a family table of 7–20 at ₹250–1,000 a head is the biggest order in the room
+Strengthened
+5
+Waiter's knowledge in the menu
+~12
+No direct market data
+Unchanged. Keep as a feature inside 1–3
+6
+Clear bill: matches the order, discounts honoured (split sits in 4)
+~10
+Bills are largest in casual dining and pubs (₹250–1,500 a person), where billing friction was raised
+Slightly strengthened
+7
+Waitlist with ETA
+~6
+Serves popular casual dining, the largest format
+Slightly strengthened. Hold
+8
+Simple tools for small teams
+~8
+Standalones are about 70% of the organised market; cafés grow 15–20%, but spend is only ₹50–250 a person
+Mixed. Big base, small budgets
+9
+Food-court ordering across outlets
+~4
+Mall F&B space keeps rising; food courts are not sized
+Hold, but interview next
+10
+Keep dine-in steady when the same kitchen serves delivery: one queue for table and delivery orders
+~1 (User 6), plus operator notes on delivery crowding
+Online 24% a year against 12% for dine-in
+New. Test with operators before ranking
+Priority score
+Four spaces pass the shortlist: 1, 3, 2 and 4. Each scores 70 or more out of 100. 1, 3 and 2 score within five points of each other, which supports building them as one flow.
+Each space is scored 1–5 on five criteria. The weighted total is multiplied by 20 to give points out of 100.
+Criterion
+Weight
+How it is scored
+Evidence
+30%
+Interview rows: 15+ = 5, 11–14 = 4, 8–10 = 3, 5–7 = 2, 4 or fewer = 1
+Pain
+25%
+5 = people leave or never return; 3 = annoyed but stay; 1 = mild
+Market tailwind
+20%
+Size, growth and spend per person of the formats it serves, from the market data
+Scope fit
+15%
+5 = inside the entry-to-exit ordering flow; 1 = outside it
+Ease
+10%
+Rough estimate, to confirm with engineering. 5 = small build
+Rank
+#
+Opportunity
+Evidence
+Pain
+Market
+Scope
+Ease
+Points
+Decision
+1
+1
+Visibility after ordering
+5
+5
+4
+5
+3
+92
+Pursue
+2
+3
+Special requests reach the kitchen
+4
+5
+4
+5
+4
+88
+Pursue
+3
+2
+Complete QR: no login, live stock
+5
+4
+4
+5
+3
+87
+Pursue
+4
+4
+Group ordering: coordination inside the group (incl. who pays what)
+4
+3
+4
+5
+3
+76
+Pursue
+5
+8
+Simple tools for small teams
+3
+3
+4
+3
+4
+66
+Next. Its out-of-stock toggle ships inside 2
+6
+6
+Clear bill: matches the order, discounts honoured
+3
+3
+3
+4
+3
+63
+Next
+7
+5
+Waiter's knowledge in the menu
+4
+2
+2
+4
+4
+62
+Next, as a feature
+8
+7
+Waitlist with ETA
+2
+3
+3
+3
+4
+56
+Hold
+9
+10
+Dine-in steady beside delivery
+1
+3
+4
+2
+1
+45
+Hold, research
+10
+9
+Food-court ordering across outlets
+1
+2
+3
+3
+2
+41
+Hold, research
+Space 4 includes splitting the bill and who pays what. That gives it about 11 rows of evidence, so Evidence scores 4.
+Cut-offs: 70 or more = pursue, 60–69 = next, below 60 = hold.
+• Why 1 leads: it has the most pain and serves casual dining, half the organised market. 3 follows because delivery keeps adding load to shared kitchens.
+• Why 4 ranks above 8: group tables in casual dining are the largest orders, while 8 serves cafés and small outlets spending ₹50–250 a person. 2 still needs 8's out-of-stock toggle, so that one piece ships with 2.
+• What would change the ranking: if Ease is confirmed lower for 1 (order status needs kitchen state), 1 drops to 88, ties with 3 and stays on the shortlist. Doubling the Market weight keeps the same top four and drops 5 to about 58 (hold). 4 is 6 points above the cut-off, so a one-point change on any criterion keeps it on the shortlist.
+ROI by capability
+Special requests gives the best return: the highest human value, solid economics and the smallest build. Staff intelligence and group ordering follow. Payment splitting comes last.
+Each capability is scored 1–5 on human value, economics and effort (5 = smallest build), then added up out of 15. Scores are judgement from the interviews, the market data and the outside research below. Effort is not yet checked with engineering.
+Rank
+Capability
+Human value
+Economics
+Effort
+Total
+Why
+1
+Special requests
+5
+4
+5
+14
+A vegan served meat twice will never return. About half of guests say they are unlikely to return when an item is not made as ordered. Structured notes on the kitchen ticket are a small build
+2
+Staff intelligence
+4
+5
+3
+12
+18 of 32 rows value the waiter as a guide. Restaurant attrition was about 60% in 2023, so what a waiter knows leaves with them. Putting it in the system keeps it
+2
+Information loss
+5
+4
+3
+12
+The root cause behind lost requests, wrong items and bills that don't match. Spans guest, waiter, kitchen and bill, so it is a bigger build
+2
+Customer confidence
+5
+4
+3
+12
+An outcome of fixing information loss and special requests, not a feature to build on its own
+5
+Group ordering
+4
+4
+3
+11
+83% of Indians prefer company when they eat out, and family outings centre on birthdays and anniversaries. A table of 7–20 at ₹250–1,000 a head is the biggest order in the room
+6
+Discover
+3
+4
+3
+10
+Unfamiliar names, no photos. Outside studies suggest photos and descriptions lift orders, but the evidence is weak. Needs menu content from each restaurant
+7
+Reduce decision fatigue
+3
+3
+3
+9
+An outcome of discover and recommendations. Needs ratings and order data first
+7
+Collective decision making
+4
+3
+2
+9
+Real host burden, but the hardest experience to design, with elders at the table. No economic evidence yet
+9
+Payment splitting
+3
+2
+2
+7
+UPI already works and splitting adds no revenue. Needs payment and POS links. Build later, inside group ordering
+What this means:
+1.  Build, outcome and cause are different things. Customer confidence and lower decision fatigue are results. Information loss is the cause. Special requests is the cheapest first fix for it.
+2.  Two bundles. Decision intelligence = discover + decision fatigue + confidence. Coordination = collective decision making + group ordering + payment splitting; group ordering comes first and splitting later.
+3.  Order: special requests, then staff intelligence, then group ordering.
+Outside research (mostly US, and some from vendors, so read it as direction):
+• Tabletop ordering: a study of 66 US restaurants found tabletop tablets raised the average check by about 1–3% and shortened meals (Tan and Netessine, Management Science; Wharton working paper). The tablet vendor's own claim is higher.
+• Order accuracy: about half of guests say they are unlikely to return if an item is not prepared as ordered (SMG, a feedback vendor). One quick-service chain saw 9% higher revenue at its most accurate locations (InMoment, vendor case study).
+• Group dining in India: 83% prefer company when they eat out and only 17% like to eat alone; family bonding is the top reason to dine out (NRAI; Quartz on NRAI-Technopak 2016).
+• Staff churn: restaurant attrition was about 60% in 2023, and about 75% of QSR staff have less than three years' tenure (HR Katha on TeamLease).
+• Menus: colourful food photos made people more willing to order in online experiments (Ohio State). DoorDash claims up to a 44% lift from photos, but it is its own internal figure (Fstoppers). The often-quoted Cornell result that descriptive names lift sales 28% comes from a lab whose lead author had many papers retracted, so it is left out of the scoring.
+• Not found: no Indian data on order errors, special-request misses, bill-splitting or tabletop ordering.
+Food-court operators are the next interviews for space 9: rising mall F&B space is its only market signal.
+Gaps the market data shows in our sample
+• Geography. The sample is metro, mostly Bangalore, and 4 rows describe visits abroad (Canada, Ireland). Rural households' spend on beverages, refreshments and processed food rose from 7.90% to 9.62% of monthly spending (2011–12 to 2022–23; includes packaged food). Interview tier-2 outlets.
+• Chains against standalones. Pre-COVID growth rates cover chains only, but standalones are about 70% of the organised market. Most of our owner interviews are standalones, which helps; add more.
+• Delivery's effect on dine-in. Only one row describes it, but the market says it is the fastest-growing pressure. Ask every operator interviewee about it.
+• Table turns and revenue per table. No source publishes them, so the claim that faster service earns more is unproven. Ask operators for seats, covers a day and average wait, and use that to size space 1.
+Consolidated opportunity spaces
+The ten spaces fold into three themes. Each theme cuts what a meal costs the guest and the staff in attention, information, labour, time, money and emotion. Hospitality holds the strongest spaces (1 and 3); group coordination and decision intelligence each hold one shortlisted space.
+Theme
+How might we…
+Spaces inside
+Best score
+Status
+A. Collective ordering: coordination inside the group
+…help a group agree on one order and settle who pays what, without one person carrying the load?
+4, 9
+76 (space 4)
+Pursue
+B. Hospitality, within the entry-to-exit journey
+…make every step from the door to the bill feel looked after: seen, told how long, heard exactly?
+1, 3, 6, 7, 8, 10
+92 (space 1)
+Pursue
+C. Menu as decision intelligence
+…give complete information to decide: live stock, photos, a one-line description, portion size, ratings, staff picks and recommendations?
+2, 5
+87 (space 2)
+Pursue
+What each theme saves
+Cost
+A. Group coordination
+B. Hospitality
+C. Decision intelligence
+Attention
+Host tracks everyone's choices; one phone passed around
+Guests keep watching for a waiter
+Phones pull diners into scrolling, away from each other
+Information
+Who wants what, who can't eat what
+How long the wait is; whether a request reached the chef
+Unfamiliar names, no portion size, stale stock, no "what's popular"
+Labour
+One person collects 7–20 orders
+Staff walk over to say an item is out; one barista runs the café
+Guests Google dishes or check Swiggy and Zomato
+Time
+Repeated rounds of asking the table
+Waits for table, waiter, food and bill
+Slow-loading menus, login walls
+Money
+Unclear split; payer covers others
+Service charge talk; bill not matching the order
+Price not noticed on QR; dine-out discounts refused
+Emotion
+Payer anxiety; host blamed for the order
+Seated and ignored; vegan served meat
+Fear of being judged; picking safe dishes
+Group ordering: the problem is inside the group
+The friction in group ordering sits between the people at the table, not between the table and the restaurant. A shared cart helps peers, but it does not decide for the group.
+• One person carries the load. The host for 20 decided for everyone and ordered repeats of the same dishes (Shreya). The daughter-in-law orders for a family of 7 (Nandhana). "Collecting everyone's order is a task" (Vanita).
+• Constraints differ inside one table. Less spice for a child, no onion or garlic for a mother-in-law (Seema). Elders won't use QR, so one phone is passed round (Sarika, ZooZoo, Keerthi User 7).
+• Peers want everyone to add for themselves. One shared cart, no confusing the waiter (Keerthi User 5, Vishnu, Rahul).
+• Money is part of coordination. Unclear accountability between the people who ordered leaves the payer anxious. Splitting by share or item at the table works (Mahi).
+What to build for: everyone, including elders through the host, adds choices and constraints to one order; the host sees one combined view before it goes to the kitchen; the table can see who ordered what when the bill is split.
+Dish information for decision intelligence
+Portion and spice belong on every dish card: guests asked for both. Calories are a legal duty for chains rather than a guest ask. Macros have no evidence yet.
+Attribute
+What the interviews show
+Outside evidence
+Verdict
+Portion (serves 1, 2 or more; grams or pieces)
+Neither the menu nor the server knew the portion (Keerthi, User 6). Small portions (Shreya). A kofta cut small for a big group disappointed (ZooZoo)
+Required for chains as part of the serving size next to calories (FSSAI guidance)
+Build. Also tells a group how much to order (space 4)
+Spice level
+"Spicier, like home" (Nandhana). Less spice for a child (Seema). Asks staff about spice (Sarika). "Not spicy" lost before the chef (Abhinav's operator)
+No study found
+Build, both as a label and as a request the guest can change (space 3)
+Calories
+No interviewee asked
+Chains with a central licence or 10 or more outlets must show kcal per serving, allergens and the veg or non-veg mark on menus (FSSAI guidance; Business Standard). Restaurants still struggle to calculate them (The South First). Effect on orders is small or unclear: 18 to 78 kcal less per meal across reviews (AJPH meta-analysis; Public Health Nutrition)
+Show where the restaurant has the figure. A compliance reason for chains to adopt, not a guest need
+Macros (protein, carbs, fat)
+No interviewee asked
+Not required; costly to calculate per dish
+Hold. Revisit if fitness-minded diners show up in research
+Allergens and veg or non-veg
+Vegan served meat twice (Sarin). A clear veg and meat split made ordering easy (Himanshi)
+Required for chains alongside calories
+Build. Ties to space 3
+The card stays short: photo, one-line description, portion, spice, veg or non-veg, allergens, and calories where known. More than that slows the decision it is meant to help.
+Similar solutions
+Indian tools cover booking, paying and basic QR ordering; none found closes the gaps around the order. Guest-entered special requests, live status for dine-in guests, and group decisions on dishes are open in India. Abroad, parts exist in separate products.
+Solution
+Where
+What it does
+Spaces it touches
+Gap against our findings
+Petpooja Scan & Order
+India
+QR menu, order and pay from the phone, into the Petpooja POS
+2
+Staff must confirm each order before it reaches the kitchen (Petpooja blog): the half-digital flow guests complained about
+Restroworks RestroSCAN
+India
+QR or tablet ordering at the table, part of a guest-experience suite launched May 2025
+2
+Its older flow made guests register a mobile number, then a waiter confirmed the order (Inc42). No guest order-status view found
+DotPe
+India
+QR and WhatsApp scan, order and pay; NRAI partner
+2
+WhatsApp-based, which is one of the login walls guests named
+District by Zomato
+India
+Table booking; Splitpay lets each diner pay their share at the table, with cashback
+4 (split), 7
+Payment and booking only; no ordering or kitchen link
+Swiggy Dineout
+India
+Table booking, pre-book offers, pay the bill for cashback
+6, 7
+No ordering; guests still report discounts refused at the door
+NextMe, WaitPing, CAKE Guest Manager
+Global, listed in India
+Waitlists with predictive wait times, SMS or WhatsApp alerts, QR self check-in
+7
+Already solved by existing tools, so 7 stays on hold
+Tabsquare
+Singapore, Delivery Hero
+AI dish recommendations on tablets, QR and kiosks; claims a 25% higher bill (vendor figure)
+5, discover
+Recommends to one person, not a group; hardware cost
+me&u (merged with Mr Yum, 2023)
+Australia
+QR order and pay; a group orders onto one shared tab and gets one itemised receipt
+2, 4
+A shared tab, not a group decision. Guests dislike its fees; review score 1.5 of 5 (ProductReview)
+Sunday
+Europe, US
+Pay at the table; split by item, seat, headcount or amount. Says about 35% of users split (vendor figure)
+4 (split), 6
+No ordering; servers still take the order
+Avokado, SplitBite, Cuculi
+Apps
+Shared ordering session, claim your own items, or separate bills per guest
+4
+Small apps; no host view or elders path
+Square group ordering
+US
+Each guest pays at the counter; the kitchen gets one combined ticket
+4
+Counter service, not table service
+Toast KDS
+US
+Allergen callouts sent to every kitchen station; can block an order until allergens are checked; texts the guest when the order is ready
+3, 1
+Staff enter the allergens, not the guest; "ready" text, not live status
+Small QR ordering products (example docs)
+Global
+A guest status page: received, preparing, ready, served
+1
+Staff move the status by hand; none read it from the kitchen display automatically
+Tabletop tablets (Ziosk at Chili's)
+US
+Order and pay from a tablet at the table
+1, 2
+Hardware at every table; US casual dining
+Where2Eat, Tenderly Eats, Hungree, Meets Eats and Greets
+Apps
+A group swipes on nearby restaurants and matches when everyone agrees; one weighs diets and allergies
+Group decision
+Picks the restaurant, not the dishes
+White space for us:
+1.  Group swipe on dishes inside one restaurant. Swipe-and-match apps exist only for choosing where to eat. None found works on a restaurant's own menu.
+2.  Special requests the guest types, sent straight to the kitchen. Toast routes allergens to the kitchen, but staff enter them. Indian QR tools pass orders through staff confirmation.
+3.  Live order status and prep time for dine-in guests. Small global products show a status page, but staff move it by hand; Toast sends a text when the order is ready. None found in India, and none reads status from the kitchen display automatically.
+4.  Coordination inside the group. Splitting exists (District, me&u). A host view that gathers everyone's choices and diet limits, with a path for elders, was not found.
+These searches were short and many listings are vendor pages, so a feature may exist that was missed. Not yet checked: Thrive. Not found anywhere: the share of Indian restaurants that use a POS or a kitchen display. Petpooja says it adds more than 3,000 restaurants a month, over half in tier-3 and tier-4 cities (ThePrint, vendor figure).
+Dynamic pricing and kitchen operations
+Kitchen systems are worth building on; dynamic pricing is not. A kitchen display already holds the timings that live status and prep time need. Price changes would hurt the bill trust guests already lack.
+Dynamic pricing: hold
+• Surge pricing fails with diners. Wendy's announced dynamic menu-board pricing in February 2024, faced a backlash, and said it would only discount at slower times, never raise prices at peak (Axios). Diners reacted worst to surge pricing and best to discounts and happy hours (QSR Magazine).
+• Off-peak discounts already exist in India. Swiggy Dineout and District sell offers and cashback.
+• The rules lean towards fixed, visible prices. The Delhi High Court upheld the CCPA guidelines in March 2025: menu prices already cover food and service, and no charge may be added by default (Business Standard). No rule on changing menu prices by time of day was found; check before any test.
+• If ever tested: only pre-announced off-peak discounts, shown before ordering, never a surge.
+Kitchen operations: build on what kitchens have
+• Kitchen displays already track prep time. Petpooja's display replaces paper tickets, shows each order with a timestamp, table and modifiers, flags dishes that pass their target prep time, and routes items to stations such as tandoor or desserts. It shows dine-in and online orders on one screen (Petpooja KDS; guide). Petpooja claims 15–20% faster prep in the first month (vendor figure).
+• Allergens can be enforced at the kitchen. Toast sends allergen callouts to every station and can block an order until allergens are checked (Toast).
+• AI prep forecasting is back-of-house. PreciTaste forecasts how much to prep; one US group reported 0.5 points lower food cost and 0.4 points lower labour cost (Intel case study, vendor-backed). It answers the spoiled-stock pain, but sits outside the ordering flow.
+What this means for us:
+1.  Read prep time and order status from the kitchen display where one exists, instead of asking staff to tap updates. This makes space 1 cheaper to build where a display exists. How many casual-dining outlets have one is unknown, so space 1's Ease score stays at 3 until operators confirm it.
+2.  Send guest-typed special requests and allergens to the right station as modifiers, the way Toast does for staff-entered allergens. This is space 3.
+3.  Leave forecasting and dynamic pricing out of scope.
+Objective
+Help individuals and groups solve coordination and ordering problems when they eat out.
+Refined on 3 December: help different users, individuals and groups, make decisions by solving coordination for them.
+Hypothesis: if a casual-dining table orders through one shared order, with requests sent to the kitchen as typed and the wait shown, then time from sitting down to order placed falls by at least 30%, wrong special requests fall to zero, and guests ask staff "how long?" half as often. The hypothesis fails if a pilot misses two of these three.
+Segmentation
+The target segment is casual dining: no alcohol, all ages. It is 49% of the organised market and the format most of our 32 rows describe. Within it, we solve for nine needs.
+Revised on 3 December: alcohol is now included and the target outlet seats about 200. See Final call.
+Need
+What the interviews show
+Opportunity spaces
+Speed
+Waits for a table, a waiter, the food and the bill; patience ends at 15–20 minutes
+Visibility after ordering, complete QR ordering, waitlist
+Accuracy
+Special requests lost before the chef; wrong items; meat served to a vegan twice
+Special requests, clear bill
+Experience
+A waiter who recommends and checks back; personal touches build loyalty
+Visibility after ordering, waiter's knowledge in the menu
+Convenience
+No login to read or order; reorder and ask for the bill from the table
+Complete QR ordering, clear bill
+Inclusive
+Elders without phones, children, no onion or garlic, vegan and allergen needs at one table
+Special requests, group ordering
+Social interaction
+Phones pull diners away from each other; a physical menu kept one table off phones
+Complete QR ordering, waiter's knowledge in the menu
+Shared ambience
+Background music, a calm room; loud celebrations and crying children spoil other tables
+Visibility after ordering, waitlist (weak fit)
+Socialising
+Friends want to order together; one shared cart, nobody confusing the waiter
+Group ordering
+Celebrations
+Birthdays for 20, a family dinner for 14 that ran four hours; the host decides for everyone
+Group ordering, waitlist
+Problem statement
+Short version: groups can't pick dishes that fill and please everyone, get requests to the kitchen intact, or know the wait. The host carries most of this. A solo diner gets the same flow without the host view.
+When a family or group of friends eats out at a casual-dining restaurant, from walking in to paying the bill, the host who orders for the table (and each diner at it) struggles to choose dishes everyone can eat and predict whether they will satisfy hunger and heart (enough food, and food they will love), get the order to the kitchen exactly as asked, and know how long each step will take, because choices and diet needs are gathered by word of mouth, menus lack portion, spice and diet details and dish names say little about taste, requests pass through busy, short-tenured staff, and nobody shares status after the order, resulting in unexplained waits, lost or wrong requests, a host carrying the load, an anxious payer and guests who do not return, despite having QR menus, waiters, Swiggy and Zomato for reviews and offers, and bill-splitting apps, which digitise the menu and the payment but leave coordination inside the group and between the table and the kitchen unsolved.
+Part
+Evidence
+Context
+Casual dining is 49% of the organised market; family bonding is the top reason Indians eat out, and 83% prefer company
+Persona
+The host orders for 7–20 people (Shreya, Nandhana, Vanita); elders rely on them (Sarika, ZooZoo)
+Desired outcomes
+Dishes everyone can eat that satisfy hunger (enough food) and heart (food they will love); requests that arrive intact; a known wait
+Underlying factors
+Requests lost before the chef (Abhinav's operator); no portion size (Keerthi, User 6); names don't describe the dish (Nandhana); the waiter's description didn't match the taste (ZooZoo); restaurant staff attrition about 60% in 2023; "zero visibility post ordering"
+Consequences
+Patience ends at 15–20 minutes; small portions and repeat dishes for a big group (Shreya); diners play safe with known dishes (Keerthi, User 7; Sarika); vegan served meat twice, will never return; payer anxiety over who ordered what
+Existing alternatives
+Petpooja, DotPe and Restroworks QR ordering; District Splitpay; Swiggy Dineout; none sends guest requests straight to the kitchen or shows dine-in status in India
+Cognitive overload
+Diners are overloaded less by the number of dishes than by what they don't know and by keeping track of other people. A review of 50 experiments found that more options, on average, barely affect choice (Scheibehenne and others, 2010). In our interviews, the load came from unfamiliar dishes, juggling apps, the host's job and waiting with no news.
+Source of overload
+What the interviews show
+How we reduce it
+Unfamiliar dishes
+Italian names unfamiliar, so stuck to known dishes (Keerthi, User 7). Names don't describe the dish; she Googles or asks ChatGPT (Nandhana)
+Photo, one-line description, portion and spice on every card
+Juggling sources
+Checks Swiggy and Google for most-ordered dishes, Zomato reviews, saved Instagram reels (Jyothis; Keerthi, User 6)
+Most-ordered and staff picks inside the menu, so no app switching
+Too many choices at once
+Big menus and new cuisines leave guests easy to steer (Keerthi, User 5)
+Ask diet and spice first, then show a short list: staff picks, or 10–15 swipe cards
+The host's mental list
+Decides for 20 and repeats dishes (Shreya). "Collecting everyone's order is a task" (Vanita). Tracks a child's spice and a mother-in-law's no onion or garlic (Seema)
+Everyone adds their own choices; one combined view flags diet clashes and gaps for the host
+Watching for the waiter
+Seated then ignored; calls staff repeatedly (Seema); "zero visibility post ordering"
+Live status and prep time, so nobody has to keep watch
+Checking the bill
+Can't match a counter bill to a QR order; awkward service charge talk (Keerthi, Users 3 and 6)
+An itemised bill that matches the order, split by who ordered what
+Design rules that follow:
+1.  Ask before you show. Two or three questions (veg, spice, no onion or garlic) cut the menu before anyone reads it.
+2.  Show six things, hide the rest. The dish card carries only what decides the choice; detail opens on tap.
+3.  Give a default. A staff pick or the most-ordered dish lets a tired diner choose in one tap.
+4.  Move the memory out of the host's head and into one shared view.
+5.  Tell people before they wonder. Status and wait times arrive on their own.
+Convergence
+Everything points to one concept: a shared table order for casual-dining groups. Everyone at the table adds from a short, well-described menu; the host sees one combined order; requests reach the kitchen exactly as typed; and the table can see how long each step will take. It joins the three themes (group coordination, hospitality, decision intelligence) in one flow, with special requests as its first and cheapest proof.
+How the strands converge
+Strand
+What it settles
+Objective
+Coordination and ordering, for individuals and groups
+Segment
+Casual dining (no alcohol, all ages); families and friends; the host as the main persona
+Problem
+Can't predict hunger and heart; requests get lost; waits are unknown; the host carries the load
+Priority and ROI
+Shortlist 1, 3, 2, 4. Best ROI is special requests (14 of 15). Group ordering (11) is in the first version because it is shortlisted space 4. Staff intelligence (12) waits: it needs the order history the first version creates
+White space
+Guest-typed requests straight to the kitchen; group decisions on dishes; live dine-in status in India
+Cognitive overload
+Ask before showing; six things per dish; a default pick; memory out of the host's head; tell before they wonder
+The flow, entry to exit
+1.  Scan, no login. Each diner, or the host for an elder, answers two or three questions: veg, spice, no onion or garlic.
+2.  See a short list. Staff picks and most-ordered dishes first. Each card shows a photo, one line, portion, spice, veg or non-veg and allergens.
+3.  Add to one table order. Everyone adds their own dishes. The host sees the combined order, with diet clashes and "enough for the table?" flagged.
+4.  Requests go to the kitchen as typed. Spice, no onion or garlic, allergens travel with each dish to the kitchen ticket or display.
+5.  See the wait. A prep-time range on each dish, then live status: received, cooking, served. Call a waiter or ask for the bill in one tap.
+6.  Pay clearly. An itemised bill that matches the order, showing who ordered what; payment stays on UPI.
+Staff side: a one-tap out-of-stock toggle, and each table's preferences and requests visible to the waiter so they can recommend.
+First version: in and out
+In the first version
+Later
+Out
+No-login QR ordering into the kitchen
+Group swipe to match dishes
+Dynamic pricing
+Requests per dish, sent as typed
+Split the bill by item
+Prep forecasting
+Shared table order with a host view
+Staff intelligence: remembering regulars' preferences
+Waitlists (existing tools cover them)
+Dish card: photo, line, portion, spice, diet, allergens
+Recommendations from order data
+Food courts, pubs, macros
+Status and prep-time ranges; call waiter; ask for bill
+
+
+Out-of-stock toggle for staff
+
+
+Guardrails stay: food first, the waiter is supported not replaced, a path for diners without phones, and ordering done in seconds so phones go back down.
+How we will know it works
+Measure
+Baseline
+Target
+Time from sitting down to order placed
+Measured in week one of the pilot
+30% lower
+Special requests served wrong
+Lost requests named in about 11 of 32 rows
+Zero
+Guests asking staff "how long?"
+Counted in week one; patience ends at 15–20 minutes today
+Half the baseline
+Host effort
+Host rates their last meal out, 1–5
+4 or 5 of 5
+Intent to return
+Asked at the bill in week one
+Higher than baseline
+Order value per table is tracked but is not a goal.
+Who pays
+The restaurant pays; guests never do. Guests dropped a food-court app over a ₹20–25 fee, and me&u's guest fees draw complaints.
+Question
+Answer
+Who pays
+The restaurant, a monthly fee per outlet. No fee to guests
+How it is sold
+As an add-on to the POS the restaurant already runs (Petpooja, Restroworks), so orders land on the existing kitchen ticket or display
+Why an operator says yes
+Fewer remade dishes and comped meals from lost requests; waiters spend less time taking orders and more time recommending; staff picks lift order value; chains meet the FSSAI calorie and allergen menu rules in one place
+Price
+Not set. Test willingness to pay in the three operator interviews
+Riskiest assumptions to test next
+1.  Operators will let guest orders go straight to the kitchen. Petpooja makes staff confirm first; find out why.
+2.  Kitchens can supply status. Unknown how many casual-dining outlets have a kitchen display.
+3.  Families with elders will use a host view. Physical menus win when parents are present.
+4.  Restaurants will keep dish details current: photos, portions, stock.
+Test: a clickable prototype with five groups, one with elders and one of friends, plus three casual-dining operators.
+Final call (3 December): from decision intelligence to one problem
+On the 3 December call the team picked one problem: uncertainty about what I, or my group, will enjoy from this menu. The category is casual dining with alcohol included, about 200 guests. The space is decision intelligence. The opportunity is to raise decision confidence by cutting cognitive overload, not the number of options.
+The convergence above still stands as evidence. It bundled three problems into one shared table order. The final call narrowed that to the decision itself, and left the solution open for 4 December.
+What changed from the first convergence
+
+First convergence
+Final call
+Segment
+Casual dining, no alcohol, all ages
+Casual dining, alcohol included, about 200 guests, ₹500–1,000 a head
+Opportunity space
+Three themes joined: group coordination, hospitality, decision intelligence
+Decision intelligence alone; the others are sub-opportunities or later
+Problem
+Can't predict hunger and heart, requests get lost, waits unknown, host carries the load
+Uncertainty about what I, or my group, will enjoy from this menu
+Solution
+A shared table order, already designed
+Open. Each member brings one idea on 4 December
+Pricing
+Restaurant pays a monthly fee per outlet
+Not needed for this week's submission
+Deliverable
+Clickable prototype with five groups
+Design-heavy built solution (Claude Code or Codex), PRD and presentation by 5 December
+How we narrowed it
+Each step kept one thing and set the rest aside as sub-opportunities or later work. The sections below take each step in turn.
+Should spaces be clubbed?
+The call opened on the consolidated table above, where hospitality across the journey scored highest (92). Sarin challenged it. The team settled it by working his way: category first, then one narrowing step at a time.
+Who
+Position
+What it changed
+Sarin
+After diverging, converge on one problem that truly hurts. A combined score should not decide; one problem ships faster and gets feedback sooner
+The rest of the call narrowed step by step, not by score
+Deepak
+Both routes are valid. Restaurant problems are linked (fix the menu and you touch the kitchen POS), so step back once to see the links, then cut what is not needed now
+The team mapped what is connected, then kept one
+Aprameya
+A business metric moves only when a product change shifts behaviour. If one opportunity alone moves the metric, pick it alone; if not, add sub-opportunities from the same category
+Gave the test for any bundling later
+Two more questions were settled on the way:
+• Why does the doc open with "food first" when food is not a space? The opening list is the striking findings in question order, not a ranking. The scored table is the ranking.
+• Is menu intelligence separate from visibility after ordering? No (Abhinav, Keerthi, Sonam). Both sit inside decision intelligence: a guest who knows a dish takes 10 minutes waits without anxiety, and an estimated time shown while ordering improves the choice.
+A rule for the PRD came out of it too: every claim must stand alone for a reader who was not on the call. "Visibility after ordering" has to say visible to whom, where and how.
+Category: casual dining, alcohol included
+The category stays casual dining, now with alcohol and a size floor. Both reasons go into the PRD.
+Attribute
+Decision
+Why
+Category
+Casual dining
+49% of the market by size, and the format most of our 32 rows describe
+Spend
+About ₹500–1,000 a person
+Matches the casual-dining band
+Example
+Dhaba 1947, Bangalore
+A reference outlet the team can picture
+Alcohol
+Included
+Resto bars in Pune and Mumbai are casual dining with liquor, and families go there, often to a family section (Abhinav). Leaving it out limits scale (Sonam). It adds one workflow, not a different product
+Capacity
+About 200 guests, roughly 40 tables
+A restaurant needs volume before it adopts a tech system; 50–75 seats is too small to buy
+Alcohol changes behaviour. A family restaurant at 10:30 PM is predictable and wraps up in an hour. Where alcohol is served, a failed QR code can become a security problem, which the owner weighs when buying.
+On the buyer side: these products are priced per seat, among other factors such as QR scans (Aprameya). Every installation is customised per restaurant, as with Petpooja-type software (Deepak).
+Opportunity space: decision intelligence
+Inside casual dining the team listed four spaces and chose decision intelligence. A space had to cover several problems and make sense for the business, the product and the systems behind it.
+Space
+What it means
+Outcome
+Order management
+The right order to the right table when the room is full
+Not chosen; returns as peak-hour information loss
+Decision intelligence
+Help guests order what they will like, a little faster, with the taste they expect
+Chosen
+Staff behaviour (hospitality)
+Not feeling left out in a crowd
+Not chosen; returns as staff intelligence
+Decision fatigue
+Nobody at the table knows what to eat
+Not chosen; overlaps the chosen problem
+"A better-looking menu" is a solution inside decision intelligence, not a space. The brief rules out building a prettier QR menu, but that limits the solution, not the problem. The answer may even be to remove the menu (Deepak).
+Objective, refined: help different users, individuals and groups, make decisions by solving coordination for them.
+Why people come to casual dining shaped the choice. Luxury dining is about recognition and exclusivity. Casual dining is about an experience, not only food, which sets it apart from QSR:
+• Speed and accuracy
+• Quick food at a reasonable price
+• Inclusive, shared time: groups with different needs, conversation, a shared room
+• Food and taste
+• Familiarity and status: a regular who has known the owner for 40 years
+• Occasions such as birthdays
+Narrowing inside decision intelligence
+The team wrote down everything "decision" could cover, entry to exit, before cutting. Sarin then pulled it back to the guest: the data supports where guests find it hard to decide.
+Sub-opportunity
+What it means
+Raised by
+Faster decisions
+Less time deciding, less anxious waiting
+Team
+Customer confidence
+The guest understands the menu; fixes information asymmetry
+Team
+Group ordering
+Many people, many preferences, reaching consensus
+Team
+Payment
+Who pays and how to split
+Team
+Staff intelligence
+Waiters serve many tables and may miss what a guest wants; crowd and waitlist
+Abhinav: trained staff can absorb coordination, information loss and payment
+Kitchen decisions
+What the chef prepares, and how much
+Team
+Peak-hour information loss
+200 seated, 50 waiting, the same staff: information drops at every handoff
+Sarin: easiest to sell to a business (his own bias)
+Inventory
+With enough data, prepare to demand and cut waste
+Sarin
+A product can be built for the busy hour alone; it need not cover the whole day. In many restaurants the captain already holds the menu knowledge (Abhinav).
+Ideas parked as solutions. Deepak stopped the group more than once: these answer a problem not yet chosen. They are inputs for 4 December.
+Idea
+What it does
+From
+Food passport
+A personal food profile shared with any restaurant in one tap, so the menu reorders itself for the table
+Deepak
+Random pick or swipe
+"Play something" for food; swipe left or right on dishes
+Anil
+Heat or infrared sensors
+Count people without cameras to predict peaks and table use
+Sarin
+Batch pricing
+Discount more orders of a dish the kitchen is already cooking in volume, like Bar Stock Exchange
+Abhinav
+Order status and ETA
+Swiggy-style status from average prep time, for guest and kitchen
+Sonam, Keerthi
+Visit history
+Suggestions from past orders, group size and budget, no form. Objection: the group differs next time
+Abhinav
+Near-expiry discounts
+Discount dishes near expiry, as supermarkets do. Risk: reputation
+Anil
+Sarin's caution applies to all of them: collecting preferences is the friction point. A hungry guest will not fill in a form.
+The user problem
+Uncertainty about what I, or my group, will enjoy from this menu.
+Sarin proposed it; Deepak and Keerthi backed it. Problems were ranked by frequency first, then the cognitive or emotional burden, then the weight on the purchase, then whether an alternative already exists. This one is frequent, heavy, decides the purchase and is unmet. Get it right and the guest trusts the restaurant.
+Six candidates were on the table:
+1.  Too many choices: browsing 100 items tires people
+2.  Not knowing if the taste will match
+3.  Playing it safe: ordering the familiar dish so money is not wasted
+4.  No clarity on portion, quantity, ingredients or calories
+5.  Group decisions: holding back your own choice, or everyone saying "I'm fine with anything"
+6.  Mood changes what you want
+The chosen problem sits under all six. Each is either a cause of the uncertainty (1, 4, 6) or a way people cope with it (3, 5), with 2 as the uncertainty itself.
+From what people do to the opportunity
+Step
+Finding
+Observed behaviour
+Abundance: too many choices
+Human problem
+Cannot predict what will satisfy mind, heart and stomach before committing money
+Effect
+Cognitive overload
+What people do
+Order the familiar dish; ask each other, so the overload becomes collective; resist the unfamiliar because money is at stake
+Opportunity
+Raise decision confidence by reducing cognitive overload, not by cutting options
+Most diners will not spend first and think later. The exception is the "experiencer", who orders to try.
+Where our research already shows it. The problem was named on the call, but the interviews above carry it:
+Evidence in this doc
+What it shows
+Theme 2: people want a human guide (about 18 of 32)
+Guests lean on waiters to explain names and say what regulars order; QR "gives no opinion" (ZooZoo)
+Theme 7: menus lack the information people need (about 12 of 32)
+No portion (Keerthi, User 6); names don't say what the dish is (Nandhana); people check Swiggy or Zomato for most-ordered
+Theme 5: group ordering is a job (about 9 of 32)
+The host decides for 20 and repeats dishes (Shreya)
+Cognitive overload (above)
+Load comes from what diners don't know and from tracking others, not from the number of dishes (Scheibehenne and others, 2010)
+Playing safe
+Unfamiliar Italian names, so stuck to known dishes (Keerthi, User 7)
+The design rules already written under Cognitive overload (ask before you show, six things per dish, give a default, move memory out of the host's head) apply directly to this problem.
+Next steps
+On Dec 4, 2026 the team picks one solution, writes the user journey, designs and builds the prototype. The PRD, solution document and presentation are due Dec 5, 2026, 11:59 PM IST. The build should be design-heavy: if deciding takes longer with the product, it has failed. Consider voice and agentic interfaces, not only screens, and gamification for a table playing together.
+Rules for the 4 December call: one idea each, ten minutes to choose, the only negative vote you may cast is against your own idea, and nothing reopens.
+[ ] Bring one solution idea for "uncertainty about what I or my group will enjoy"
+[ ] Sohan, Himanshi and Osho read this doc before the call; the group briefs them in 15 minutes
+[ ] Write the category definition into the PRD: casual dining, alcohol included, about 200 guests, and why
+[ ] Deepak or Aprameya to call Sarin on clubbing opportunity spaces
+[ ] Deepak to share his list of websites and tools (OpenRouter and others)
+[ ] Watch Deepak's five videos on interfaces

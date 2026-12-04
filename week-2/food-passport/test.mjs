@@ -1,8 +1,8 @@
-// node dev/test-food-passport.mjs — fails if the taste-graph rules in food-passport.js break.
+// node week-2/food-passport/test.mjs — fails if the taste-graph rules in food-passport.js break.
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 
-const src = readFileSync(new URL("../food-passport.js", import.meta.url), "utf8");
+const src = readFileSync(new URL("./food-passport.js", import.meta.url), "utf8");
 const fp = new Function(src + "; return { DISHES, dish, W, newProfile, learn, allowed, match, menu, groupMenu, feedback, returningGuest, FRIENDS, SOURCES, importHistory, topTraits, signals, tablePicks, splitBill, coinsFor };")();
 const { DISHES, dish, W, newProfile, learn, allowed, match, menu, groupMenu, feedback, returningGuest, FRIENDS, SOURCES, importHistory, topTraits, signals, tablePicks, splitBill, coinsFor } = fp;
 
