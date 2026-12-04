@@ -48,6 +48,7 @@ const dish = id => DISHES.find(d => d.id === id);
 const W = { swipe: 1, order: 2, feedback: 4 };
 
 const newProfile = () => ({
+  name: "",                // first name from sign-up
   sig: {},                 // "t:spicy" | "x:crispy" | "c:Italian" -> { pos, neg }
   diet: null,              // null | "veg" | "vegan" — only ever set by the guest
   allergens: [],           // only ever set by the guest
@@ -151,10 +152,10 @@ const SOURCES = {
     H("Schezwan Fried Rice", "Asian", ["spicy", "umami"], ["soft"], 5), H("Korean Fried Chicken", "Korean", ["sweet", "spicy"], ["crispy"], 5),
     H("Dal Tadka & Roti", "North Indian", ["smoky", "rich"], ["soft"]), H("Thai Red Curry", "Asian", ["spicy", "herby"], ["creamy"]),
     H("Peri Peri Fries", "Mexican", ["spicy"], ["crispy"]), H("Cold Coffee", "Italian", ["sweet"], ["creamy"], 2)] },
-  google: { label: "Google", kind: "reviews and saved places", items: [
-    H("5★ review · a ramen bar", "Japanese", ["umami", "rich"], ["soft"], 5), H("5★ review · a Korean grill", "Korean", ["smoky", "grilled", "umami"], ["soft"], 5),
-    H("4★ review · a wood-fired pizzeria", "Italian", ["smoky", "tangy"], ["crispy"], 4), H("Saved · a taco stand", "Mexican", ["smoky", "spicy", "tangy"], ["crunchy"]),
-    H("2★ review · a dessert café", "Italian", ["sweet", "rich"], ["creamy"], 2)] },
+  gmail: { label: "Gmail", kind: "food receipts and bookings", items: [
+    H("Receipt · a ramen bar, twice", "Japanese", ["umami", "rich"], ["soft"], 5), H("Booking · a Korean grill", "Korean", ["smoky", "grilled", "umami"], ["soft"], 5),
+    H("Receipt · a wood-fired pizzeria", "Italian", ["smoky", "tangy"], ["crispy"], 4), H("Receipt · a taco stand", "Mexican", ["smoky", "spicy", "tangy"], ["crunchy"]),
+    H("Refund · a dessert café", "Italian", ["sweet", "rich"], ["creamy"], 2)] },
 };
 // An imported order counts like an order; a rating counts like feedback. Restrictions are never read from history.
 function importHistory(p, key) {

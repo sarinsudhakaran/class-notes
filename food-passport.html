@@ -70,7 +70,7 @@
   .av { width:var(--s, 40px); height:var(--s, 40px); display:inline-grid; place-items:center; font-weight:800; font-size:calc(var(--s, 40px) * .42); background:var(--c); color:#0d0d0d; flex:none; }
   [data-theme="light"] .av { color:#fff; }
   .toast { position:fixed; top:14px; left:50%; z-index:20; max-width:90vw; padding:12px 16px; background:var(--lime); color:#0d0d0d; font-weight:800; font-size:.74rem; letter-spacing:.1em;
-           text-transform:uppercase; box-shadow:5px 5px 0 var(--purple); transform:translate(-50%, -140%); transition:transform .3s cubic-bezier(.2,1.4,.4,1); }
+           text-transform:uppercase; box-shadow:5px 5px 0 var(--purple); transform:translate(-50%, -260%); transition:transform .3s cubic-bezier(.2,1.4,.4,1); }
   .toast.show { transform:translate(-50%, 0); }
 
   /* tap in */
@@ -136,6 +136,8 @@
   .invite { margin-top:22px; }
   .invite .btn { min-height:64px; flex-direction:column; gap:2px; font-size:.7rem; } .invite .btn span { font-size:1.3rem; }
   input.txt { width:100%; min-height:48px; padding:10px 12px; background:var(--bg); border:1px solid var(--line); color:var(--text); font-size:1rem; border-radius:0; margin-bottom:14px; }
+  .otp { display:flex; gap:12px; margin:8px 0 6px; } .otp i { width:60px; height:70px; display:grid; place-items:center; background:var(--card); border:1px solid var(--line); font:600 2rem Fraunces, Georgia, serif; font-style:normal; }
+  .otp i.on { border-color:var(--hi); box-shadow:4px 4px 0 var(--purple); animation:pop .3s cubic-bezier(.2,1.7,.4,1); }
   .sync { display:flex; align-items:baseline; justify-content:center; gap:10px; margin-top:4px; }
   .sync b { font:600 3rem/1 Fraunces, Georgia, serif; color:var(--hi); font-variant-numeric:tabular-nums; }
 
@@ -245,14 +247,14 @@
   const HUE = { "North Indian": "#ff8744", "South Indian": "#2fbf71", Asian: "#ff4f9a", Korean: "#6a35ff", Japanese: "#3ecbff", Italian: "#e5fe40", Mexican: "#ffd23f", Mediterranean: "#b48cff" };
   const ALLERGENS = ["nuts", "dairy", "gluten", "egg", "soy", "shellfish", "fish", "sesame"];
   const SWIPE_IDS = ["paneer-tikka", "kimchi-rice", "truffle-pizza", "chicken-tacos", "green-curry", "hummus"];
-  const SRC_ICON = { zomato: ["🛵", "#ff4f9a"], swiggy: ["🥡", "#ff8744"], google: ["📍", "#3ecbff"] };
+  const SRC_ICON = { zomato: ["🛵", "#ff4f9a"], swiggy: ["🥡", "#ff8744"], gmail: ["✉️", "#3ecbff"] };
   const AXES = [["spicy", "🌶️"], ["sweet", "🍯"], ["rich", "🧈"], ["smoky", "🔥"], ["tangy", "🍋"], ["umami", "🍄"]];
   const PERSONA = { spicy: "Heat seeker", umami: "Umami hunter", sweet: "Sweet tooth", rich: "Comfort royalty", smoky: "Smoke chaser", tangy: "Zing lover", crispy: "Crunch fiend",
                     creamy: "Cream dreamer", soft: "Soft touch", fresh: "Fresh start", herby: "Herb head", earthy: "Earth child", grilled: "Grill master", fermented: "Funk fan", crunchy: "Crunch fiend" };
   const STAMPS = [["history", "📜"], ["taste", "♥️"], ["safe", "🛡️"], ["table", "👥"], ["order", "🧾"], ["paid", "💸"]];
   const FCOL = { Aman: "#ff8744", Riya: "#ff4f9a", Rahul: "#3ecbff" }, GCOL = ["#b48cff", "#2fbf71", "#ffd23f"];
-  const JOURNEY = { tap: 0, history: 0, swipe: 0, safe: 0, reveal: 0, table: 1, order: 2, wait: 3, game: 3, bill: 4, pay: 4, paid: 5 };
-  const STEPS = ["Tap in", "Table", "Order", "Wait and play", "Split and pay"];
+  const JOURNEY = { signup: 0, verify: 0, history: 0, swipe: 0, safe: 0, reveal: 0, tap: 1, table: 2, order: 3, wait: 4, game: 4, bill: 5, pay: 5, paid: 6 };
+  const STEPS = ["Sign up", "Tap in", "Table", "Order", "Wait and play", "Split and pay"];
   const stored = () => { try { return JSON.parse(localStorage.getItem(KEY)); } catch { return null; } };
   const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 
@@ -271,7 +273,7 @@
 
   const fresh = () => ({ guests: [], cart: [], sent: [], ok: [], round: 1, stage: 0, run: 0, adding: false, draft: { name: "", diet: null, allergens: [] }, newGuest: null,
     waiter: false, mode: "items", method: "upi", useCoins: true, paying: false, earned: 0, paidAmt: 0, paidIds: [], fb: {}, g: null });
-  let S = { p: newProfile(), screen: "tap", saved: false, busy: null, deck: [], i: 0, gain: [], reveal: false, fresh: null, back: "tap", edit: false,
+  let S = { p: newProfile(), screen: stored() ? "tap" : "signup", saved: false, su: { name: "", phone: "" }, code: 0, justBuilt: false, busy: null, deck: [], i: 0, gain: [], reveal: false, fresh: null, back: "tap", edit: false,
             sound: localStorage.getItem("fp.sound") !== "off", ...fresh() };
 
   // Sound: short synthesised tones, no audio files. Starts on the first tap, can be muted.
@@ -320,7 +322,7 @@
   function toast(msg) { const t = document.getElementById("toast"); t.textContent = msg; t.classList.add("show"); clearTimeout(toastT); toastT = setTimeout(() => t.classList.remove("show"), 2400); }
 
   function passCard() {
-    return `<div class="pass-wrap"><div class="pass" id="pass"><div class="pass-row"><span class="label">Food Passport</span><span class="label">${S.p.coins} coins · ${S.saved ? "Saved" : "Guest"}</span></div>
+    return `<div class="pass-wrap"><div class="pass" id="pass"><div class="pass-row"><span class="label">${S.p.name ? esc(S.p.name) + "'s passport" : "Food Passport"}</span><span class="label">${S.p.coins} coins</span></div>
       <div class="who">${signals(S.p) ? personaOf(S.p) : "Open palate"}</div><div class="traits">${topTraits(S.p, 3).join(" · ") || "No taste yet"}</div>
       <div class="slots">${STAMPS.map(([k, e]) => `<span class="slot ${S.p.stamps.includes(k) ? "got" : ""} ${S.fresh === k ? "new" : ""}" title="${k}">${e}</span>`).join("")}</div></div></div>`;
   }
@@ -339,19 +341,31 @@
   }
 
   const SCREENS = {
-    tap: () => `
+    signup: () => `
       <div class="scene">${iso("🍛", HUE["North Indian"], 92, "left:2%;top:58px")}${iso("🪪", "#e5fe40", 128, "left:50%;margin-left:-64px;top:6px;animation-delay:-1.1s")}${iso("🍣", HUE.Japanese, 92, "right:2%;top:70px;animation-delay:-2.2s")}</div>
-      <div class="label">Table ${TABLE} · ${REST}</div>
-      <h1>Tap in.<br><em>Eat together.</em></h1>
-      <div class="puck" id="puck"><button class="pop lime" data-act="tapIn">${stored() ? "Welcome back" : "Tap to start"}</button></div>
-      <div class="links"><button class="link" data-act="sample">Sample passport</button></div>`,
+      <div class="label">Sign up · 1 of 4</div>
+      <h1>Your taste.<br><em>One passport.</em></h1>
+      <div style="margin-top:22px"><input class="txt" id="suname" maxlength="20" placeholder="First name" autocomplete="given-name" value="${esc(S.su.name)}">
+        <input class="txt" id="suphone" inputmode="numeric" maxlength="10" placeholder="Mobile number" autocomplete="off" value="${esc(S.su.phone)}"></div>
+      <div class="stack" style="margin-top:6px">${cta("signup", "Create my passport")}</div>
+      <div class="links"><button class="link" data-act="sample">Try a sample passport</button></div>`,
 
-    history: () => `<div class="label">New passport · 1 of 3</div><h2>Got <em>history?</em></h2>
+    verify: () => `<div class="label">Sign up · code sent to ••••${esc(S.su.phone.replace(/\D/g, "").slice(-4))}</div><h2>Checking it's <em>you.</em></h2>
+      <div class="otp">${[4, 2, 7, 1].map((n, i) => `<i class="${i < S.code ? "on" : ""}">${i < S.code ? n : ""}</i>`).join("")}</div>
+      <p class="fine">Demo: no SMS is sent and your number isn't kept.</p>`,
+
+    tap: () => `
+      <div class="scene">${iso("🍛", HUE["North Indian"], 92, "left:2%;top:58px")}${iso("📶", "#e5fe40", 128, "left:50%;margin-left:-64px;top:6px;animation-delay:-1.1s")}${iso("🍣", HUE.Japanese, 92, "right:2%;top:70px;animation-delay:-2.2s")}</div>
+      <div class="label">${S.p.name || (stored() || {}).name ? "Hi " + esc(S.p.name || stored().name) + " · " : ""}Table ${TABLE} · ${REST}</div>
+      <h1>Tap in.<br><em>Eat together.</em></h1>
+      <div class="puck" id="puck"><button class="pop lime" data-act="tapIn">Tap the table</button></div>`,
+
+    history: () => `<div class="label">${S.edit ? "Passport" : "Sign up · 2 of 4"}</div><h2>Connect your <em>food life.</em></h2>
       <div>${Object.entries(SOURCES).map(([k, s]) => {
         const done = S.p.imported.includes(k), busy = S.busy === k;
         return `<button class="pop src ${done ? "done" : ""}" data-act="import" data-val="${k}" ${done || S.busy ? "disabled" : ""}>
-          ${iso(SRC_ICON[k][0], SRC_ICON[k][1], 54)}<span><b>${s.label}</b><small>${busy ? "Reading…" : done ? s.items.length + " picked up" : cap(s.kind)}</small></span>
-          <span class="go">${done ? "✓ In" : busy ? "" : "Add"}</span>${busy ? '<i class="prog"></i>' : ""}</button>`;
+          ${iso(SRC_ICON[k][0], SRC_ICON[k][1], 54)}<span><b>${s.label}</b><small>${busy ? "Connecting…" : done ? s.items.length + " picked up" : cap(s.kind)}</small></span>
+          <span class="go">${done ? "✓ Connected" : busy ? "" : "Connect"}</span>${busy ? '<i class="prog"></i>' : ""}</button>`;
       }).join("")}</div>
       <div class="found">${S.p.imported.length ? [...topTraits(S.p, 4), ...dna(S.p, "c:").slice(0, 2).map(c => c.name)].map((t, i) => `<span class="tag hit" style="animation-delay:${i * 70}ms">${t}</span>`).join("") : ""}</div>
       <div class="stack">${cta("to", S.edit ? "Done" : S.p.imported.length ? "Next" : "Skip", S.p.imported.length ? "lime" : "white", "swipeStart", !!S.busy)}</div>
@@ -362,7 +376,7 @@
       const card = (x, cls) => `<div class="swipe ${cls}" ${cls === "front" ? 'id="card"' : 'aria-hidden="true"'}><span class="verdict yes">Yum</span><span class="verdict no">Nope</span>
         ${iso(ICON[x.cuisine], HUE[x.cuisine], 140)}<div class="name">${x.name}</div>
         <div class="tags">${[...x.taste, ...x.texture].map(t => `<span class="tag">${t}</span>`).join("")}</div></div>`;
-      return `<div class="label">New passport · 2 of 3</div><h2>Hot or <em>not?</em></h2>
+      return `<div class="label">Sign up · 3 of 4</div><h2>Hot or <em>not?</em></h2>
         <div class="pips">${S.deck.map((_, i) => `<i class="${i <= S.i ? "on" : ""}"></i>`).join("")}</div>
         <div class="deck">${next ? card(next, "under") : ""}${card(d, "front")}</div>
         <div class="gain">${S.gain.map((t, i) => `<span class="tag hit" style="animation-delay:${i * 60}ms">+ ${t}</span>`).join("")}</div>
@@ -370,17 +384,17 @@
           <button class="pop lime btn" data-act="swipe" data-val="1">♥ Yum</button></div>`;
     },
 
-    safe: () => `<div class="label">${S.edit ? "Passport" : "New passport · 3 of 3"}</div><h2>Anything <em>off-limits?</em></h2>
+    safe: () => `<div class="label">${S.edit ? "Passport" : "Sign up · 4 of 4"}</div><h2>Anything <em>off-limits?</em></h2>
       <div class="chips">${chip("diet", "", "I eat everything", !S.p.diet)}${chip("diet", "veg", "Vegetarian", S.p.diet === "veg")}${chip("diet", "vegan", "Vegan", S.p.diet === "vegan")}</div>
       <h3>Allergic to</h3>
       <div class="chips">${ALLERGENS.map(a => chip("allergen", a, cap(a), S.p.allergens.includes(a))).join("")}</div>
       <div class="stack">${cta("confirm", S.edit ? "Save" : "Stamp my passport")}</div>
       <p class="fine">Only what you confirm. Never guessed.</p>`,
 
-    reveal: () => `<div class="${S.reveal ? "reveal" : ""}"><div class="label">${S.reveal ? "Passport stamped" : "Welcome back"}</div>
+    reveal: () => `<div class="${S.reveal ? "reveal" : ""}"><div class="label">${S.justBuilt ? "Passport stamped" : "Welcome back" + (S.p.name ? ", " + esc(S.p.name) : "")}</div>
         <h2>You're a<br><em>${personaOf(S.p)}.</em></h2>${passCard()}</div>
       ${signals(S.p) ? wheel([{ p: S.p, color: "var(--you)" }]) + cuisines() : ""}
-      <div class="stack">${cta("to", "Bring the table in", "lime", "table")}
+      <div class="stack">${S.justBuilt ? cta("to", "I'm at the restaurant", "lime", "tap") : cta("to", "Bring the table in", "lime", "table")}
         ${S.saved ? "" : `<button class="pop white btn" data-act="save">Keep this passport</button>`}</div>`,
 
     table: () => {
@@ -495,8 +509,8 @@
         <div class="box">${toggle("taste", "My taste", "Ranks the menu for me")}${toggle("spending", "My budget", "Keeps picks in range")}${toggle("memory", "What I've eaten", "Remembers hits and misses")}</div></div>
         <div><h3>On my passport</h3>
         <div class="box"><div class="row"><div><b>Off-limits</b><small>${restrictionText(S.p)}</small></div><button class="pop mini" data-act="to" data-val="safe">Edit</button></div>
-          <div class="row"><div><b>History</b><small>${S.p.imported.map(k => SOURCES[k].label).join(", ") || "None added"}</small></div>
-            ${S.p.imported.length < 3 ? `<button class="pop mini" data-act="to" data-val="history">Add</button>` : ""}</div>
+          <div class="row"><div><b>History</b><small>${S.p.imported.filter(k => SOURCES[k]).map(k => SOURCES[k].label).join(", ") || "None connected"}</small></div>
+            ${S.p.imported.filter(k => SOURCES[k]).length < 3 ? `<button class="pop mini" data-act="to" data-val="history">Connect</button>` : ""}</div>
           <div class="row"><div><b>Loved</b><small>${mem("enjoyed")}</small></div></div>
           <div class="row"><div><b>Not for me</b><small>${mem("disliked")}</small></div></div></div></div>
         <div class="stack">${cta("leave", "Back")}
@@ -540,15 +554,21 @@
     sound: () => { S.sound = !S.sound; localStorage.setItem("fp.sound", S.sound ? "on" : "off"); SFX.tap(); render(); },
     theme: () => { const t = document.documentElement.dataset.theme === "dark" ? "light" : "dark"; document.documentElement.dataset.theme = t; localStorage.setItem("fp.theme", t); SFX.tap(); render(); },
     waiter: () => { if (S.waiter) return; S.waiter = true; SFX.bell(); toast(`Waiter's coming to table ${TABLE}`); render(); setTimeout(() => { S.waiter = false; render(); }, 6000); },
+    signup: () => { const name = S.su.name.trim(), digits = S.su.phone.replace(/\D/g, "");
+      if (!name || digits.length < 10) { SFX.nope(); return toast("First name and a 10-digit mobile"); }
+      S.p = Object.assign(newProfile(), { name }); S.saved = true; S.code = 0; SFX.tap(); go("verify");
+      [1, 2, 3, 4].forEach(i => setTimeout(() => { if (S.screen !== "verify") return; S.code = i; SFX.tap(); render(); }, 300 + i * 300));
+      setTimeout(() => { if (S.screen !== "verify") return; S.su.phone = ""; persist(); SFX.done(); go("history"); }, 2100); },
     tapIn: () => { SFX.done(); buzz(30); document.getElementById("puck").classList.add("go");
-      setTimeout(() => { if (stored()) { S.p = Object.assign(newProfile(), stored()); S.saved = true; S.back = "tap"; go("reveal"); } else { S.p = newProfile(); S.saved = false; go("history"); } }, 520); },
-    sample: () => { S.p = returningGuest(); S.p.stamps = ["history", "taste", "safe"]; S.saved = false; S.back = "tap"; stampReveal(); SFX.win(); confetti(); },
+      setTimeout(() => { if (stored()) { S.p = Object.assign(newProfile(), stored()); S.saved = true; } S.back = "tap";
+        const first = S.justBuilt; S.justBuilt = false; go(first ? "table" : "reveal"); }, 520); },
+    sample: () => { S.p = returningGuest(); S.p.name = "Sam"; S.p.stamps = ["history", "taste", "safe"]; S.saved = false; S.justBuilt = true; S.back = "tap"; stampReveal(); SFX.win(); confetti(); },
     import: k => { S.busy = k; SFX.load(); render(); setTimeout(() => { importHistory(S.p, k); award("history"); S.busy = null; persist(); SFX.done(); if (S.screen === "history") render(); S.fresh = null; }, 950); },
     shareSet: k => { S.p.share[k] = !S.p.share[k]; persist(); SFX.tap(); render(); },
     diet: v => { S.p.diet = v || null; SFX.tap(); render(); },
     allergen: a => { S.p.allergens = S.p.allergens.includes(a) ? S.p.allergens.filter(x => x !== a) : [...S.p.allergens, a]; SFX.tap(); render(); },
     confirm: () => { S.p.confirmed = true; S.cart = S.cart.filter(c => allowed(S.p, dish(c.id)) || c.for.some(id => id !== "you")).map(c => allowed(S.p, dish(c.id)) ? c : { ...c, for: c.for.filter(id => id !== "you") });
-      award("safe"); persist(); if (S.edit) { SFX.done(); S.fresh = null; go("passport"); } else { stampReveal(); SFX.win(); confetti(); S.fresh = null; } },
+      award("safe"); persist(); if (S.edit) { SFX.done(); S.fresh = null; go("passport"); } else { S.justBuilt = true; stampReveal(); SFX.win(); confetti(); S.fresh = null; } },
     startSwipe: () => { S.deck = SWIPE_IDS.map(dish); S.i = 0; S.gain = []; go("swipe"); },
     swipe: v => {
       const card = document.getElementById("card"), liked = v === "1";
@@ -611,7 +631,7 @@
     rate: v => { const [id, r] = v.split("|"); S.fb[id] = r; r === "love" ? SFX.like() : r === "no" ? SFX.nope() : SFX.tap(); render(); },
     finish: () => { Object.entries(S.fb).forEach(([id, r]) => feedback(S.p, dish(id), { again: r !== "no", spice: "right", expect: r === "love" ? "better" : r === "no" ? "worse" : "same" })); persist(); ACT.end(); },
     revoke: () => { localStorage.removeItem(KEY); ACT.end(); },
-    end: () => { SFX.tap(); stopGame(); S = { ...S, ...fresh(), run: S.run + 1, p: newProfile(), saved: false, back: "tap", edit: false }; go("tap"); },
+    end: () => { SFX.tap(); stopGame(); S = { ...S, ...fresh(), run: S.run + 1, p: newProfile(), saved: false, justBuilt: false, su: { name: "", phone: "" }, back: "tap", edit: false }; go(stored() ? "tap" : "signup"); },
   };
 
   function confetti(delay = .7) {
@@ -643,10 +663,10 @@
     app.innerHTML = SCREENS[S.screen]();
     const j = JOURNEY[S.screen] ?? JOURNEY[S.back] ?? 0, rail = document.getElementById("rail");
     rail.innerHTML = STEPS.map((_, i) => `<i class="${i < j ? "done" : i === j ? "on" : ""}"></i>`).join("");
-    rail.setAttribute("aria-label", j > 4 ? "All 5 steps done" : `Step ${j + 1} of 5: ${STEPS[j]}`);
+    rail.setAttribute("aria-label", j > 5 ? "All 6 steps done" : `Step ${j + 1} of 6: ${STEPS[j]}`);
     document.getElementById("snd").textContent = S.sound ? "🔊" : "🔇";
     document.getElementById("thm").textContent = document.documentElement.dataset.theme === "dark" ? "☀️" : "🌙";
-    document.getElementById("pp").hidden = ["tap", "history", "swipe", "safe", "passport", "game"].includes(S.screen);
+    document.getElementById("pp").hidden = ["signup", "verify", "tap", "history", "swipe", "safe", "passport", "game"].includes(S.screen);
     const w = document.getElementById("wtr"); w.hidden = !["table", "order", "wait", "game", "bill", "pay"].includes(S.screen); w.classList.toggle("hot", S.waiter);
     const bar = document.getElementById("bar"), was = bar.hidden;
     bar.hidden = S.screen !== "order" || !S.cart.length;
@@ -660,16 +680,20 @@
     const coins = document.getElementById("coins"); if (coins && motion) countUp(coins);
   }
   document.addEventListener("click", e => { const b = e.target.closest("[data-act]"); if (b && !b.disabled) ACT[b.dataset.act](b.dataset.val); });
-  document.addEventListener("input", e => { if (e.target.id === "gname") S.draft.name = e.target.value; });
+  document.addEventListener("input", e => { const t = e.target; if (t.id === "gname") S.draft.name = t.value; if (t.id === "suname") S.su.name = t.value; if (t.id === "suphone") S.su.phone = t.value = t.value.replace(/\D/g, ""); });
   document.addEventListener("keydown", e => {
     if (S.screen === "swipe" && (e.key === "ArrowRight" || e.key === "ArrowLeft")) ACT.swipe(e.key === "ArrowRight" ? "1" : "0");
     if (e.key === "Enter" && e.target.id === "gname") ACT.addGuest();
+    if (e.key === "Enter" && (e.target.id === "suname" || e.target.id === "suphone")) ACT.signup();
   });
 
   // ?demo#screen jumps straight to a screen with sample state (used for the flow doc screenshots).
   if (DEMO) {
     const screen = location.hash.slice(1) || "order", at = s => ["table", "order", "wait", "game", "bill", "pay", "paid"].indexOf(s);
-    S.sound = false; S.p = returningGuest(); S.p.stamps = ["history", "taste", "safe"];
+    S.sound = false; S.p = returningGuest(); S.p.name = "Sam"; S.p.stamps = ["history", "taste", "safe"];
+    if (screen === "signup") S.su = { name: "Sam", phone: "9876543210" };
+    if (screen === "verify") { S.su.phone = "9876543210"; S.code = 3; }
+    if (screen === "reveal") S.justBuilt = true;
     if (screen === "history") { S.p = newProfile(); importHistory(S.p, "zomato"); importHistory(S.p, "swiggy"); S.p.stamps = ["history"]; }
     if (screen === "swipe") { S.p = newProfile(); S.deck = SWIPE_IDS.map(dish); S.i = 1; S.gain = ["smoky", "spicy", "grilled", "soft"]; }
     if (screen === "reveal") S.reveal = true;
