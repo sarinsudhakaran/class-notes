@@ -185,49 +185,64 @@ const SUPPORTING = {
    "label": "Prototype screenshots",
    "files": [
     {
-     "name": "1-start.png",
-     "path": "supporting-documents/week-2/prototype/screens/1-start.png",
-     "kb": 56
+     "name": "01-tap-in.png",
+     "path": "supporting-documents/week-2/prototype/screens/01-tap-in.png",
+     "kb": 27
     },
     {
-     "name": "2-consent.png",
-     "path": "supporting-documents/week-2/prototype/screens/2-consent.png",
+     "name": "02-passport-history.png",
+     "path": "supporting-documents/week-2/prototype/screens/02-passport-history.png",
      "kb": 31
     },
     {
-     "name": "3-setup.png",
-     "path": "supporting-documents/week-2/prototype/screens/3-setup.png",
-     "kb": 40
+     "name": "03-passport-swipe.png",
+     "path": "supporting-documents/week-2/prototype/screens/03-passport-swipe.png",
+     "kb": 26
     },
     {
-     "name": "4-swipe.png",
-     "path": "supporting-documents/week-2/prototype/screens/4-swipe.png",
+     "name": "04-passport-off-limits.png",
+     "path": "supporting-documents/week-2/prototype/screens/04-passport-off-limits.png",
+     "kb": 28
+    },
+    {
+     "name": "05-passport-stamped.png",
+     "path": "supporting-documents/week-2/prototype/screens/05-passport-stamped.png",
+     "kb": 54
+    },
+    {
+     "name": "06-table.png",
+     "path": "supporting-documents/week-2/prototype/screens/06-table.png",
+     "kb": 53
+    },
+    {
+     "name": "07-order.png",
+     "path": "supporting-documents/week-2/prototype/screens/07-order.png",
+     "kb": 125
+    },
+    {
+     "name": "08-kitchen.png",
+     "path": "supporting-documents/week-2/prototype/screens/08-kitchen.png",
      "kb": 23
     },
     {
-     "name": "5-food-dna.png",
-     "path": "supporting-documents/week-2/prototype/screens/5-food-dna.png",
-     "kb": 34
+     "name": "09-rate.png",
+     "path": "supporting-documents/week-2/prototype/screens/09-rate.png",
+     "kb": 28
     },
     {
-     "name": "6-menu.png",
-     "path": "supporting-documents/week-2/prototype/screens/6-menu.png",
-     "kb": 108
+     "name": "10-my-passport.png",
+     "path": "supporting-documents/week-2/prototype/screens/10-my-passport.png",
+     "kb": 80
     },
     {
-     "name": "7-table.png",
-     "path": "supporting-documents/week-2/prototype/screens/7-table.png",
-     "kb": 99
+     "name": "11-light-tap-in.png",
+     "path": "supporting-documents/week-2/prototype/screens/11-light-tap-in.png",
+     "kb": 27
     },
     {
-     "name": "8-feedback.png",
-     "path": "supporting-documents/week-2/prototype/screens/8-feedback.png",
-     "kb": 48
-    },
-    {
-     "name": "9-passport.png",
-     "path": "supporting-documents/week-2/prototype/screens/9-passport.png",
-     "kb": 54
+     "name": "12-light-order.png",
+     "path": "supporting-documents/week-2/prototype/screens/12-light-order.png",
+     "kb": 81
     }
    ]
   }

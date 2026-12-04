@@ -55,6 +55,8 @@ const newProfile = () => ({
   budget: 0, mood: "any",
   memory: {},              // dishId -> "enjoyed" | "disliked"
   share: { taste: true, spending: true, memory: true },
+  imported: [],            // history sources the guest chose to bring in
+  stamps: [],              // passport stamps earned: history, taste, safe, table, order, feedback
 });
 
 const keys = d => [...d.taste.map(t => "t:" + t), ...d.texture.map(t => "x:" + t), "c:" + d.cuisine];
@@ -133,6 +135,38 @@ function feedback(p, d, { again, spice, expect }) {
   if (spice !== "right" && d.taste.includes("spicy")) bump(p, "t:spicy", spice === "mild" ? "pos" : "neg", 2);
   p.memory[d.id] = enjoyed ? "enjoyed" : "disliked";
 }
+
+// Food history the guest brings from elsewhere, with consent. SAMPLE DATA: the prototype
+// does not connect to or scrape any service. The real product would use each
+// service's own export or a consented account link.
+const H = (name, cuisine, taste, texture, rating) => ({ name, cuisine, taste, texture, rating });
+const SOURCES = {
+  zomato: { label: "Zomato", kind: "orders and ratings", items: [
+    H("Chicken Biryani", "North Indian", ["spicy", "rich"], ["soft"], 5), H("Paneer Butter Masala", "North Indian", ["rich", "tangy"], ["creamy"], 4),
+    H("Hakka Noodles", "Asian", ["umami", "spicy"], ["soft"], 4), H("Chilli Chicken", "Asian", ["spicy", "umami"], ["crispy"], 5),
+    H("Steamed Momos", "Asian", ["umami"], ["soft"], 5), H("Masala Dosa", "South Indian", ["tangy", "spicy"], ["crispy"], 4),
+    H("Margherita Pizza", "Italian", ["tangy", "fresh"], ["crispy"], 3), H("Gulab Jamun", "North Indian", ["sweet"], ["soft"], 2)] },
+  swiggy: { label: "Swiggy", kind: "orders and reorders", items: [
+    H("Schezwan Fried Rice", "Asian", ["spicy", "umami"], ["soft"], 5), H("Korean Fried Chicken", "Korean", ["sweet", "spicy"], ["crispy"], 5),
+    H("Dal Tadka & Roti", "North Indian", ["smoky", "rich"], ["soft"]), H("Thai Red Curry", "Asian", ["spicy", "herby"], ["creamy"]),
+    H("Peri Peri Fries", "Mexican", ["spicy"], ["crispy"]), H("Cold Coffee", "Italian", ["sweet"], ["creamy"], 2)] },
+  google: { label: "Google", kind: "reviews and saved places", items: [
+    H("5★ review · a ramen bar", "Japanese", ["umami", "rich"], ["soft"], 5), H("5★ review · a Korean grill", "Korean", ["smoky", "grilled", "umami"], ["soft"], 5),
+    H("4★ review · a wood-fired pizzeria", "Italian", ["smoky", "tangy"], ["crispy"], 4), H("Saved · a taco stand", "Mexican", ["smoky", "spicy", "tangy"], ["crunchy"]),
+    H("2★ review · a dessert café", "Italian", ["sweet", "rich"], ["creamy"], 2)] },
+};
+// An imported order counts like an order; a rating counts like feedback. Restrictions are never read from history.
+function importHistory(p, key) {
+  if (p.imported.includes(key)) return 0;
+  for (const it of SOURCES[key].items) {
+    learn(p, it, true, W.order);
+    if (it.rating && it.rating !== 3) learn(p, it, it.rating >= 4, W.feedback);
+  }
+  p.imported.push(key);
+  return SOURCES[key].items.length;
+}
+const topTraits = (p, n = 3) => Object.keys(p.sig).filter(k => !k.startsWith("c:") && pref(p, k) > 0)
+  .sort((a, b) => pref(p, b) - pref(p, a)).slice(0, n).map(k => k.slice(2));
 
 const pct = (p, k) => Math.round(50 + 50 * pref(p, k));
 const dna = (p, prefix) => Object.keys(p.sig).filter(k => k.startsWith(prefix))

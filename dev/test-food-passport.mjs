@@ -3,8 +3,8 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 
 const src = readFileSync(new URL("../food-passport.js", import.meta.url), "utf8");
-const fp = new Function(src + "; return { DISHES, dish, W, newProfile, learn, allowed, match, menu, groupMenu, feedback, returningGuest, FRIENDS };")();
-const { DISHES, dish, W, newProfile, learn, allowed, match, menu, groupMenu, feedback, returningGuest, FRIENDS } = fp;
+const fp = new Function(src + "; return { DISHES, dish, W, newProfile, learn, allowed, match, menu, groupMenu, feedback, returningGuest, FRIENDS, SOURCES, importHistory, topTraits, signals };")();
+const { DISHES, dish, W, newProfile, learn, allowed, match, menu, groupMenu, feedback, returningGuest, FRIENDS, SOURCES, importHistory, topTraits, signals } = fp;
 
 // PRD: 30–50 structured dishes
 assert.ok(DISHES.length >= 30 && DISHES.length <= 50, "dish count " + DISHES.length);
@@ -51,5 +51,17 @@ for (const row of g.shared) for (const mem of members) assert.ok(allowed(mem.p, 
 for (const s of g.solo) assert.ok(allowed(members.find(x => x.name === s.name).p, s.d));
 // The min term: the group score never exceeds the plain average.
 for (const row of g.shared) assert.ok(row.score <= Math.round(row.each.reduce((a, c) => a + c, 0) / row.each.length));
+
+// Imported history builds taste, is idempotent, and never sets a restriction.
+const imp = newProfile();
+assert.equal(importHistory(imp, "zomato"), SOURCES.zomato.items.length);
+const once = signals(imp);
+assert.ok(once > 0 && importHistory(imp, "zomato") === 0 && signals(imp) === once, "import is idempotent");
+Object.keys(SOURCES).forEach(k => importHistory(imp, k));
+assert.equal(imp.diet, null); assert.deepEqual(imp.allergens, []); assert.equal(imp.confirmed, false);
+assert.ok(topTraits(imp).includes("spicy"), "history of spicy orders shows up: " + topTraits(imp));
+assert.ok(!menu(imp).plain && menu(imp).fav.length, "an imported history is enough to personalise the menu");
+// A 2-star rating outweighs the order itself.
+assert.ok(match(imp, dish("tiramisu")) < match(imp, dish("chilli-paneer")));
 
 console.log("food-passport: all checks passed", { dishes: DISHES.length, table: g.shared.map(x => `${x.d.name} ${x.score}%`) });
