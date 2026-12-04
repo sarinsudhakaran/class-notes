@@ -8,35 +8,33 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;1,9..144,600&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
-  /* Design standard: NeoPOP-style. Deep black canvas, 0px radii, hard isometric edges that press in,
-     pop accents (lime / purple / orange), serif display over a geometric sans. Light mode swaps tokens. */
+  /* Design standard (Design Standards.txt): NeoPOP-style. Deep black canvas, 0px radii, hard isometric edges that
+     press in, pop accents (lime / purple / orange), serif display over a geometric sans. Light mode swaps tokens. */
   :root { --bg:#0d0d0d; --card:#121212; --raise:#1e1e1e; --line:#2c2c2c; --text:#fff; --muted:#8c8c8c;
-          --lime:#e5fe40; --purple:#6a35ff; --orange:#ff8744; --pink:#ff4f9a; --cyan:#3ecbff;
-          --hi:#e5fe40; --you:#e5fe40; --ok:#e5fe40; --warn:#ff6b5e; --d:5px;
-          --card-r:#2a2a2a; --card-b:#1c1c1c; }
+          --lime:#e5fe40; --purple:#6a35ff; --orange:#ff8744; --hi:#e5fe40; --you:#e5fe40; --ok:#e5fe40; --warn:#ff6b5e; --d:5px;
+          --card-r:#2a2a2a; --card-b:#1c1c1c; --soft:#2c2c2c; }
   [data-theme="light"] { --bg:#f5f3ee; --card:#fff; --raise:#ebe8e0; --line:#0d0d0d; --text:#0d0d0d; --muted:#66635c;
-          --hi:#6a35ff; --you:#6a35ff; --ok:#1c7a3f; --warn:#c0281c; --card-r:#0d0d0d; --card-b:#0d0d0d; }
+          --hi:#6a35ff; --you:#6a35ff; --ok:#1c7a3f; --warn:#c0281c; --card-r:#0d0d0d; --card-b:#0d0d0d; --soft:#d6d1c5; }
   * { box-sizing:border-box; -webkit-tap-highlight-color:transparent; }
   [hidden] { display:none !important; }
   body { margin:0; font:15px/1.45 Inter, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; color:var(--text); background:var(--bg);
          min-height:100vh; -webkit-font-smoothing:antialiased; transition:background .25s, color .25s; }
-  .wrap { max-width:460px; margin:0 auto; padding:10px 18px 120px; overflow-x:clip; }
-  button { font:inherit; color:inherit; }
+  .wrap { max-width:460px; margin:0 auto; padding:10px 18px 124px; overflow-x:clip; }
+  button, input { font:inherit; color:inherit; }
   .label { font-size:.66rem; font-weight:800; letter-spacing:.16em; text-transform:uppercase; color:var(--muted); }
-  h1, h2, .serif { font-family:Fraunces, ui-serif, Georgia, serif; font-weight:600; letter-spacing:-.02em; margin:0; }
+  h1, h2 { font-family:Fraunces, ui-serif, Georgia, serif; font-weight:600; letter-spacing:-.02em; margin:0; }
   h1 { font-size:3rem; line-height:.98; margin:8px 0 0; }
   h2 { font-size:2rem; line-height:1.02; margin:6px 0 16px; }
   h3 { font-size:.7rem; font-weight:800; letter-spacing:.16em; text-transform:uppercase; color:var(--muted); margin:26px 0 10px; }
   em { font-style:italic; color:var(--hi); }
   .fine { color:var(--muted); font-size:.72rem; margin:14px 0 0; }
 
-  /* top: journey rail + controls */
-  .top { display:flex; align-items:center; gap:8px; height:48px; margin-bottom:10px; }
-  .rail { flex:1; display:flex; gap:5px; }
-  .rail i { flex:1; height:4px; background:var(--line); transition:background .3s; }
-  [data-theme="light"] .rail i { background:#d3cfc4; }
+  .top { display:flex; align-items:center; gap:6px; height:48px; margin-bottom:10px; }
+  .rail { flex:1; display:flex; gap:4px; min-width:40px; }
+  .rail i { flex:1; height:4px; background:var(--soft); transition:background .3s; }
   .rail i.done { background:var(--text); } .rail i.on { background:var(--hi); }
-  .ib { width:40px; height:40px; display:grid; place-items:center; background:none; border:1px solid var(--line); font-size:.95rem; cursor:pointer; text-decoration:none; color:var(--text); }
+  .ib { width:40px; height:40px; flex:none; display:grid; place-items:center; background:none; border:1px solid var(--soft); font-size:.95rem; cursor:pointer; text-decoration:none; color:var(--text); }
+  .ib.hot { background:var(--lime); border-color:var(--lime); animation:wiggle .5s 3; }
 
   /* NeoPOP surface: a face with a right edge and a bottom edge; pressing sinks it flush */
   .pop { --f:var(--card); --r:var(--card-r); --b:var(--card-b); position:relative; background:var(--f); border:0; margin:0 var(--d) var(--d) 0; cursor:pointer;
@@ -47,34 +45,35 @@
   .pop:active:not([disabled]), .pop.down { transform:translate(var(--d), var(--d)); }
   .pop:active:not([disabled])::before, .pop.down::before { width:0; } .pop:active:not([disabled])::after, .pop.down::after { height:0; }
   [data-theme="light"] .pop { outline:1.5px solid #0d0d0d; outline-offset:-1.5px; }
-  .pop.lime { --f:var(--lime); --r:#8f9f14; --b:#b6cb26; color:#0d0d0d; }
+  .pop.lime, .chip[aria-pressed="true"], .plus.in, .face[aria-pressed="true"], .pay[aria-pressed="true"] { --f:var(--lime); --r:#8f9f14; --b:#b6cb26; color:#0d0d0d; }
   .pop.white { --f:#fff; --r:#8a8a8a; --b:#c2c2c2; color:#0d0d0d; }
-  .pop.purple { --f:var(--purple); --r:#3a14ad; --b:#4f22d6; color:#fff; }
-  .pop.orange { --f:var(--orange); --r:#a84a18; --b:#d0662b; color:#0d0d0d; }
-  [data-theme="light"] .pop.lime, [data-theme="light"] .pop.orange { --r:#0d0d0d; --b:#0d0d0d; }
+  [data-theme="light"] .pop.lime, [data-theme="light"] .chip[aria-pressed="true"], [data-theme="light"] .plus.in, [data-theme="light"] .face[aria-pressed="true"], [data-theme="light"] .pay[aria-pressed="true"] { --r:#0d0d0d; --b:#0d0d0d; }
   [data-theme="light"] .pop.white { --f:#0d0d0d; --r:#8a8a8a; --b:#555; color:#fff; }
   .pop[disabled] { opacity:.35; cursor:not-allowed; }
 
   .btn { display:flex; align-items:center; justify-content:center; gap:10px; width:calc(100% - var(--d)); min-height:56px; padding:10px 18px;
-         font-weight:800; font-size:.8rem; letter-spacing:.14em; text-transform:uppercase; }
+         font-weight:800; font-size:.8rem; letter-spacing:.14em; text-transform:uppercase; position:relative; }
   .btn .arr { transition:transform .2s; } .btn:hover .arr { transform:translateX(4px); }
+  .btn .prog, .src .prog { position:absolute; left:0; bottom:0; height:4px; width:100%; background:var(--purple); transform-origin:left; animation:load 1.1s linear both; }
   .stack { display:grid; gap:16px; margin-top:22px; }
+  .pair { display:grid; grid-template-columns:1fr 1fr; gap:12px; }
   .links { display:flex; justify-content:center; gap:22px; margin-top:6px; }
   .link { background:none; border:0; color:var(--muted); font-size:.72rem; font-weight:800; letter-spacing:.12em; text-transform:uppercase; cursor:pointer; padding:14px 2px; }
   .link:hover { color:var(--text); }
   .chips { display:flex; flex-wrap:wrap; gap:12px 10px; }
   .chip { --d:4px; min-height:44px; padding:8px 14px; font-size:.84rem; font-weight:600; color:var(--text); }
-  .chip[aria-pressed="true"] { --f:var(--lime); --r:#8f9f14; --b:#b6cb26; color:#0d0d0d; }
-  [data-theme="light"] .chip[aria-pressed="true"] { --r:#0d0d0d; --b:#0d0d0d; }
   .tag { display:inline-block; padding:3px 7px; font-size:.62rem; font-weight:800; letter-spacing:.1em; text-transform:uppercase; background:var(--raise); color:var(--muted); white-space:nowrap; }
   .tag.hit { background:var(--lime); color:#0d0d0d; } .tag.no { background:none; border:1px solid var(--warn); color:var(--warn); }
   .box { background:var(--card); border:1px solid var(--line); padding:16px; }
-
-  /* isometric icon blocks */
   .iso { flex:none; display:block; overflow:visible; }
   .iso text { font-family:"Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif; }
+  .av { width:var(--s, 40px); height:var(--s, 40px); display:inline-grid; place-items:center; font-weight:800; font-size:calc(var(--s, 40px) * .42); background:var(--c); color:#0d0d0d; flex:none; }
+  [data-theme="light"] .av { color:#fff; }
+  .toast { position:fixed; top:14px; left:50%; z-index:20; max-width:90vw; padding:12px 16px; background:var(--lime); color:#0d0d0d; font-weight:800; font-size:.74rem; letter-spacing:.1em;
+           text-transform:uppercase; box-shadow:5px 5px 0 var(--purple); transform:translate(-50%, -140%); transition:transform .3s cubic-bezier(.2,1.4,.4,1); }
+  .toast.show { transform:translate(-50%, 0); }
 
-  /* 1 · tap */
+  /* tap in */
   .scene { position:relative; height:190px; margin:8px 0 6px; }
   .scene .iso { position:absolute; animation:float 3.4s ease-in-out infinite; }
   .puck { position:relative; width:132px; height:132px; margin:26px auto 30px; display:grid; place-items:center; }
@@ -83,16 +82,14 @@
   .puck::after { animation-delay:1s; }
   .puck.go::before, .puck.go::after { animation:ring .5s ease-out 2; border-width:4px; }
 
-  /* 2 · passport: history, swipe, safe */
+  /* passport building */
   .src { display:flex; align-items:center; gap:14px; width:calc(100% - var(--d)); min-height:78px; padding:10px 16px; margin-bottom:18px; text-align:left; color:var(--text); }
   .src b { display:block; font-size:1.05rem; } .src small { color:var(--muted); display:block; font-size:.76rem; }
   .src .go { margin-left:auto; font-size:.66rem; font-weight:800; letter-spacing:.14em; text-transform:uppercase; color:var(--hi); flex:none; }
-  .src.done .go { color:var(--ok); }
-  .src .prog { position:absolute; left:0; bottom:0; height:4px; width:100%; background:var(--lime); transform-origin:left; animation:load .9s linear both; }
+  .src.done { opacity:1; } .src.done .go { color:var(--ok); }
   .found { display:flex; flex-wrap:wrap; gap:6px; min-height:24px; margin:2px 0 4px; }
   .found span, .gain span { animation:pop .4s cubic-bezier(.2,1.7,.4,1) both; }
-  .pips { display:flex; gap:6px; margin:0 0 14px; } .pips i { width:26px; height:6px; background:var(--line); } .pips i.on { background:var(--hi); }
-  [data-theme="light"] .pips i { background:#d3cfc4; } [data-theme="light"] .pips i.on { background:var(--hi); }
+  .pips { display:flex; gap:6px; margin:0 0 14px; } .pips i { width:26px; height:6px; background:var(--soft); } .pips i.on { background:var(--hi); }
   .deck { position:relative; height:330px; perspective:1000px; margin-right:var(--d); }
   .swipe { position:absolute; inset:0; display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; background:var(--card); border:1px solid var(--line);
            touch-action:pan-y; user-select:none; cursor:grab; transition:transform .28s cubic-bezier(.2,.8,.2,1), opacity .28s; }
@@ -121,65 +118,84 @@
   .reveal .pass { animation:flip .75s cubic-bezier(.2,.9,.3,1.1) both; }
   .confetti { position:fixed; inset:0; pointer-events:none; overflow:hidden; z-index:9; }
   .confetti i { position:absolute; top:-14px; width:9px; height:14px; animation:fall 1.9s cubic-bezier(.3,.6,.6,1) both; }
-
-  /* flavour wheel */
   .wheel { display:grid; place-items:center; margin:18px 0 0; }
-  .radar { width:100%; max-width:270px; overflow:visible; }
-  .radar .ring { fill:none; stroke:var(--line); stroke-width:1; } [data-theme="light"] .radar .ring { stroke:#cfcabd; }
+  .radar { width:100%; max-width:250px; overflow:visible; }
+  .radar .ring { fill:none; stroke:var(--soft); stroke-width:1; }
   .radar .shape { fill:color-mix(in srgb, var(--c) 28%, transparent); stroke:var(--c); stroke-width:2.5; stroke-linejoin:round; transform-box:view-box; transform-origin:50% 50%; }
   .enter .radar .shape { animation:bloom .8s cubic-bezier(.2,1.2,.3,1) both; }
   .radar text { font-size:20px; font-family:"Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif; }
   .cuis { display:flex; gap:10px; margin-top:14px; } .cuis div { flex:1; text-align:center; font-size:.64rem; font-weight:800; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); }
   .cuis .iso { margin:0 auto 4px; } .cuis b { display:block; color:var(--text); font-size:1.05rem; letter-spacing:0; }
 
-  /* 3 · table */
-  .people { display:grid; grid-template-columns:1fr 1fr; gap:16px 12px; }
-  .person { display:flex; align-items:center; gap:10px; min-height:60px; padding:8px 10px; text-align:left; width:calc(100% - var(--d)); color:var(--text); }
-  .person .av { width:40px; height:40px; display:grid; place-items:center; font-weight:800; background:var(--raise); color:var(--muted); flex:none; }
-  .person b { display:block; } .person small { display:block; color:var(--muted); font-size:.7rem; }
-  .person.in .av { background:var(--c); color:#0d0d0d; }
-  .person.in:not(.down) .av { animation:pop .4s cubic-bezier(.2,1.7,.4,1); }
-  [data-theme="light"] .person.in .av { color:#fff; }
+  /* table */
+  .people { display:grid; grid-template-columns:1fr 1fr; gap:14px 10px; }
+  .person { position:relative; display:flex; align-items:center; gap:10px; min-height:62px; padding:8px 10px; background:var(--card); border:1px solid var(--line); box-shadow:4px 4px 0 var(--c); min-width:0; margin:0 4px 4px 0; }
+  .person.new { animation:pop .45s cubic-bezier(.2,1.6,.4,1); }
+  .person span.t { min-width:0; } .person b { display:block; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; } .person small { display:block; color:var(--muted); font-size:.68rem; }
+  .person .x { position:absolute; top:0; right:0; width:32px; height:32px; background:none; border:0; color:var(--muted); cursor:pointer; font-size:.8rem; }
+  .invite { margin-top:22px; }
+  .invite .btn { min-height:64px; flex-direction:column; gap:2px; font-size:.7rem; } .invite .btn span { font-size:1.3rem; }
+  input.txt { width:100%; min-height:48px; padding:10px 12px; background:var(--bg); border:1px solid var(--line); color:var(--text); font-size:1rem; border-radius:0; margin-bottom:14px; }
   .sync { display:flex; align-items:baseline; justify-content:center; gap:10px; margin-top:4px; }
-  .sync b { font:600 3.2rem/1 Fraunces, Georgia, serif; color:var(--hi); font-variant-numeric:tabular-nums; }
+  .sync b { font:600 3rem/1 Fraunces, Georgia, serif; color:var(--hi); font-variant-numeric:tabular-nums; }
 
-  /* 4 · order */
-  .dish { display:flex; gap:12px; align-items:center; padding:13px 0; border-top:1px solid var(--line); }
-  [data-theme="light"] .dish { border-top-color:#d6d1c5; }
+  /* order */
+  .dish { display:flex; gap:12px; align-items:center; padding:13px 0; border-top:1px solid var(--soft); }
   .dish:first-child { border-top:0; padding-top:0; } .dish:last-child { padding-bottom:4px; }
   .dish .info { flex:1; min-width:0; } .dish b { display:block; line-height:1.25; }
   .dish .meta { color:var(--muted); font-size:.74rem; margin-top:2px; } .dish .why { color:var(--hi); font-size:.74rem; margin-top:2px; }
   .dish .price { font-weight:800; font-variant-numeric:tabular-nums; } .dish .side { display:grid; gap:4px; justify-items:end; flex:none; }
+  .whoo { display:flex; gap:4px; margin-top:6px; }
+  .whoo i { --s:20px; font-style:normal; } .whoo i.can { background:none; box-shadow:inset 0 0 0 2px var(--c); color:var(--c); }
+  .whoo i.cant { background:none; box-shadow:inset 0 0 0 1px var(--soft); color:var(--muted); text-decoration:line-through; opacity:.6; }
+  [data-theme="light"] .whoo i.can { color:var(--c); } [data-theme="light"] .whoo i.cant { color:var(--muted); }
   .plus { --d:4px; width:44px; height:44px; font-size:1.2rem; font-weight:800; display:grid; place-items:center; flex:none; color:var(--text); }
-  .plus.in { --f:var(--lime); --r:#8f9f14; --b:#b6cb26; color:#0d0d0d; }
-  [data-theme="light"] .plus.in { --r:#0d0d0d; --b:#0d0d0d; }
   details summary { cursor:pointer; list-style:none; } details summary::-webkit-details-marker { display:none; }
   details summary h3::after { content:"  +"; color:var(--hi); } details[open] summary h3::after { content:"  –"; }
+  .legend { display:flex; gap:14px; flex-wrap:wrap; align-items:center; color:var(--muted); font-size:.68rem; margin:-6px 0 4px; } .legend span { display:flex; gap:5px; align-items:center; } .legend i { --s:14px; --c:var(--muted); }
+  .legend i.can { background:none; box-shadow:inset 0 0 0 2px var(--muted); } .legend i.cant { background:none; box-shadow:inset 0 0 0 1px var(--soft); }
+  .mx { padding:12px 0; border-top:1px solid var(--soft); } .mx:first-child { border-top:0; padding-top:0; }
+  .mx-h { display:flex; justify-content:space-between; gap:10px; font-weight:800; } .mx-c { display:flex; gap:10px; margin-top:8px; flex-wrap:wrap; }
+  .cell { --d:3px; --s:36px; width:36px; height:36px; padding:0; display:grid; place-items:center; font-weight:800; font-size:.8rem; color:var(--muted); }
+  .cell[aria-pressed="true"] { --f:var(--c); --r:color-mix(in srgb, var(--c) 45%, #000); --b:color-mix(in srgb, var(--c) 65%, #000); color:#0d0d0d; }
+  [data-theme="light"] .cell[aria-pressed="true"] { color:#fff; --r:#0d0d0d; --b:#0d0d0d; }
+  .oks { display:flex; gap:14px; flex-wrap:wrap; margin-top:4px; } .okp { display:grid; justify-items:center; gap:4px; font-size:.62rem; font-weight:800; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); }
+  .okp .av { --s:38px; opacity:.3; transition:opacity .2s; } .okp.yes { color:var(--text); } .okp.yes .av { opacity:1; animation:pop .4s cubic-bezier(.2,1.7,.4,1); }
   .bar { position:fixed; left:0; right:0; bottom:0; padding:26px 18px calc(14px + env(safe-area-inset-bottom)); background:linear-gradient(transparent, var(--bg) 34%); z-index:5; }
   .bar > div { max-width:424px; margin:0 auto; } .bar.in > div { animation:rise .35s cubic-bezier(.2,.8,.2,1) both; }
 
-  /* 5 · kitchen */
-  .slot-mouth { height:10px; background:#000; border:1px solid var(--line); margin:0 8px; position:relative; z-index:1; }
+  /* wait: ticket + game */
+  .slot-mouth { height:10px; background:#000; border:1px solid var(--soft); margin:0 8px; position:relative; z-index:1; }
   .paper-clip { overflow:hidden; margin:0 18px; padding-bottom:14px; }
-  .paper { background:#fff; color:#0d0d0d; padding:18px 16px 24px; font:600 .8rem/1.55 ui-monospace, "SF Mono", Consolas, monospace;
-           clip-path:polygon(0 0,100% 0,100% calc(100% - 9px),95% 100%,90% calc(100% - 9px),85% 100%,80% calc(100% - 9px),75% 100%,70% calc(100% - 9px),65% 100%,60% calc(100% - 9px),55% 100%,50% calc(100% - 9px),45% 100%,40% calc(100% - 9px),35% 100%,30% calc(100% - 9px),25% 100%,20% calc(100% - 9px),15% 100%,10% calc(100% - 9px),5% 100%,0 calc(100% - 9px)); }
   [data-theme="light"] .paper-clip { filter:drop-shadow(4px 4px 0 #0d0d0d); }
+  .paper { background:#fff; color:#0d0d0d; padding:18px 16px 24px; font:600 .78rem/1.55 ui-monospace, "SF Mono", Consolas, monospace;
+           clip-path:polygon(0 0,100% 0,100% calc(100% - 9px),95% 100%,90% calc(100% - 9px),85% 100%,80% calc(100% - 9px),75% 100%,70% calc(100% - 9px),65% 100%,60% calc(100% - 9px),55% 100%,50% calc(100% - 9px),45% 100%,40% calc(100% - 9px),35% 100%,30% calc(100% - 9px),25% 100%,20% calc(100% - 9px),15% 100%,10% calc(100% - 9px),5% 100%,0 calc(100% - 9px)); }
   .enter .paper { animation:print 1.5s steps(14) both; }
   .paper .ln { display:flex; justify-content:space-between; gap:12px; } .paper hr { border:0; border-top:1px dashed #0d0d0d; margin:8px 0; }
   .stages { display:grid; grid-template-columns:repeat(3,1fr); gap:6px; margin:22px 0 0; }
-  .stage { border-top:4px solid var(--line); padding-top:8px; font-size:.64rem; font-weight:800; letter-spacing:.14em; text-transform:uppercase; color:var(--muted); transition:all .3s; }
-  [data-theme="light"] .stage { border-top-color:#d3cfc4; }
+  .stage { border-top:4px solid var(--soft); padding-top:8px; font-size:.64rem; font-weight:800; letter-spacing:.14em; text-transform:uppercase; color:var(--muted); transition:all .3s; }
   .stage.on { border-color:var(--hi); color:var(--text); } .stage.on span { display:inline-block; color:var(--hi); animation:float 1s ease-in-out infinite; }
-  .rate { display:flex; align-items:center; gap:10px; padding:12px 0; border-top:1px solid var(--line); } .rate:first-child { border-top:0; padding-top:0; } .rate:last-child { padding-bottom:4px; }
-  .rate b { flex:1; min-width:0; } .faces { display:flex; gap:10px; }
-  .face { --d:4px; width:46px; height:46px; font-size:1.3rem; display:grid; place-items:center; } .face[aria-pressed="true"] { --f:var(--lime); --r:#8f9f14; --b:#b6cb26; }
-  .delta { display:flex; justify-content:space-between; padding:8px 0; border-top:1px solid var(--line); text-transform:capitalize; } .delta:first-child { border-top:0; padding-top:0; } .delta:last-child { padding-bottom:0; }
-  .delta b.up { color:var(--ok); } .delta b.dn { color:var(--warn); }
+  .bell { height:150px; display:grid; place-items:center; } .bell .iso { transition:transform .15s; } .bell.go .iso { animation:wiggle .25s infinite; }
+  .pads { display:grid; grid-template-columns:1fr 1fr; gap:14px 10px; }
+  .pad { --f:var(--c); --r:color-mix(in srgb, var(--c) 45%, #000); --b:color-mix(in srgb, var(--c) 65%, #000); --d:6px; min-height:96px; width:calc(100% - var(--d)); color:#0d0d0d; font-weight:800; display:grid; place-items:center; align-content:center; gap:6px; font-size:1rem; }
+  [data-theme="light"] .pad { --r:#0d0d0d; --b:#0d0d0d; color:#fff; }
+  .pad .sc { display:flex; gap:5px; } .pad .sc i { width:14px; height:14px; border:2px solid currentColor; } .pad .sc i.on { background:currentColor; }
 
-  /* passport sheet */
-  .row { display:flex; align-items:center; justify-content:space-between; gap:12px; padding:13px 0; border-top:1px solid var(--line); }
-  [data-theme="light"] .row, [data-theme="light"] .rate, [data-theme="light"] .delta { border-top-color:#d6d1c5; }
+  /* bill + pay */
+  .share { display:grid; grid-template-columns:auto 1fr auto; gap:4px 12px; align-items:center; padding:12px 0; border-top:1px solid var(--soft); } .share:first-child { border-top:0; padding-top:0; } .share:last-child { padding-bottom:0; }
+  .share .av { --s:36px; grid-row:span 2; } .share b.amt { font-variant-numeric:tabular-nums; font-size:1.05rem; }
+  .share .meter { grid-column:2 / 4; height:6px; background:var(--raise); } .share .meter i { display:block; height:100%; width:var(--v); background:var(--c); }
+  .enter .share .meter i { animation:grow .8s cubic-bezier(.2,.8,.2,1) both; }
+  .row { display:flex; align-items:center; justify-content:space-between; gap:12px; padding:13px 0; border-top:1px solid var(--soft); }
   .row:first-child { border-top:0; padding-top:0; } .row:last-child { padding-bottom:0; } .row small { display:block; color:var(--muted); font-size:.76rem; }
+  .row b.n { font-variant-numeric:tabular-nums; }
+  .big { font:600 4rem/1 Fraunces, Georgia, serif; letter-spacing:-.03em; margin:4px 0 18px; font-variant-numeric:tabular-nums; }
+  .pay { display:flex; align-items:center; gap:12px; width:calc(100% - var(--d)); min-height:68px; padding:10px 14px; text-align:left; color:var(--text); margin-bottom:16px; }
+  .pay b { display:block; } .pay small { display:block; font-size:.74rem; opacity:.7; }
+  .coin { font:600 3rem/1 Fraunces, Georgia, serif; color:var(--hi); font-variant-numeric:tabular-nums; }
+  .rate { display:flex; align-items:center; gap:10px; padding:12px 0; border-top:1px solid var(--soft); } .rate:first-child { border-top:0; padding-top:0; } .rate:last-child { padding-bottom:4px; }
+  .rate b { flex:1; min-width:0; } .faces { display:flex; gap:10px; }
+  .face { --d:4px; width:44px; height:44px; font-size:1.25rem; display:grid; place-items:center; }
   .switch { width:54px; height:30px; border:1px solid var(--line); background:var(--raise); position:relative; cursor:pointer; flex:none; padding:0; }
   .switch::after { content:""; position:absolute; top:3px; left:3px; width:22px; height:22px; background:var(--muted); transition:left .15s cubic-bezier(.3,1.5,.5,1), background .15s; }
   .switch[aria-checked="true"]::after { left:27px; background:var(--hi); }
@@ -189,12 +205,14 @@
   .enter > * { animation:rise .5s cubic-bezier(.2,.8,.2,1) both; }
   .enter > :nth-child(2) { animation-delay:.06s; } .enter > :nth-child(3) { animation-delay:.12s; } .enter > :nth-child(4) { animation-delay:.18s; }
   .enter > :nth-child(5) { animation-delay:.24s; } .enter > :nth-child(n+6) { animation-delay:.3s; }
-  .enter .dish { animation:slide .4s cubic-bezier(.2,.8,.2,1) both; animation-delay:calc(var(--i, 0) * 45ms + .15s); }
+  .enter .dish { animation:slide .4s cubic-bezier(.2,.8,.2,1) both; animation-delay:calc(var(--i, 0) * 40ms + .15s); }
   @keyframes rise { from { opacity:0; transform:translateY(18px); } }
   @keyframes slide { from { opacity:0; transform:translateX(-14px); } }
   @keyframes pop { from { opacity:0; transform:scale(.4); } }
+  @keyframes grow { from { width:0; } }
   @keyframes load { from { transform:scaleX(0); } }
   @keyframes float { 50% { transform:translateY(-8px); } }
+  @keyframes wiggle { 25% { transform:rotate(-9deg); } 75% { transform:rotate(9deg); } }
   @keyframes ring { from { transform:scale(.8); opacity:.9; } to { transform:scale(1.5); opacity:0; } }
   @keyframes flip { from { opacity:0; transform:rotateY(-85deg) scale(.9); } }
   @keyframes stamp { from { opacity:0; transform:scale(3.2) rotate(-18deg); } }
@@ -210,47 +228,51 @@
   <div class="top">
     <a class="ib" href="/" aria-label="Back to class notes">←</a>
     <div class="rail" id="rail" role="img"></div>
+    <button class="ib" id="wtr" data-act="waiter" aria-label="Call the waiter">🛎️</button>
     <button class="ib" id="pp" data-act="to" data-val="passport" aria-label="My Food Passport">🪪</button>
     <button class="ib" id="snd" data-act="sound" aria-label="Sound"></button>
     <button class="ib" id="thm" data-act="theme" aria-label="Switch light or dark mode"></button>
   </div>
-  <main id="app" aria-live="polite"></main>
+  <main id="app"></main>
 </div>
 <div class="bar" id="bar" hidden><div></div></div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
 <div class="confetti" id="confetti" aria-hidden="true"></div>
 <script src="food-passport.js"></script>
 <script>
-  const KEY = "foodPassport.v1", REST = "The Corner Table", TABLE = 12, Q = new URLSearchParams(location.search);
+  const KEY = "foodPassport.v1", REST = "The Corner Table", TABLE = 12, Q = new URLSearchParams(location.search), DEMO = Q.has("demo");
   const ICON = { "North Indian": "🍛", "South Indian": "🥥", Asian: "🥢", Korean: "🍚", Japanese: "🍣", Italian: "🍕", Mexican: "🌮", Mediterranean: "🫓" };
   const HUE = { "North Indian": "#ff8744", "South Indian": "#2fbf71", Asian: "#ff4f9a", Korean: "#6a35ff", Japanese: "#3ecbff", Italian: "#e5fe40", Mexican: "#ffd23f", Mediterranean: "#b48cff" };
   const ALLERGENS = ["nuts", "dairy", "gluten", "egg", "soy", "shellfish", "fish", "sesame"];
-  const SWIPE_IDS = ["paneer-tikka", "kimchi-rice", "truffle-pizza", "chicken-tacos", "green-curry", "hummus", "butter-chicken", "burrito-bowl", "churros", "mango-rice", "arrabbiata", "tofu-bao"];
+  const SWIPE_IDS = ["paneer-tikka", "kimchi-rice", "truffle-pizza", "chicken-tacos", "green-curry", "hummus"];
   const SRC_ICON = { zomato: ["🛵", "#ff4f9a"], swiggy: ["🥡", "#ff8744"], google: ["📍", "#3ecbff"] };
   const AXES = [["spicy", "🌶️"], ["sweet", "🍯"], ["rich", "🧈"], ["smoky", "🔥"], ["tangy", "🍋"], ["umami", "🍄"]];
   const PERSONA = { spicy: "Heat seeker", umami: "Umami hunter", sweet: "Sweet tooth", rich: "Comfort royalty", smoky: "Smoke chaser", tangy: "Zing lover", crispy: "Crunch fiend",
                     creamy: "Cream dreamer", soft: "Soft touch", fresh: "Fresh start", herby: "Herb head", earthy: "Earth child", grilled: "Grill master", fermented: "Funk fan", crunchy: "Crunch fiend" };
-  const STAMPS = [["history", "📜"], ["taste", "♥️"], ["safe", "🛡️"], ["table", "👥"], ["order", "🧾"], ["feedback", "⭐"]];
-  const WHO = { You: "var(--you)", Aman: "#ff8744", Riya: "#ff4f9a", Rahul: "#3ecbff" };
-  const JOURNEY = { tap: 0, history: 1, swipe: 1, safe: 1, reveal: 1, table: 2, order: 3, kitchen: 4 };
+  const STAMPS = [["history", "📜"], ["taste", "♥️"], ["safe", "🛡️"], ["table", "👥"], ["order", "🧾"], ["paid", "💸"]];
+  const FCOL = { Aman: "#ff8744", Riya: "#ff4f9a", Rahul: "#3ecbff" }, GCOL = ["#b48cff", "#2fbf71", "#ffd23f"];
+  const JOURNEY = { tap: 0, history: 0, swipe: 0, safe: 0, reveal: 0, table: 1, order: 2, wait: 3, game: 3, bill: 4, pay: 4, paid: 5 };
+  const STEPS = ["Tap in", "Table", "Order", "Wait and play", "Split and pay"];
   const stored = () => { try { return JSON.parse(localStorage.getItem(KEY)); } catch { return null; } };
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 
-  // Isometric block with a glyph standing on it.
   const iso = (glyph, hue, size = 52, style = "") => `<svg class="iso" viewBox="0 0 64 64" width="${size}" height="${size}" style="${style}" aria-hidden="true">
     <polygon points="6,30 32,43 32,60 6,47" fill="${hue}" style="filter:brightness(.6)"/><polygon points="58,30 32,43 32,60 58,47" fill="${hue}" style="filter:brightness(.36)"/>
     <polygon points="32,17 58,30 32,43 6,30" fill="${hue}"/><text x="32" y="22" font-size="26" text-anchor="middle" dominant-baseline="middle">${glyph}</text></svg>`;
-
-  // Flavour wheel: one shape per person, six flavours. This is the taste profile made visible.
+  // Flavour wheel: one shape per person, six flavours.
   function wheel(list) {
     const c = 120, R = 78, pt = (i, v) => { const a = -Math.PI / 2 + i * Math.PI / 3; return (c + Math.cos(a) * R * v).toFixed(1) + "," + (c + Math.sin(a) * R * v).toFixed(1); };
     const val = (p, t) => p.sig["t:" + t] ? Math.max(.14, pct(p, "t:" + t) / 100) : .14;
-    return `<div class="wheel"><svg class="radar" viewBox="0 0 240 240" role="img" aria-label="Flavour wheel: ${AXES.map(([t]) => t).join(", ")}">
+    return `<div class="wheel"><svg class="radar" viewBox="0 0 240 240" role="img" aria-label="Flavour wheel">
       ${[1, .66, .33].map(v => `<polygon class="ring" points="${AXES.map((_, i) => pt(i, v)).join(" ")}"/>`).join("")}
       ${list.map((m, j) => `<polygon class="shape" style="--c:${m.color};animation-delay:${.2 + j * .14}s" points="${AXES.map(([t], i) => pt(i, val(m.p, t))).join(" ")}"/>`).join("")}
       ${AXES.map(([, e], i) => { const [x, y] = pt(i, 1.26).split(","); return `<text x="${x}" y="${y}" text-anchor="middle" dominant-baseline="middle">${e}</text>`; }).join("")}</svg></div>`;
   }
 
-  let S = { p: newProfile(), screen: "tap", saved: false, busy: null, deck: [], i: 0, gain: [], order: [], table: [], stage: 0, fb: {}, changed: null,
-            reveal: false, fresh: null, back: "tap", edit: false, sound: localStorage.getItem("fp.sound") !== "off" };
+  const fresh = () => ({ guests: [], cart: [], sent: [], ok: [], round: 1, stage: 0, run: 0, adding: false, draft: { name: "", diet: null, allergens: [] }, newGuest: null,
+    waiter: false, mode: "items", method: "upi", useCoins: true, paying: false, earned: 0, paidAmt: 0, paidIds: [], fb: {}, g: null });
+  let S = { p: newProfile(), screen: "tap", saved: false, busy: null, deck: [], i: 0, gain: [], reveal: false, fresh: null, back: "tap", edit: false,
+            sound: localStorage.getItem("fp.sound") !== "off", ...fresh() };
 
   // Sound: short synthesised tones, no audio files. Starts on the first tap, can be muted.
   let ctx;
@@ -271,57 +293,68 @@
     add: () => { tone(660, .06); tone(990, .1, "triangle", .05, .05); buzz(12); },
     load: () => [0, .18, .36, .54, .72].forEach((t, i) => tone(300 + i * 70, .05, "square", .02, t)),
     done: () => { tone(587, .09); tone(740, .09, "triangle", .06, .08); tone(880, .18, "triangle", .06, .16); },
-    win: () => { tone(70, .22, "square", .12, .7); [523, 659, 784, 1047, 1319].forEach((f, i) => tone(f, .2, "triangle", .05, .85 + i * .08)); buzz([0, 700, 40]); },
+    bell: () => { tone(1568, .5, "sine", .09); tone(2093, .4, "sine", .05, .02); buzz(40); },
+    coin: () => [988, 1319].forEach((f, i) => tone(f, .12, "square", .03, i * .08)),
+    win: (at = .7) => { tone(70, .22, "square", .12, at); [523, 659, 784, 1047, 1319].forEach((f, i) => tone(f, .2, "triangle", .05, at + .15 + i * .08)); buzz([0, at * 1000, 40]); },
     print: () => Array.from({ length: 14 }, (_, i) => tone(1800 + (i % 3) * 200, .02, "square", .012, i * .1)),
   };
 
   const persist = () => { if (S.saved) localStorage.setItem(KEY, JSON.stringify(S.p)); };
-  const go = screen => { if (screen === "passport" && !S.edit && S.screen !== "passport") S.back = S.screen; if (screen === "passport") S.edit = false; S.screen = screen; render(true); window.scrollTo(0, 0); };
+  const go = screen => { if (screen === "passport" && !S.edit && S.screen !== "passport") S.back = S.screen; if (screen === "passport") S.edit = false;
+    if (S.screen === "game" && screen !== "game") stopGame(); S.screen = screen; render(true); window.scrollTo(0, 0); };
   const award = k => { if (!S.p.stamps.includes(k)) { S.p.stamps.push(k); S.fresh = k; persist(); } };
-  const rupee = n => "₹" + n.toLocaleString("en-IN");
+  const rupee = n => "₹" + Math.round(n).toLocaleString("en-IN");
   const cap = s => s[0].toUpperCase() + s.slice(1);
   const restrictionText = p => [p.diet === "veg" ? "Vegetarian" : p.diet === "vegan" ? "Vegan" : "", ...p.allergens.map(a => "No " + a)].filter(Boolean).join(" · ") || "Eats everything";
   const chip = (act, val, label, on) => `<button class="pop chip" data-act="${act}" data-val="${val}" aria-pressed="${on}">${label}</button>`;
-  const toggle = (k, title, sub) => `<div class="row"><div><b>${title}</b><small>${sub}</small></div>
-    <button class="switch" role="switch" aria-checked="${S.p.share[k]}" aria-label="Share ${title}" data-act="share" data-val="${k}"></button></div>`;
-  const cta = (act, label, color = "lime", val = "", off = false) => `<button class="pop ${color} btn" data-act="${act}" data-val="${val}" ${off ? "disabled" : ""}>${label} <span class="arr">→</span></button>`;
-  const members = () => [{ name: "You", p: S.p, color: WHO.You }, ...FRIENDS.filter(f => S.table.includes(f.name)).map(f => ({ ...f, color: WHO[f.name] }))];
-  const persona = () => PERSONA[topTraits(S.p, 1)[0]] || "Open palate";
+  const cta = (act, label, color = "lime", val = "", off = false, busy = false) => `<button class="pop ${color} btn" data-act="${act}" data-val="${val}" ${off ? "disabled" : ""}>${label} <span class="arr">→</span>${busy ? '<i class="prog"></i>' : ""}</button>`;
+  const personaOf = p => PERSONA[topTraits(p, 1)[0]] || "New here";
+  const members = () => [{ id: "you", name: "You", color: "var(--you)", p: S.p, via: "you" }, ...S.guests];
+  const who = id => members().find(m => m.id === id);
+  const av = (m, cls = "") => `<i class="av ${cls}" style="--c:${m.color}">${esc(m.name[0].toUpperCase())}</i>`;
+  const phones = () => S.guests.filter(g => g.via !== "manual");
+  const bill = () => splitBill(S.sent, members().map(m => m.id), S.mode);
+  const myDue = () => { const b = bill(); return b.rows.filter(r => r.id === "you" || who(r.id).via === "manual").reduce((a, r) => a + r.amount, 0); };
+  const coinsUsed = () => S.useCoins ? Math.min(S.p.coins, myDue()) : 0;
+  let toastT;
+  function toast(msg) { const t = document.getElementById("toast"); t.textContent = msg; t.classList.add("show"); clearTimeout(toastT); toastT = setTimeout(() => t.classList.remove("show"), 2400); }
 
   function passCard() {
-    return `<div class="pass-wrap"><div class="pass" id="pass"><div class="pass-row"><span class="label">Food Passport</span><span class="label">№ 00${TABLE} · ${S.saved ? "Saved" : "Guest"}</span></div>
-      <div class="who">${persona()}</div><div class="traits">${topTraits(S.p, 3).join(" · ") || "No taste yet"}</div>
+    return `<div class="pass-wrap"><div class="pass" id="pass"><div class="pass-row"><span class="label">Food Passport</span><span class="label">${S.p.coins} coins · ${S.saved ? "Saved" : "Guest"}</span></div>
+      <div class="who">${signals(S.p) ? personaOf(S.p) : "Open palate"}</div><div class="traits">${topTraits(S.p, 3).join(" · ") || "No taste yet"}</div>
       <div class="slots">${STAMPS.map(([k, e]) => `<span class="slot ${S.p.stamps.includes(k) ? "got" : ""} ${S.fresh === k ? "new" : ""}" title="${k}">${e}</span>`).join("")}</div></div></div>`;
   }
   const cuisines = () => { const cu = dna(S.p, "c:").filter(c => c.pct > 50).slice(0, 3);
     return cu.length ? `<div class="cuis">${cu.map(c => `<div>${iso(ICON[c.name] || "🍽", HUE[c.name] || "#888", 54)}<b>${c.pct}%</b>${c.name}</div>`).join("")}</div>` : ""; };
 
+  // One dish row. The little squares show, per person: solid = strong match, outline = can eat, struck = can't.
   let n = 0;
-  function dishRow(d, score, note) {
-    const blocked = blockers(S.p, d), inOrder = S.order.includes(d.id);
-    return `<div class="dish" style="--i:${n++}">${iso(ICON[d.cuisine], HUE[d.cuisine], 46)}<div class="info"><b>${d.name}</b>
-        ${blocked.length ? `<span class="tag no">${blocked.join(", ")}</span>` : `<div class="${note ? "why" : "meta"}">${note || d.taste.map(cap).join(" · ")}</div>`}</div>
-      <div class="side">${score ? `<span class="tag hit">${score}%</span>` : ""}<span class="price">${rupee(d.price)}</span></div>
-      <button class="pop plus ${inOrder ? "in" : ""}" data-act="add" data-val="${d.id}" aria-label="${inOrder ? "Remove" : "Add"} ${d.name}" ${blocked.length ? "disabled" : ""}>${inOrder ? "✓" : "+"}</button></div>`;
+  function dishRow(r, score, note) {
+    const ms = members(), inCart = S.cart.some(c => c.id === r.d.id), none = !r.can.length;
+    return `<div class="dish" style="--i:${n++}">${iso(ICON[r.d.cuisine], HUE[r.d.cuisine], 46)}<div class="info"><b>${r.d.name}</b>
+        ${note ? `<div class="why">${note}</div>` : ""}
+        ${ms.length > 1 || none ? `<div class="whoo">${ms.map((m, i) => av(m, r.each[i] === 0 ? "cant" : r.each[i] >= 65 ? "" : "can")).join("")}</div>` : note ? "" : `<div class="meta">${r.d.taste.map(cap).join(" · ")}</div>`}</div>
+      <div class="side">${score ? `<span class="tag hit">${score}%</span>` : ""}<span class="price">${rupee(r.d.price)}</span></div>
+      <button class="pop plus ${inCart ? "in" : ""}" data-act="add" data-val="${r.d.id}" aria-label="${inCart ? "Remove" : "Add"} ${r.d.name}" ${none ? "disabled" : ""}>${inCart ? "✓" : "+"}</button></div>`;
   }
 
   const SCREENS = {
     tap: () => `
       <div class="scene">${iso("🍛", HUE["North Indian"], 92, "left:2%;top:58px")}${iso("🪪", "#e5fe40", 128, "left:50%;margin-left:-64px;top:6px;animation-delay:-1.1s")}${iso("🍣", HUE.Japanese, 92, "right:2%;top:70px;animation-delay:-2.2s")}</div>
       <div class="label">Table ${TABLE} · ${REST}</div>
-      <h1>Tap in.<br><em>Eat better.</em></h1>
+      <h1>Tap in.<br><em>Eat together.</em></h1>
       <div class="puck" id="puck"><button class="pop lime" data-act="tapIn">${stored() ? "Welcome back" : "Tap to start"}</button></div>
-      <div class="links"><button class="link" data-act="sample">Sample passport</button><button class="link" data-act="browse">Just the menu</button></div>`,
+      <div class="links"><button class="link" data-act="sample">Sample passport</button></div>`,
 
-    history: () => `<div class="label">Passport · 1 of 3</div><h2>Got <em>history?</em></h2>
+    history: () => `<div class="label">New passport · 1 of 3</div><h2>Got <em>history?</em></h2>
       <div>${Object.entries(SOURCES).map(([k, s]) => {
         const done = S.p.imported.includes(k), busy = S.busy === k;
-        return `<button class="pop src ${done ? "done" : ""}" data-act="import" data-val="${k}" ${done || S.busy ? "disabled" : ""} ${done ? 'style="opacity:1"' : ""}>
+        return `<button class="pop src ${done ? "done" : ""}" data-act="import" data-val="${k}" ${done || S.busy ? "disabled" : ""}>
           ${iso(SRC_ICON[k][0], SRC_ICON[k][1], 54)}<span><b>${s.label}</b><small>${busy ? "Reading…" : done ? s.items.length + " picked up" : cap(s.kind)}</small></span>
           <span class="go">${done ? "✓ In" : busy ? "" : "Add"}</span>${busy ? '<i class="prog"></i>' : ""}</button>`;
       }).join("")}</div>
       <div class="found">${S.p.imported.length ? [...topTraits(S.p, 4), ...dna(S.p, "c:").slice(0, 2).map(c => c.name)].map((t, i) => `<span class="tag hit" style="animation-delay:${i * 70}ms">${t}</span>`).join("") : ""}</div>
-      <div class="stack">${cta("to", S.p.imported.length ? "Next" : "Skip", S.p.imported.length ? "lime" : "white", "swipeStart", !!S.busy)}</div>
+      <div class="stack">${cta("to", S.edit ? "Done" : S.p.imported.length ? "Next" : "Skip", S.p.imported.length ? "lime" : "white", "swipeStart", !!S.busy)}</div>
       <p class="fine">Demo data. Nothing is read from your real accounts.</p>`,
 
     swipe: () => {
@@ -329,73 +362,135 @@
       const card = (x, cls) => `<div class="swipe ${cls}" ${cls === "front" ? 'id="card"' : 'aria-hidden="true"'}><span class="verdict yes">Yum</span><span class="verdict no">Nope</span>
         ${iso(ICON[x.cuisine], HUE[x.cuisine], 140)}<div class="name">${x.name}</div>
         <div class="tags">${[...x.taste, ...x.texture].map(t => `<span class="tag">${t}</span>`).join("")}</div></div>`;
-      return `<div class="label">Passport · 2 of 3</div><h2>Hot or <em>not?</em></h2>
+      return `<div class="label">New passport · 2 of 3</div><h2>Hot or <em>not?</em></h2>
         <div class="pips">${S.deck.map((_, i) => `<i class="${i <= S.i ? "on" : ""}"></i>`).join("")}</div>
         <div class="deck">${next ? card(next, "under") : ""}${card(d, "front")}</div>
-        <div class="gain" aria-live="polite">${S.gain.map((t, i) => `<span class="tag hit" style="animation-delay:${i * 60}ms">+ ${t}</span>`).join("")}</div>
+        <div class="gain">${S.gain.map((t, i) => `<span class="tag hit" style="animation-delay:${i * 60}ms">+ ${t}</span>`).join("")}</div>
         <div class="two"><button class="pop white btn" data-act="swipe" data-val="0" aria-label="Not my taste">✕</button>
           <button class="pop lime btn" data-act="swipe" data-val="1">♥ Yum</button></div>`;
     },
 
-    safe: () => `<div class="label">${S.edit ? "Passport" : "Passport · 3 of 3"}</div><h2>Anything <em>off-limits?</em></h2>
+    safe: () => `<div class="label">${S.edit ? "Passport" : "New passport · 3 of 3"}</div><h2>Anything <em>off-limits?</em></h2>
       <div class="chips">${chip("diet", "", "I eat everything", !S.p.diet)}${chip("diet", "veg", "Vegetarian", S.p.diet === "veg")}${chip("diet", "vegan", "Vegan", S.p.diet === "vegan")}</div>
       <h3>Allergic to</h3>
       <div class="chips">${ALLERGENS.map(a => chip("allergen", a, cap(a), S.p.allergens.includes(a))).join("")}</div>
       <div class="stack">${cta("confirm", S.edit ? "Save" : "Stamp my passport")}</div>
       <p class="fine">Only what you confirm. Never guessed.</p>`,
 
-    reveal: () => `<div class="${S.reveal ? "reveal" : ""}"><div class="label">${S.changed ? "Passport updated" : S.reveal ? "Passport stamped" : "Welcome back"}</div>
-        <h2>You're a<br><em>${persona()}.</em></h2>${passCard()}</div>
-      ${S.changed && S.changed.length ? `<div class="box" style="margin-top:22px">${S.changed.map(c => `<div class="delta"><span>${c.name}</span><b class="${c.to > c.from ? "up" : "dn"}">${c.to > c.from ? "▲" : "▼"} ${Math.abs(c.to - c.from)}</b></div>`).join("")}</div>` : ""}
-      ${signals(S.p) ? wheel([{ p: S.p, color: WHO.You }]) + cuisines() : ""}
-      <div class="stack">${S.changed ? cta("end", "Done") : cta("to", "To the table", "lime", "table")}
+    reveal: () => `<div class="${S.reveal ? "reveal" : ""}"><div class="label">${S.reveal ? "Passport stamped" : "Welcome back"}</div>
+        <h2>You're a<br><em>${personaOf(S.p)}.</em></h2>${passCard()}</div>
+      ${signals(S.p) ? wheel([{ p: S.p, color: "var(--you)" }]) + cuisines() : ""}
+      <div class="stack">${cta("to", "Bring the table in", "lime", "table")}
         ${S.saved ? "" : `<button class="pop white btn" data-act="save">Keep this passport</button>`}</div>`,
 
     table: () => {
-      const m = members(), g = m.length > 1 && groupMenu(m);
-      const sync = g ? Math.round(g.shared.slice(0, 3).reduce((a, r) => a + r.score, 0) / Math.min(3, g.shared.length)) : 0;
-      return `<div class="label">Table ${TABLE}</div><h2>Who's <em>eating?</em></h2>
-        <div class="people"><span class="pop person in down" style="--c:${WHO.You}"><span class="av">Y</span><span><b>You</b><small>${persona()}</small></span></span>
-          ${FRIENDS.map(f => { const inn = S.table.includes(f.name); return `<button class="pop person ${inn ? "in" : ""}" style="--c:${WHO[f.name]}" data-act="friend" data-val="${f.name}" aria-pressed="${inn}">
-            <span class="av">${f.name[0]}</span><span><b>${f.name}</b><small>${inn ? f.note : "Tap to join"}</small></span></button>`; }).join("")}</div>
-        ${g ? `<div>${wheel(m)}<div class="sync"><b id="sync" data-n="${sync}">${sync}%</b><span class="label">table sync</span></div></div>` : ""}
-        <div class="stack">${cta("toOrder", g ? "What works for all" : "Eating solo", g ? "lime" : "white")}</div>`;
+      const ms = members(), left = FRIENDS.filter(f => !S.guests.some(g => g.name === f.name)).length;
+      const tasted = ms.filter(m => signals(m.p)), tp = ms.length > 1 && tablePicks(ms);
+      const sync = tp && tp.everyone.length ? Math.round(tp.everyone.slice(0, 3).reduce((a, r) => a + r.score, 0) / Math.min(3, tp.everyone.length)) : 0;
+      return `<div class="label">Table ${TABLE} · ${ms.length} here</div><h2>Bring the <em>table</em> in.</h2>
+        <div class="people">${ms.map(m => `<div class="person ${S.newGuest === m.id ? "new" : ""}" style="--c:${m.color}">${av(m)}<span class="t"><b>${esc(m.name)}</b>
+          <small>${m.via === "manual" ? "No phone · you order" : signals(m.p) ? personaOf(m.p) : "New here"}${m.via === "link" ? " · link" : m.via === "tap" ? " · tapped" : ""}</small></span>
+          ${m.id === "you" ? "" : `<button class="x" data-act="kick" data-val="${m.id}" aria-label="Remove ${esc(m.name)}">✕</button>`}</div>`).join("")}</div>
+        ${S.adding ? `<div class="box invite"><span class="label">Order for someone</span>
+            <input class="txt" id="gname" maxlength="14" placeholder="Their name" value="${esc(S.draft.name)}" autocomplete="off" style="margin-top:10px">
+            <div class="chips">${chip("gdiet", "", "Eats everything", !S.draft.diet)}${chip("gdiet", "veg", "Vegetarian", S.draft.diet === "veg")}${chip("gdiet", "vegan", "Vegan", S.draft.diet === "vegan")}</div>
+            <h3>Allergic to</h3><div class="chips">${ALLERGENS.map(a => chip("gallergen", a, cap(a), S.draft.allergens.includes(a))).join("")}</div>
+            <div class="stack">${cta("addGuest", "Add to table")}<button class="link" data-act="addCancel">Cancel</button></div></div>`
+          : `<div class="invite"><div class="pair"><button class="pop white btn" data-act="share" ${left ? "" : "disabled"}><span>🔗</span>Share link</button>
+              <button class="pop white btn" data-act="friendTap" ${left ? "" : "disabled"}><span>📲</span>Friend taps</button></div>
+            <div class="links"><button class="link" data-act="addOpen" ${S.guests.length >= 5 ? "disabled" : ""}>Someone without a phone?</button></div></div>`}
+        ${tasted.length > 1 ? `<div>${wheel(tasted)}<div class="sync"><b id="sync" data-n="${sync}">${sync}%</b><span class="label">table sync</span></div></div>` : ""}
+        <div class="stack">${cta("toOrder", ms.length > 1 ? "See what works for all" : "Just me tonight", ms.length > 1 ? "lime" : "white")}</div>`;
     },
 
     order: () => {
       n = 0;
-      const m = menu(S.p), mm = members(), g = mm.length > 1 && groupMenu(mm);
-      const sec = (title, rows, f) => rows.length ? `<div><h3>${title}</h3><div class="box">${rows.map(f).join("")}</div></div>` : "";
-      const mine = x => dishRow(x.d, x.score, why(S.p, x.d));
-      return `<div class="label">${REST} · ${restrictionText(S.p)}</div><h2>Tonight's <em>picks.</em></h2>
-        <div class="chips">${[["any", "Anything"], ["comfort", "Comfort"], ["light", "Light"], ["adventurous", "Wild"]].map(([v, l]) => chip("mood", v, l, S.p.mood === v)).join("")}</div>
-        ${g ? sec("For the whole table", g.shared.slice(0, 4), r => dishRow(r.d, r.score, mm.map((x, i) => `${x.name} ${r.each[i]}`).join(" · "))) : ""}
-        ${m.plain ? `<div class="box" style="margin-top:22px"><b>${S.p.share.taste ? "No passport yet." : "Taste sharing is off."}</b>
-            <div class="stack" style="margin-top:14px">${cta(S.p.share.taste ? "build" : "to", S.p.share.taste ? "Build mine" : "Review sharing", "lime", "passport")}</div></div>`
-          : sec("Your usuals", m.fav, mine) + sec("New for you", m.fresh, mine) + sec("Go wild", m.explore, mine)}
-        <details ${m.plain ? "open" : ""}><summary><h3>Full menu · ${m.all.length}</h3></summary>
-          <div class="box">${m.all.map(d => dishRow(d, m.plain || !allowed(S.p, d) ? 0 : match(S.p, d))).join("")}</div></details>
-        ${m.plain ? "" : `<p class="fine">Match scores are illustrative.</p>`}`;
+      const ms = members(), tp = tablePicks(ms), solo = ms.length === 1, wild = menu(S.p).explore.slice(0, 2).map(x => tp.all.find(r => r.d.id === x.d.id));
+      const sec = (title, body) => body ? `<div><h3>${title}</h3><div class="box">${body}</div></div>` : "";
+      const usual = solo && !menu(S.p).plain ? menu(S.p).fav.map(x => tp.all.find(r => r.d.id === x.d.id)) : [];
+      return `<div class="label">${REST} · Round ${S.round}</div><h2>What's the <em>table</em> having?</h2>
+        ${solo ? "" : `<div class="legend"><span><i class="av"></i>Loves it</span><span><i class="av can"></i>Can eat</span><span><i class="av cant"></i>Can't</span></div>`}
+        ${solo ? sec("Your usuals", usual.map(r => dishRow(r, r.score, why(S.p, r.d))).join("")) : sec("Everyone's in", tp.everyone.map(r => dishRow(r, r.score)).join(""))}
+        ${sec("One each", tp.solo.map(x => dishRow(x.row, x.score, solo ? why(S.p, x.row.d) : "For " + esc(who(x.id).name))).join(""))}
+        ${sec("Go wild", wild.filter(Boolean).map(r => dishRow(r, r.each[0] || 0, "Outside your usual")).join(""))}
+        <details ${signals(S.p) || !solo ? "" : "open"}><summary><h3>Full menu · ${tp.all.length}</h3></summary><div class="box">${tp.all.map(r => dishRow(r, r.can.length ? r.score : 0)).join("")}</div></details>
+        ${S.cart.length ? `<div id="having"><h3>Who's having what</h3><div class="box">${S.cart.map(c => { const d = dish(c.id), r = tp.all.find(x => x.d.id === c.id);
+            return `<div class="mx"><div class="mx-h"><span>${d.name}</span><span>${rupee(d.price)}</span></div><div class="mx-c">${ms.map(m =>
+              `<button class="pop cell" style="--c:${m.color}" data-act="who" data-val="${c.id}|${m.id}" aria-pressed="${c.for.includes(m.id)}" aria-label="${esc(m.name)} has ${d.name}" ${r.can.includes(m.id) ? "" : "disabled"}>${esc(m.name[0].toUpperCase())}</button>`).join("")}</div></div>`; }).join("")}</div>
+          <h3>Everyone OK?</h3><div class="oks">${ms.map(m => `<div class="okp ${S.ok.includes(m.id) ? "yes" : ""}">${av(m)}${S.ok.includes(m.id) ? "OK ✓" : "…"}</div>`).join("")}</div></div>` : ""}
+        <p class="fine">Match scores are illustrative.</p>`;
     },
 
-    kitchen: () => {
-      const items = S.order.map(dish), total = items.reduce((a, d) => a + d.price, 0), st = ["Sent", "Cooking", "Served"];
-      const rated = items.every(d => S.fb[d.id]);
-      return `<div class="label">Table ${TABLE} · Ticket 0${TABLE}7</div><h2>${S.stage < 2 ? "Sent to the <em>kitchen.</em>" : "How <em>was it?</em>"}</h2>
-        ${S.stage < 2 ? `<div><div class="slot-mouth"></div><div class="paper-clip"><div class="paper"><div class="ln"><span>${REST.toUpperCase()}</span><span>T${TABLE}</span></div><hr>
-            ${items.map(d => `<div class="ln"><span>1 × ${d.name}</span><span>${d.price}</span></div>`).join("")}<hr>
-            <div class="ln"><span>TOTAL</span><span>${rupee(total)}</span></div>
-            ${S.p.diet || S.p.allergens.length ? `<hr><div>! ${restrictionText(S.p).toUpperCase()}</div>` : ""}</div></div></div>`
-          : `<div class="box">${items.map(d => `<div class="rate"><b>${d.name}</b><div class="faces">${[["no", "👎"], ["ok", "🙂"], ["love", "😍"]].map(([v, e]) =>
-              `<button class="pop face" data-act="rate" data-val="${d.id}|${v}" aria-pressed="${S.fb[d.id] === v}" aria-label="${v} ${d.name}">${e}</button>`).join("")}</div></div>`).join("")}</div>`}
-        <div class="stages">${st.map((s, i) => `<div class="stage ${i <= S.stage ? "on" : ""}">${i === S.stage && i < 2 ? "<span>●</span> " : i <= S.stage ? "✓ " : ""}${s}</div>`).join("")}</div>
-        ${S.stage === 2 ? `<div class="stack">${cta("stampFb", "Stamp it", "lime", "", !rated)}</div>` : `<p class="fine">Demo: nothing is sent to a real kitchen.</p>`}`;
+    wait: () => {
+      const items = S.sent.filter(s => s.round === S.round - 1), total = items.reduce((a, s) => a + dish(s.id).price, 0), off = members().filter(m => m.p.diet || m.p.allergens.length);
+      return `<div class="label">Table ${TABLE} · Round ${S.round - 1}</div><h2>${S.stage < 2 ? "Sent to the <em>kitchen.</em>" : "Food's <em>here.</em>"}</h2>
+        <div><div class="slot-mouth"></div><div class="paper-clip"><div class="paper"><div class="ln"><span>${REST.toUpperCase()}</span><span>T${TABLE}</span></div><hr>
+            ${items.map(s => `<div class="ln"><span>1 × ${dish(s.id).name}</span><span>${s.for.map(id => esc(who(id)?.name[0].toUpperCase() || "")).join("")}</span></div>`).join("")}<hr>
+            <div class="ln"><span>ROUND TOTAL</span><span>${rupee(total)}</span></div>
+            ${off.length ? `<hr>${off.map(m => `<div>! ${esc(m.name.toUpperCase())}: ${restrictionText(m.p).toUpperCase()}</div>`).join("")}` : ""}</div></div></div>
+        <div class="stages">${["Sent", "Cooking", "Served"].map((s, i) => `<div class="stage ${i <= S.stage ? "on" : ""}">${i === S.stage && i < 2 ? "<span>●</span> " : i <= S.stage ? "✓ " : ""}${s}</div>`).join("")}</div>
+        <div class="pair" style="margin-top:26px"><button class="pop white btn" data-act="to" data-val="game">🎮 Play</button><button class="pop white btn" data-act="more">＋ Add more</button></div>
+        <div class="stack">${cta("to", "Get the bill", "lime", "bill")}</div>
+        <p class="fine">Demo: nothing is sent to a real kitchen.</p>`;
+    },
+
+    game: () => {
+      const g = S.g, lead = g.winner && g.players.find(p => p.id === g.winner);
+      const head = { idle: "Phone in the <em>middle.</em>", wait: "Wait for the <em>bell…</em>", go: "<em>Order up!</em>", over: `<em>${esc(lead?.name || "")}</em> ${lead?.id === "you" ? "win." : "wins."}` }[g.phase];
+      return `<div class="label">Order up! · first to 3 · ${g.players.length} players</div><h2>${head}</h2>
+        <div class="bell ${g.phase === "go" ? "go" : ""}">${iso(g.phase === "go" ? "🔔" : g.phase === "over" ? "🏆" : "🍽️", g.phase === "go" ? "#e5fe40" : g.phase === "over" ? "#6a35ff" : "#3a3a3a", 130)}</div>
+        <div class="pads">${g.players.map(p => `<button class="pop pad" style="--c:${p.color}" data-act="hit" data-val="${p.id}" ${p.bot || g.phase === "over" || g.phase === "idle" ? "disabled" : ""}>${esc(p.name)}
+          <span class="sc">${[0, 1, 2].map(i => `<i class="${i < g.score[p.id] ? "on" : ""}"></i>`).join("")}</span></button>`).join("")}</div>
+        <p class="fine" style="text-align:center;min-height:1.2em">${esc(g.msg)}</p>
+        <div class="stack">${g.phase === "idle" || g.phase === "over" ? cta("gameStart", g.phase === "over" ? "Play again" : "Start") : ""}
+          <button class="pop white btn" data-act="to" data-val="wait">Back to the table</button></div>`;
+    },
+
+    bill: () => {
+      const b = bill(), max = Math.max(...b.rows.map(r => r.amount), 1);
+      return `<div class="label">Table ${TABLE} · ${S.sent.length} dishes</div><h2>Split the <em>bill.</em></h2>
+        <div class="chips">${chip("mode", "items", "By what we ate", S.mode === "items")}${chip("mode", "equal", "Equally", S.mode === "equal")}</div>
+        <div class="box" style="margin-top:22px">${b.rows.map(r => { const m = who(r.id);
+          return `<div class="share" style="--c:${m.color}">${av(m)}<span><b>${esc(m.name)}</b>${m.via === "manual" ? ' <span class="tag">on you</span>' : ""}</span><b class="amt">${rupee(r.amount)}</b>
+            <div class="meter"><i style="--v:${Math.round(r.amount / max * 100)}%"></i></div></div>`; }).join("")}</div>
+        <div class="box" style="margin-top:14px"><div class="row"><span>Food</span><b class="n">${rupee(b.subtotal)}</b></div><div class="row"><span>Tax 5%</span><b class="n">${rupee(b.tax)}</b></div>
+          <div class="row"><b>Table total</b><b class="n">${rupee(b.total)}</b></div></div>
+        <div class="stack">${cta("to", `Pay my share · ${rupee(myDue())}`, "lime", "pay")}</div>`;
+    },
+
+    pay: () => {
+      const due = myDue(), used = coinsUsed(), net = due - used, fromWallet = S.method === "wallet" ? Math.min(S.p.wallet, net) : 0;
+      return `<div class="label">Your share${members().some(m => m.via === "manual") ? " · incl. who you ordered for" : ""}</div><div class="big">${rupee(net)}</div>
+        ${S.p.coins ? `<div class="box" style="margin-bottom:22px"><div class="row"><div><b>Use ${S.p.coins} coins</b><small>${S.useCoins ? "−" + rupee(used) + " off this bill" : "Saved for next time"}</small></div>
+          <button class="switch" role="switch" aria-checked="${S.useCoins}" aria-label="Use coins" data-act="useCoins"></button></div></div>` : ""}
+        <button class="pop pay" data-act="method" data-val="wallet" aria-pressed="${S.method === "wallet"}" ${S.p.wallet ? "" : "disabled"}>${iso("👛", "#6a35ff", 46)}<span><b>Passport wallet</b>
+          <small>${rupee(S.p.wallet)} available${S.p.wallet && S.p.wallet < net ? " · rest by UPI" : ""}</small></span></button>
+        <button class="pop pay" data-act="method" data-val="upi" aria-pressed="${S.method === "upi"}">${iso("📲", "#ff8744", 46)}<span><b>UPI</b><small>Any UPI app</small></span></button>
+        <div class="stack">${cta("payNow", S.paying ? "Paying" : `Pay ${rupee(net)}`, "lime", "", S.paying, S.paying)}</div>
+        <p class="fine">Pay here and earn ${coinsFor(net)} coins. Demo: no money moves.${fromWallet && fromWallet < net ? ` ${rupee(fromWallet)} wallet + ${rupee(net - fromWallet)} UPI.` : ""}</p>`;
+    },
+
+    paid: () => {
+      const mine = [...new Set(S.sent.filter(s => s.for.includes("you")).map(s => s.id))].map(dish), others = phones();
+      return `<div class="reveal"><div class="label">Table ${TABLE} · paid ${rupee(S.paidAmt)}</div><h2>Paid. <em>+${S.earned} coins.</em></h2>${passCard()}</div>
+        <div class="box" style="margin-top:22px"><div class="row"><div><span class="coin" id="coins" data-n="${S.p.coins}">${S.p.coins}</span> <span class="label">coins</span>
+            <small>= ${rupee(S.p.coins)} off at your next restaurant</small></div>
+          <button class="pop mini" data-act="convert" ${S.p.coins ? "" : "disabled"}>To wallet</button></div>
+          <div class="row"><span>Passport wallet</span><b class="n">${rupee(S.p.wallet)}</b></div></div>
+        ${others.length ? `<div class="box" style="margin-top:14px">${others.map(m => `<div class="row"><span style="display:flex;gap:10px;align-items:center">${av(m)}<b>${esc(m.name)}</b></span>
+          <span class="tag ${S.paidIds.includes(m.id) ? "hit" : ""}">${S.paidIds.includes(m.id) ? "Paid ✓" : "Paying…"}</span></div>`).join("")}</div>` : ""}
+        ${mine.length ? `<div><h3>How was yours?</h3><div class="box">${mine.map(d => `<div class="rate"><b>${d.name}</b><div class="faces">${[["no", "👎"], ["ok", "🙂"], ["love", "😍"]].map(([v, e]) =>
+          `<button class="pop face" data-act="rate" data-val="${d.id}|${v}" aria-pressed="${S.fb[d.id] === v}" aria-label="${v} ${d.name}">${e}</button>`).join("")}</div></div>`).join("")}</div></div>` : ""}
+        <div class="stack">${S.saved ? "" : `<button class="pop white btn" data-act="save">Keep passport and coins</button>`}${cta("finish", "Done")}</div>`;
     },
 
     passport: () => {
       const mem = v => Object.keys(S.p.memory).filter(id => S.p.memory[id] === v).map(id => dish(id).name).join(", ") || "—";
+      const toggle = (k, title, sub) => `<div class="row"><div><b>${title}</b><small>${sub}</small></div>
+        <button class="switch" role="switch" aria-checked="${S.p.share[k]}" aria-label="Share ${title}" data-act="shareSet" data-val="${k}"></button></div>`;
       return `<div class="label">${S.saved ? "Saved on this phone" : "Guest · not saved"}</div><h2>My <em>passport.</em></h2>
-        ${passCard()}${signals(S.p) ? wheel([{ p: S.p, color: WHO.You }]) + cuisines() : ""}
+        ${passCard()}${signals(S.p) ? wheel([{ p: S.p, color: "var(--you)" }]) + cuisines() : ""}
+        <div><h3>Wallet</h3><div class="box"><div class="row"><span>Passport wallet</span><b class="n">${rupee(S.p.wallet)}</b></div><div class="row"><span>Reward coins</span><b class="n">${S.p.coins}</b></div></div></div>
         <div><h3>What ${REST} can see</h3>
         <div class="box">${toggle("taste", "My taste", "Ranks the menu for me")}${toggle("spending", "My budget", "Keeps picks in range")}${toggle("memory", "What I've eaten", "Remembers hits and misses")}</div></div>
         <div><h3>On my passport</h3>
@@ -410,121 +505,186 @@
     },
   };
 
-  function stampReveal() { S.reveal = true; S.changed = null; go("reveal"); S.reveal = false; }
+  // ---- game: Order up! One phone in the middle; first to tap after the bell takes the point. ----
+  let gT = [];
+  const stopGame = () => { gT.forEach(clearTimeout); gT = []; };
+  function newGame() { let players = members().slice(0, 4).map(m => ({ id: m.id, name: m.name, color: m.color }));
+    if (players.length < 2) players.push({ id: "chef", name: "Chef", color: "#ff8744", bot: true });
+    S.g = { players, score: Object.fromEntries(players.map(p => [p.id, 0])), phase: "idle", msg: "Everyone picks a colour. Tap yours when the bell rings.", winner: null }; }
+  function gameRound() { stopGame(); const g = S.g; g.phase = "wait"; g.msg = "Too soon costs a point."; render();
+    gT.push(setTimeout(() => { g.phase = "go"; g.msg = ""; SFX.bell(); render();
+      const bot = g.players.find(p => p.bot); if (bot) gT.push(setTimeout(() => gameHit(bot.id), 420 + Math.random() * 380)); }, 1200 + Math.random() * 2400)); }
+  function gameHit(id) { const g = S.g, p = g.players.find(x => x.id === id); if (!p || g.phase === "idle" || g.phase === "over") return; stopGame();
+    if (g.phase === "wait") { g.score[id] = Math.max(0, g.score[id] - 1); g.msg = `${p.name} jumped the bell.`; SFX.nope(); g.phase = "idle"; render(); gT.push(setTimeout(gameRound, 1300)); return; }
+    g.score[id]++; SFX.like();
+    if (g.score[id] >= 3) { g.phase = "over"; g.winner = id; g.msg = id === "you" ? "+10 coins on your passport." : "Bragging rights only.";
+      if (id === "you") { S.p.coins += 10; persist(); SFX.coin(); } SFX.win(.1); confetti(.1); render(); return; }
+    g.phase = "idle"; g.msg = `${p.name} got it.`; render(); gT.push(setTimeout(gameRound, 1100)); }
+
+  function stampReveal() { S.reveal = true; go("reveal"); S.reveal = false; }
+  function joinGuest(f, via) { const g = { id: f.name.toLowerCase(), name: f.name, color: FCOL[f.name], p: f.p, via }; S.guests.push(g); S.newGuest = g.id; award("table");
+    SFX.like(); toast(`${f.name} ${via === "link" ? "joined by link" : "tapped in"}`); if (S.screen === "table") render(); S.newGuest = null; S.fresh = null; }
+  const nextFriend = () => FRIENDS.find(f => !S.guests.some(g => g.name === f.name));
+  function send() {
+    S.cart.forEach(c => { S.sent.push({ ...c, round: S.round }); if (c.for.includes("you")) learn(S.p, dish(c.id), true, W.order); });
+    award("order"); S.cart = []; S.ok = []; S.round++; S.stage = 0; S.fresh = null; persist(); SFX.done(); SFX.print(); go("wait");
+    const run = ++S.run;
+    [1, 2].forEach(s => setTimeout(() => { if (S.run !== run) return; S.stage = s; if (s === 2) toast("Food's here"); if (S.screen === "wait") { SFX[s === 2 ? "bell" : "tap"](); render(); } }, s * 5000));
+  }
+
   const ACT = {
     to: v => { SFX.tap(); if (v === "swipeStart") return S.edit ? go("passport") : ACT.startSwipe();
-      if (S.screen === "passport" && (v === "safe" || v === "history")) S.edit = true; go(v); },
+      if (S.screen === "passport" && (v === "safe" || v === "history")) S.edit = true;
+      if (v === "game" && (!S.g || S.g.phase === "over")) newGame(); go(v); },
     leave: () => { SFX.tap(); go(S.back); },
     sound: () => { S.sound = !S.sound; localStorage.setItem("fp.sound", S.sound ? "on" : "off"); SFX.tap(); render(); },
     theme: () => { const t = document.documentElement.dataset.theme === "dark" ? "light" : "dark"; document.documentElement.dataset.theme = t; localStorage.setItem("fp.theme", t); SFX.tap(); render(); },
+    waiter: () => { if (S.waiter) return; S.waiter = true; SFX.bell(); toast(`Waiter's coming to table ${TABLE}`); render(); setTimeout(() => { S.waiter = false; render(); }, 6000); },
     tapIn: () => { SFX.done(); buzz(30); document.getElementById("puck").classList.add("go");
-      setTimeout(() => { if (stored()) { S.p = Object.assign(newProfile(), stored()); S.saved = true; S.back = "tap"; S.changed = null; go("reveal"); } else ACT.build(); }, 520); },
-    build: () => { if (!signals(S.p)) S.p = newProfile(); S.saved = false; S.back = "tap"; go("history"); },
+      setTimeout(() => { if (stored()) { S.p = Object.assign(newProfile(), stored()); S.saved = true; S.back = "tap"; go("reveal"); } else { S.p = newProfile(); S.saved = false; go("history"); } }, 520); },
     sample: () => { S.p = returningGuest(); S.p.stamps = ["history", "taste", "safe"]; S.saved = false; S.back = "tap"; stampReveal(); SFX.win(); confetti(); },
-    browse: () => { SFX.tap(); S.p = newProfile(); S.saved = false; go("order"); },
     import: k => { S.busy = k; SFX.load(); render(); setTimeout(() => { importHistory(S.p, k); award("history"); S.busy = null; persist(); SFX.done(); if (S.screen === "history") render(); S.fresh = null; }, 950); },
-    share: k => { S.p.share[k] = !S.p.share[k]; persist(); SFX.tap(); render(); },
+    shareSet: k => { S.p.share[k] = !S.p.share[k]; persist(); SFX.tap(); render(); },
     diet: v => { S.p.diet = v || null; SFX.tap(); render(); },
     allergen: a => { S.p.allergens = S.p.allergens.includes(a) ? S.p.allergens.filter(x => x !== a) : [...S.p.allergens, a]; SFX.tap(); render(); },
-    mood: v => { S.p.mood = v; SFX.tap(); render(true); },
-    confirm: () => { S.p.confirmed = true; S.order = S.order.filter(id => allowed(S.p, dish(id))); award("safe"); persist();
-      if (S.edit) { SFX.done(); S.fresh = null; go("passport"); } else { stampReveal(); SFX.win(); confetti(); S.fresh = null; } },
-    startSwipe: () => { S.deck = SWIPE_IDS.map(dish).slice(0, 6); S.i = 0; S.gain = []; go("swipe"); },
+    confirm: () => { S.p.confirmed = true; S.cart = S.cart.filter(c => allowed(S.p, dish(c.id)) || c.for.some(id => id !== "you")).map(c => allowed(S.p, dish(c.id)) ? c : { ...c, for: c.for.filter(id => id !== "you") });
+      award("safe"); persist(); if (S.edit) { SFX.done(); S.fresh = null; go("passport"); } else { stampReveal(); SFX.win(); confetti(); S.fresh = null; } },
+    startSwipe: () => { S.deck = SWIPE_IDS.map(dish); S.i = 0; S.gain = []; go("swipe"); },
     swipe: v => {
       const card = document.getElementById("card"), liked = v === "1";
       if (!card || card.classList.contains("left") || card.classList.contains("right")) return;
       card.style.transform = ""; card.classList.remove("drag"); card.classList.add(liked ? "right" : "left");
       liked ? SFX.like() : SFX.nope();
-      setTimeout(() => {
-        const d = S.deck[S.i]; learn(S.p, d, liked, W.swipe); persist();
-        S.gain = liked ? [...d.taste, ...d.texture].slice(0, 4) : [];
-        if (++S.i < S.deck.length) render(); else { award("taste"); S.fresh = null; go("safe"); }
-      }, 250);
+      setTimeout(() => { const d = S.deck[S.i]; learn(S.p, d, liked, W.swipe); persist(); S.gain = liked ? [...d.taste, ...d.texture].slice(0, 4) : [];
+        if (++S.i < S.deck.length) render(); else { award("taste"); S.fresh = null; go("safe"); } }, 250);
     },
-    save: () => { S.saved = true; persist(); SFX.done(); render(); },
-    friend: name => { const had = S.table.includes(name); S.table = had ? S.table.filter(x => x !== name) : [...S.table, name]; had ? SFX.tap() : SFX.like();
-      if (S.table.length) award("table"); render(true); S.fresh = null; },
+    save: () => { S.saved = true; persist(); SFX.done(); toast("Passport kept on this phone"); render(); },
+
+    // table
+    share: () => { const f = nextFriend(); if (!f) return; SFX.tap();
+      const url = location.origin + location.pathname + "?table=" + TABLE;
+      try { (navigator.share ? navigator.share({ title: "Join table " + TABLE, url }) : navigator.clipboard.writeText(url)).catch(() => {}); } catch {}
+      toast("Link ready to share"); setTimeout(() => joinGuest(f, "link"), 1500); },
+    friendTap: () => { const f = nextFriend(); if (f) joinGuest(f, "tap"); },
+    addOpen: () => { SFX.tap(); S.adding = true; S.draft = { name: "", diet: null, allergens: [] }; render(); document.getElementById("gname")?.focus(); },
+    addCancel: () => { SFX.tap(); S.adding = false; render(); },
+    gdiet: v => { S.draft.diet = v || null; SFX.tap(); render(); },
+    gallergen: a => { S.draft.allergens = S.draft.allergens.includes(a) ? S.draft.allergens.filter(x => x !== a) : [...S.draft.allergens, a]; SFX.tap(); render(); },
+    addGuest: () => { const name = S.draft.name.trim() || "Guest " + (S.guests.filter(g => g.via === "manual").length + 1);
+      const p = Object.assign(newProfile(), { diet: S.draft.diet, allergens: [...S.draft.allergens], confirmed: true });
+      const g = { id: "g" + Date.now().toString(36), name, color: GCOL[S.guests.filter(x => x.via === "manual").length % GCOL.length], p, via: "manual" };
+      S.guests.push(g); S.adding = false; S.newGuest = g.id; award("table"); SFX.like(); render(); S.newGuest = null; S.fresh = null; },
+    kick: id => { S.guests = S.guests.filter(g => g.id !== id); S.cart = S.cart.map(c => ({ ...c, for: c.for.filter(x => x !== id) })).filter(c => c.for.length); S.ok = []; S.g = null; SFX.tap(); render(); },
     toOrder: () => { SFX.tap(); go("order"); },
-    add: id => { const had = S.order.includes(id); S.order = had ? S.order.filter(x => x !== id) : [...S.order, id]; had ? SFX.tap() : SFX.add(); render(); },
-    send: () => { S.order.forEach(id => learn(S.p, dish(id), true, W.order)); award("order"); S.stage = 0; S.fb = {}; S.fresh = null; persist(); SFX.done(); SFX.print(); go("kitchen");
-      [1, 2].forEach(s => setTimeout(() => { if (S.screen === "kitchen" && S.stage === s - 1) { S.stage = s; SFX[s === 2 ? "done" : "tap"](); render(s === 2); } }, s * 2600)); },
+
+    // order
+    add: id => { const i = S.cart.findIndex(c => c.id === id); S.ok = []; S.run++;
+      if (i >= 0) { S.cart.splice(i, 1); SFX.tap(); }
+      else { const ms = members(), r = tablePicks(ms).all.find(x => x.d.id === id);
+        const best = r.can.map(mid => ({ mid, v: r.each[ms.findIndex(m => m.id === mid)] || 0 })).sort((a, b) => b.v - a.v)[0];
+        S.cart.push({ id, for: r.d.portion === "shared" ? [...r.can] : [best.mid] }); SFX.add(); }
+      render(); },
+    who: v => { const [id, mid] = v.split("|"), c = S.cart.find(x => x.id === id); if (!c) return;
+      if (c.for.includes(mid)) { if (c.for.length === 1) return toast("Someone has to eat it"); c.for = c.for.filter(x => x !== mid); } else c.for.push(mid);
+      S.ok = []; S.run++; SFX.tap(); render(); },
+    ok: () => { if (!S.cart.length || S.ok.length) return; const run = ++S.run;
+      S.ok = ["you", ...S.guests.filter(g => g.via === "manual").map(g => g.id)]; SFX.like(); render(); document.getElementById("having")?.scrollIntoView({ behavior: "smooth", block: "center" });
+      const ph = phones();
+      ph.forEach((g, i) => setTimeout(() => { if (S.run !== run || S.screen !== "order") return; S.ok.push(g.id); SFX.add(); render(); }, 700 * (i + 1)));
+      setTimeout(() => { if (S.run === run && S.screen === "order") send(); }, 700 * ph.length + 800); },
+    more: () => { SFX.tap(); go("order"); },
+
+    // game
+    gameStart: () => { if (S.g.phase === "over") newGame(); SFX.tap(); gameRound(); },
+    hit: id => gameHit(id),
+
+    // bill + pay
+    mode: v => { S.mode = v; SFX.tap(); render(true); },
+    method: v => { S.method = v; SFX.tap(); render(); },
+    useCoins: () => { S.useCoins = !S.useCoins; SFX.tap(); render(); },
+    payNow: () => { if (S.paying) return; S.paying = true; SFX.load(); render();
+      setTimeout(() => { const used = coinsUsed(), net = myDue() - used, w = S.method === "wallet" ? Math.min(S.p.wallet, net) : 0;
+        S.p.coins -= used; S.p.wallet -= w; S.earned = coinsFor(net); S.p.coins += S.earned; S.paidAmt = net; S.paying = false; S.paidIds = [];
+        award("paid"); persist(); go("paid"); S.fresh = null; SFX.win(.1); SFX.coin(); confetti(.1);
+        phones().forEach((g, i) => setTimeout(() => { S.paidIds.push(g.id); if (S.screen === "paid") { SFX.add(); render(); } }, 1400 + i * 900)); }, 1200); },
+    convert: () => { if (!S.p.coins) return; S.p.wallet += S.p.coins; toast(`${rupee(S.p.coins)} added to your wallet`); S.p.coins = 0; persist(); SFX.coin(); render(); },
     rate: v => { const [id, r] = v.split("|"); S.fb[id] = r; r === "love" ? SFX.like() : r === "no" ? SFX.nope() : SFX.tap(); render(); },
-    stampFb: () => {
-      const before = Object.fromEntries(Object.keys(S.p.sig).map(k => [k, pct(S.p, k)]));
-      S.order.forEach(id => feedback(S.p, dish(id), { again: S.fb[id] !== "no", spice: "right", expect: S.fb[id] === "love" ? "better" : S.fb[id] === "no" ? "worse" : "same" }));
-      const changed = Object.keys(S.p.sig).filter(k => !k.startsWith("c:")).map(k => ({ name: k.slice(2), from: before[k] ?? 50, to: pct(S.p, k) }))
-        .filter(c => c.from !== c.to).sort((a, b) => Math.abs(b.to - b.from) - Math.abs(a.to - a.from)).slice(0, 4);
-      award("feedback"); persist(); S.order = []; S.fb = {}; S.stage = 0;
-      S.reveal = true; S.changed = changed; go("reveal"); S.reveal = false; S.fresh = null; SFX.win(); confetti();
-    },
+    finish: () => { Object.entries(S.fb).forEach(([id, r]) => feedback(S.p, dish(id), { again: r !== "no", spice: "right", expect: r === "love" ? "better" : r === "no" ? "worse" : "same" })); persist(); ACT.end(); },
     revoke: () => { localStorage.removeItem(KEY); ACT.end(); },
-    end: () => { SFX.tap(); S = { ...S, p: newProfile(), saved: false, order: [], table: [], stage: 0, fb: {}, changed: null, back: "tap", edit: false }; go("tap"); },
+    end: () => { SFX.tap(); stopGame(); S = { ...S, ...fresh(), run: S.run + 1, p: newProfile(), saved: false, back: "tap", edit: false }; go("tap"); },
   };
 
-  function confetti() {
+  function confetti(delay = .7) {
     const c = document.getElementById("confetti"), cols = ["#e5fe40", "#6a35ff", "#ff8744", "#ff4f9a", "#3ecbff", "#fff"];
-    c.innerHTML = Array.from({ length: 30 }, (_, i) => `<i style="left:${(i * 37) % 100}%;background:${cols[i % cols.length]};animation-delay:${.7 + (i % 7) * .06}s"></i>`).join("");
+    c.innerHTML = Array.from({ length: 30 }, (_, i) => `<i style="left:${(i * 37) % 100}%;background:${cols[i % cols.length]};animation-delay:${delay + (i % 7) * .06}s"></i>`).join("");
     setTimeout(() => { c.innerHTML = ""; }, 3300);
   }
-  // Drag the top card: follow the finger, show the verdict, commit past 90px.
   function wireSwipe() {
     const card = document.getElementById("card"); if (!card) return;
     let x0 = null, dx = 0;
     const verdict = () => { card.querySelector(".yes").style.opacity = Math.max(0, Math.min(1, dx / 90)); card.querySelector(".no").style.opacity = Math.max(0, Math.min(1, -dx / 90)); };
     card.onpointerdown = e => { x0 = e.clientX; dx = 0; card.classList.add("drag"); card.setPointerCapture(e.pointerId); };
     card.onpointermove = e => { if (x0 === null) return; dx = e.clientX - x0; card.style.transform = `translateX(${dx}px) rotate(${dx / 18}deg)`; verdict(); };
-    card.onpointerup = card.onpointercancel = () => {
-      if (x0 === null) return; x0 = null; card.classList.remove("drag");
-      if (Math.abs(dx) > 90) ACT.swipe(dx > 0 ? "1" : "0"); else { dx = 0; card.style.transform = ""; verdict(); }
-    };
+    card.onpointerup = card.onpointercancel = () => { if (x0 === null) return; x0 = null; card.classList.remove("drag");
+      if (Math.abs(dx) > 90) ACT.swipe(dx > 0 ? "1" : "0"); else { dx = 0; card.style.transform = ""; verdict(); } };
   }
-  // The passport card tilts towards the finger and catches the light.
   function wireTilt() {
     const el = document.getElementById("pass"); if (!el) return;
     el.onpointermove = e => { const r = el.getBoundingClientRect(), x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5;
       el.style.transform = `rotateY(${x * 16}deg) rotateX(${-y * 14}deg)`; el.style.setProperty("--shine", (x * 240) + "%"); };
     el.onpointerleave = () => { el.style.transform = ""; el.style.setProperty("--shine", "-120%"); };
   }
-  function countUp(el) { const to = +el.dataset.n, t0 = performance.now();
-    const tick = t => { const k = Math.min(1, (t - t0) / 700); el.textContent = Math.round(to * (1 - Math.pow(1 - k, 3))) + "%"; if (k < 1) requestAnimationFrame(tick); }; requestAnimationFrame(tick); }
+  function countUp(el, suffix = "") { const to = +el.dataset.n, t0 = performance.now();
+    const tick = t => { const k = Math.min(1, (t - t0) / 700); el.textContent = Math.round(to * (1 - Math.pow(1 - k, 3))) + suffix; if (k < 1) requestAnimationFrame(tick); }; requestAnimationFrame(tick); }
 
   function render(enter) {
     const app = document.getElementById("app");
     app.className = enter ? "enter" : "";
     app.innerHTML = SCREENS[S.screen]();
-    const j = S.screen === "reveal" && S.changed ? 5 : JOURNEY[S.screen] ?? JOURNEY[S.back] ?? 0;
-    const rail = document.getElementById("rail");
-    rail.innerHTML = [0, 1, 2, 3, 4].map(i => `<i class="${i < j ? "done" : i === j ? "on" : ""}"></i>`).join("");
-    rail.setAttribute("aria-label", j > 4 ? "All 5 steps done" : `Step ${j + 1} of 5: ${["Tap in", "Passport", "Table", "Order", "Kitchen"][j]}`);
+    const j = JOURNEY[S.screen] ?? JOURNEY[S.back] ?? 0, rail = document.getElementById("rail");
+    rail.innerHTML = STEPS.map((_, i) => `<i class="${i < j ? "done" : i === j ? "on" : ""}"></i>`).join("");
+    rail.setAttribute("aria-label", j > 4 ? "All 5 steps done" : `Step ${j + 1} of 5: ${STEPS[j]}`);
     document.getElementById("snd").textContent = S.sound ? "🔊" : "🔇";
     document.getElementById("thm").textContent = document.documentElement.dataset.theme === "dark" ? "☀️" : "🌙";
-    document.getElementById("pp").hidden = ["tap", "history", "swipe", "safe", "passport"].includes(S.screen);
-    const bar = document.getElementById("bar"), items = S.order.map(dish), was = bar.hidden;
-    bar.hidden = S.screen !== "order" || !items.length;
-    if (!bar.hidden) { bar.className = "bar" + (was ? " in" : ""); bar.firstElementChild.innerHTML = cta("send", `${items.length} · ${rupee(items.reduce((a, d) => a + d.price, 0))} · Send to kitchen`, "lime"); }
+    document.getElementById("pp").hidden = ["tap", "history", "swipe", "safe", "passport", "game"].includes(S.screen);
+    const w = document.getElementById("wtr"); w.hidden = !["table", "order", "wait", "game", "bill", "pay"].includes(S.screen); w.classList.toggle("hot", S.waiter);
+    const bar = document.getElementById("bar"), was = bar.hidden;
+    bar.hidden = S.screen !== "order" || !S.cart.length;
+    if (!bar.hidden) { bar.className = "bar" + (was ? " in" : "");
+      const total = S.cart.reduce((a, c) => a + dish(c.id).price, 0), waiting = S.ok.length > 0;
+      bar.firstElementChild.innerHTML = cta("ok", waiting ? `Waiting for the table ${S.ok.length}/${members().length}` : `I'm in · ${S.cart.length} · ${rupee(total)}`, "lime", "", waiting); }
     if (S.screen === "swipe") wireSwipe();
     wireTilt();
-    const sync = document.getElementById("sync"); if (sync && enter && !Q.has("demo") && !matchMedia("(prefers-reduced-motion: reduce)").matches) countUp(sync);
+    const motion = enter && !DEMO && !matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const sync = document.getElementById("sync"); if (sync && motion) countUp(sync, "%");
+    const coins = document.getElementById("coins"); if (coins && motion) countUp(coins);
   }
-  document.addEventListener("click", e => {
-    const b = e.target.closest("[data-act]");
-    if (b && !b.disabled) ACT[b.dataset.act](b.dataset.val);
-  });
+  document.addEventListener("click", e => { const b = e.target.closest("[data-act]"); if (b && !b.disabled) ACT[b.dataset.act](b.dataset.val); });
+  document.addEventListener("input", e => { if (e.target.id === "gname") S.draft.name = e.target.value; });
   document.addEventListener("keydown", e => {
     if (S.screen === "swipe" && (e.key === "ArrowRight" || e.key === "ArrowLeft")) ACT.swipe(e.key === "ArrowRight" ? "1" : "0");
+    if (e.key === "Enter" && e.target.id === "gname") ACT.addGuest();
   });
 
   // ?demo#screen jumps straight to a screen with sample state (used for the flow doc screenshots).
-  if (Q.has("demo")) {
-    const screen = location.hash.slice(1) || "order";
-    S.sound = false; S.p = returningGuest(); S.p.stamps = ["history", "taste", "safe"]; S.table = ["Aman", "Riya", "Rahul"];
+  if (DEMO) {
+    const screen = location.hash.slice(1) || "order", at = s => ["table", "order", "wait", "game", "bill", "pay", "paid"].indexOf(s);
+    S.sound = false; S.p = returningGuest(); S.p.stamps = ["history", "taste", "safe"];
     if (screen === "history") { S.p = newProfile(); importHistory(S.p, "zomato"); importHistory(S.p, "swiggy"); S.p.stamps = ["history"]; }
-    if (screen === "swipe") { S.p = newProfile(); S.deck = SWIPE_IDS.map(dish).slice(0, 6); S.i = 1; S.gain = ["smoky", "spicy", "grilled", "soft"]; }
+    if (screen === "swipe") { S.p = newProfile(); S.deck = SWIPE_IDS.map(dish); S.i = 1; S.gain = ["smoky", "spicy", "grilled", "soft"]; }
     if (screen === "reveal") S.reveal = true;
-    if (["table", "order", "kitchen", "served"].includes(screen)) S.p.stamps.push("table");
-    if (screen === "order") S.order = ["chilli-paneer", "kimchi-rice"];
-    if (screen === "kitchen" || screen === "served") { S.order = ["chilli-paneer", "kimchi-rice", "truffle-pizza"]; S.p.stamps.push("order"); S.stage = screen === "served" ? 2 : 1; S.fb = screen === "served" ? { "chilli-paneer": "love" } : {}; }
-    S.screen = screen === "served" ? "kitchen" : screen;
+    if (at(screen) >= 0 || screen === "adding") {
+      S.guests = [{ id: "aman", name: "Aman", color: FCOL.Aman, p: FRIENDS[0].p, via: "link" }, { id: "riya", name: "Riya", color: FCOL.Riya, p: FRIENDS[1].p, via: "tap" },
+                  { id: "g1", name: "Dadi", color: GCOL[0], p: Object.assign(newProfile(), { diet: "veg", confirmed: true }), via: "manual" }];
+      S.p.stamps.push("table");
+    }
+    if (screen === "adding") { S.guests.pop(); S.adding = true; S.draft = { name: "Dadi", diet: "veg", allergens: [] }; }
+    const order = [{ id: "lotus-stem", for: ["you", "aman", "riya", "g1"] }, { id: "chilli-paneer", for: ["you", "riya", "g1"] }, { id: "kimchi-rice", for: ["you"] }, { id: "chole-kulche", for: ["aman"] }, { id: "dal-makhani", for: ["g1", "riya"] }];
+    if (screen === "order") { S.cart = order; S.ok = ["you", "g1", "aman"]; }
+    if (at(screen) >= 2) { S.sent = order.map(c => ({ ...c, round: 1 })); S.round = 2; S.stage = 1; S.p.stamps.push("order"); }
+    if (screen === "game") { newGame(); S.g.phase = "go"; S.g.score = { you: 2, aman: 1, riya: 2, g1: 0 }; S.g.msg = ""; }
+    if (screen === "paid") { S.p.stamps.push("paid"); S.earned = 37; S.paidAmt = 749; S.p.coins = 37; S.paidIds = ["aman"]; S.fb = { "kimchi-rice": "love" }; }
+    S.screen = screen === "adding" ? "table" : screen;
   }
   render(true);
   S.reveal = false;

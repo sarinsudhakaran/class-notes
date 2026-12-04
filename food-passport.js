@@ -56,7 +56,8 @@ const newProfile = () => ({
   memory: {},              // dishId -> "enjoyed" | "disliked"
   share: { taste: true, spending: true, memory: true },
   imported: [],            // history sources the guest chose to bring in
-  stamps: [],              // passport stamps earned: history, taste, safe, table, order, feedback
+  stamps: [],              // passport stamps earned: history, taste, safe, table, order, paid
+  wallet: 0, coins: 0,     // rupees in the passport wallet; reward coins (1 coin = ₹1 once converted)
 });
 
 const keys = d => [...d.taste.map(t => "t:" + t), ...d.texture.map(t => "x:" + t), "c:" + d.cuisine];
@@ -179,9 +180,47 @@ function sample(likes, dislikes, extra = {}) {
   dislikes.forEach(id => { learn(p, dish(id), false, W.feedback); p.memory[id] = "disliked"; });
   return p;
 }
-const returningGuest = () => sample(["kimchi-rice", "dumplings", "paneer-tikka", "truffle-pizza", "green-curry"], ["tiramisu"], { budget: 500 });
+const returningGuest = () => sample(["kimchi-rice", "dumplings", "paneer-tikka", "truffle-pizza", "green-curry"], ["tiramisu"], { budget: 500, wallet: 300, coins: 40 });
 const FRIENDS = [
   { name: "Aman", note: "Loves smoky and spicy", p: sample(["tandoori-chicken", "butter-chicken", "chicken-tacos", "korean-chicken", "paneer-tikka"], ["burrata-salad", "salmon-roll"]) },
   { name: "Riya", note: "Vegetarian", p: sample(["truffle-pizza", "alfredo", "risotto", "chilli-paneer", "tiramisu"], ["kimchi-rice"], { diet: "veg" }) },
   { name: "Rahul", note: "Nut allergy · prefers mild", p: sample(["dumplings", "miso-ramen", "tofu-bao", "truffle-pizza"], ["arrabbiata", "tandoori-chicken"], { allergens: ["nuts"] }) },
 ];
+
+// ---- Table: one shared order -------------------------------------------------
+// members: [{ id, p }]. A member with no taste yet (someone added without a phone) still
+// has their restrictions honoured, but does not pull the match score either way.
+function tablePicks(members) {
+  const avg = a => a.reduce((x, y) => x + y, 0) / a.length;
+  const rate = d => {
+    const each = members.map(m => !allowed(m.p, d) ? 0 : signals(m.p) ? match(m.p, d) : null);   // 0 = can't eat, null = can eat, taste unknown
+    const known = each.filter(v => v);
+    return { d, each, can: members.filter(m => allowed(m.p, d)).map(m => m.id),
+             score: known.length ? Math.round(0.6 * avg(known) + 0.4 * Math.min(...known)) : 50 };
+  };
+  const all = DISHES.map(rate), byScore = (a, b) => b.score - a.score;
+  const everyone = all.filter(r => r.d.portion === "shared" && r.can.length === members.length).sort(byScore).slice(0, 4);
+  const solo = members.map((m, i) => {
+    if (!signals(m.p)) return null;
+    const best = all.filter(r => r.d.portion === "individual" && r.each[i]).sort((a, b) => b.each[i] - a.each[i])[0];
+    return best && { id: m.id, row: best, score: best.each[i] };
+  }).filter(Boolean);
+  return { everyone, solo, all };
+}
+
+// items: [{ id, for: [memberId] }]. "items" mode: each dish is split between the people having it.
+// "equal" mode: everything is split between everyone. 5% tax. Shares always add up to the total.
+const TAX = 0.05;
+function splitBill(items, ids, mode = "items") {
+  const sub = Object.fromEntries(ids.map(i => [i, 0]));
+  let subtotal = 0;
+  for (const it of items) {
+    const price = dish(it.id).price, who = mode === "equal" || !it.for.length ? ids : it.for;
+    subtotal += price; who.forEach(i => { sub[i] += price / who.length; });
+  }
+  const total = Math.round(subtotal * (1 + TAX));
+  const rows = ids.map(id => ({ id, amount: Math.round(sub[id] * (1 + TAX)) }));
+  if (rows.length) rows[0].amount += total - rows.reduce((a, r) => a + r.amount, 0);   // rounding lands on the first person
+  return { rows, subtotal, tax: total - subtotal, total };
+}
+const coinsFor = paid => Math.floor(paid * 0.05);   // 5% back when you pay in the app

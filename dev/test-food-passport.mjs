@@ -3,8 +3,8 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 
 const src = readFileSync(new URL("../food-passport.js", import.meta.url), "utf8");
-const fp = new Function(src + "; return { DISHES, dish, W, newProfile, learn, allowed, match, menu, groupMenu, feedback, returningGuest, FRIENDS, SOURCES, importHistory, topTraits, signals };")();
-const { DISHES, dish, W, newProfile, learn, allowed, match, menu, groupMenu, feedback, returningGuest, FRIENDS, SOURCES, importHistory, topTraits, signals } = fp;
+const fp = new Function(src + "; return { DISHES, dish, W, newProfile, learn, allowed, match, menu, groupMenu, feedback, returningGuest, FRIENDS, SOURCES, importHistory, topTraits, signals, tablePicks, splitBill, coinsFor };")();
+const { DISHES, dish, W, newProfile, learn, allowed, match, menu, groupMenu, feedback, returningGuest, FRIENDS, SOURCES, importHistory, topTraits, signals, tablePicks, splitBill, coinsFor } = fp;
 
 // PRD: 30–50 structured dishes
 assert.ok(DISHES.length >= 30 && DISHES.length <= 50, "dish count " + DISHES.length);
@@ -63,5 +63,28 @@ assert.ok(topTraits(imp).includes("spicy"), "history of spicy orders shows up: "
 assert.ok(!menu(imp).plain && menu(imp).fav.length, "an imported history is enough to personalise the menu");
 // A 2-star rating outweighs the order itself.
 assert.ok(match(imp, dish("tiramisu")) < match(imp, dish("chilli-paneer")));
+
+// Table order: restrictions hold for everyone, including someone added without a phone.
+const dadi = Object.assign(newProfile(), { diet: "vegan", confirmed: true });
+const tbl = [{ id: "you", p: returningGuest() }, { id: "riya", p: FRIENDS[1].p }, { id: "dadi", p: dadi }];
+const tp = tablePicks(tbl);
+assert.ok(tp.everyone.length, "a mixed table still gets shared picks");
+for (const r of tp.everyone) { assert.equal(r.d.diet, "vegan", r.d.name); assert.equal(r.can.length, 3); }
+assert.ok(tp.all.every(r => r.each[2] === null || r.each[2] === 0), "no made-up taste for the no-phone guest");
+assert.ok(!tp.solo.some(x => x.id === "dadi"), "no personal pick without taste");
+for (const x of tp.solo) assert.ok(x.row.can.includes(x.id));
+
+// Bill: shares add up, you only pay for what you had, equal mode is equal.
+const order = [{ id: "truffle-pizza", for: ["you", "riya"] }, { id: "kimchi-rice", for: ["you"] }, { id: "mango-rice", for: ["dadi"] }];
+for (const mode of ["items", "equal"]) {
+  const b = splitBill(order, ["you", "riya", "dadi"], mode);
+  assert.equal(b.rows.reduce((a, r) => a + r.amount, 0), b.total, mode + " shares add up");
+  assert.equal(b.total, Math.round((499 + 349 + 269) * 1.05));
+}
+const byItem = Object.fromEntries(splitBill(order, ["you", "riya", "dadi"]).rows.map(r => [r.id, r.amount]));
+assert.ok(Math.abs(byItem.dadi - Math.round(269 * 1.05)) <= 1 && Math.abs(byItem.riya - Math.round(249.5 * 1.05)) <= 1 && byItem.you > byItem.riya);
+const eq = splitBill(order, ["you", "riya", "dadi"], "equal").rows.map(r => r.amount);
+assert.ok(Math.max(...eq) - Math.min(...eq) <= 1);
+assert.equal(coinsFor(620), 31);
 
 console.log("food-passport: all checks passed", { dishes: DISHES.length, table: g.shared.map(x => `${x.d.name} ${x.score}%`) });
