@@ -1,0 +1,2140 @@
+Deepk Anchlia: Doesn't make sense, you know? Always think from this perspective, right? Once you're thinking that, whether should I invest here or not.
+Deepk Anchlia:  You would always have questions: ROI, impact, effort. तीन चीज़ें, just remember this: ROI, impact, and effort.
+Deepk Anchlia:  Of course you're going to learn about this on this, uh, on tomorrow, or maybe on Sunday, right? But just this week only.
+Abhinav Dwivedi - ABD:  Okay.
+Deepk Anchlia:  ठीक है?
+Abhinav Dwivedi - ABD:  One last thing, uh, when I was—
+Deepk Anchlia:  Sure.
+Abhinav Dwivedi - ABD:  —again reading the case study, so you know how it was, like, kinda clearly mentioned that we are not supposed to create another migrate or something like that?
+Deepk Anchlia:  Yeah, correct.
+Abhinav Dwivedi - ABD:  I also—
+Deepk Anchlia:  Sorry.
+Himanshi Aggarwal:  —point that we are also not going to create another residential marketplace. So what we are thinking of creating, how is it different from what was written as, like, "not creating another residential marketplace"? So are we not doing the same thing?
+Deepk Anchlia:  No, I don't know, because, uh, that would mean that you are clear about the solution, right? There is comparison between something which exists, something you would want to create. By that, you would mean that I have clarity that this is what I want to create.
+Deepk Anchlia:  Whereas currently you're focusing on the problem that you might want to solve, right?
+Deepk Anchlia:  So problem could be similar, but the solution could be entirely different.
+Abhinav Dwivedi - ABD:  Hmm.
+Deepk Anchlia:  They say, for example, "marketplace," right? The solution to marketplace, uh, which is written in the case study, is that you don't have to create Next Zepto, or you don't have to create any feature for Zepto or Linkit, right? But you know that problem exists.
+Deepk Anchlia:  Problem exists because the guard has to be there, uh, at, let's say, at nights. The guard has to approve.
+Deepk Anchlia:  There are some pro- problems in approvals. The delivery rider has to, you know, just keep on finding your house.
+Deepk Anchlia:  You might, might have to get on a call. So there are, like, multiple problems.
+Deepk Anchlia:  The end solution is creating a Next Zepto, you know? Whereas you can solve something else in the middle which is unsolved right now.
+Deepk Anchlia:  What if, what if you have some sort of, uh, delivery network at your doors, at your, in your society, which, let's say, which transfers, which has some sort of a lift- lift system where you just put your stuff, it automatically goes to your house, or some kind of ro- robotic system? You solve the same problem, but the solution is entirely different.
+Deepk Anchlia:  You know, of course, this is a very high-level hypothetical solution which I just mentioned. It's a made-up thing.
+Deepk Anchlia:  We won't do that, but I hope you got it.
+Abhinav Dwivedi - ABD:  Yeah, but okay, sorry, but one just last thing.
+Deepk Anchlia:  Sure.
+Abhinav Dwivedi - ABD:  It's not, it's not a problem directly, but yeah, it's just I want to know.
+Deepk Anchlia:  Okay.
+Himanshi Aggarwal:  Here I have, uh, faced this problem. Okay, you know how we bring a lot of stuff? Let's say we are buying a lot of groceries, or probably some, uh, bulky stuff, something heavy.
+Himanshi Aggarwal:  So how do we take them in apartments to our houses? Is it very difficult?
+Himanshi Aggarwal:  Do we use any cards? Or is there a system to make it kinda easy?
+Himanshi Aggarwal:  Because here, uh, I have just seen the difference. If I'm living in a house, it's really easy because you just, uh, gotta bring it from your driveway to your house.
+Himanshi Aggarwal:  But, uh, let's say I have, like, two, three luggages, suitcases. So how do I do that?
+Himanshi Aggarwal:  Because it is going to be a lot of work. So is it, uh, really a problem that, uh, people living in apartments, that do they face it?
+Himanshi Aggarwal:  Or is it just for some people?
+Deepk Anchlia:  Uh, I would say, again, good observation. However, I don't know, because I am not clear about the persona. The persona, clarity of persona, would mean that I'm speaking about a user or a persona who lives, let's say, in Tier 1 city, let's say in Bangalore, who lives in a society which has 1,000-plus people.
+Deepk Anchlia:  Uh, the society's average flat worth is somewhat around 1.5 CR. The person's income, monthly income, is 3.5 lakh rupees, right?
+Deepk Anchlia:  So if I, or let's say, chalo, monthly income is 10 lakh rupees. If I propose a solution where you will have to carry it your own self, the person would say, "Why, why the hell would I do it?"
+Deepk Anchlia:  Right? Why, why not I would keep a house help which can work for me for 30,000 rupees?
+Deepk Anchlia:  I don't even need to buy groceries, right? So for solving anything, or even, you know, looking at any problem-specific state, you will have to first understand who is it for, right?
+Deepk Anchlia:  And that too in extreme details. Extreme details would mean what sort of phone they use, what sort of network they are on, right?
+Deepk Anchlia:  How, how much educated they are, right? Where do they work? 
+Deepk Anchlia: ठीक है? What's their actual age? Are they married or not, right?
+Deepk Anchlia:  Everything in detail. That is what a persona is.
+Abhinav Dwivedi - ABD:  हम्म.
+Deepk Anchlia:  ठीक है?
+Abhinav Dwivedi - ABD:  Thank you.
+Deepk Anchlia:  Yes. Awesome, awesome. Yes, no worries.
+Deepk Anchlia:  Keerthi, and then Osho very quickly, then we will start.
+Keerthi Sagar:  Yes, Dev. This is, I think, something that Anil already asked in the group. So, like, at the stage where we are in, like, now we are doing this analysis now, right?
+Keerthi Sagar:  So do we need to see this opportunity as something that we are, like, maybe doing it for the society as a whole? Like, are we selling this to the society?
+Keerthi Sagar:  Or are we at a stage where we're, where we'll, you know, identify the different personas, find the most affected personas, and then decide that, like?
+Deepk Anchlia:  I would always look for three things.
+Abhinav Dwivedi - ABD:  Mm-hmm.
+Deepk Anchlia:  First is effort of creating that. Second is how big of an impact would it be. Third is how huge ROI it would give you.
+Deepk Anchlia:  Impact, ROI, effort, right? Based on this, always choose opportunity space. 
+Deepk Anchlia: ठीक है?
+Abhinav Dwivedi - ABD:  ठीक है.
+Deepk Anchlia:  एंड, सी, एक और चीज़. सिंस, uh, you're learning to be an operator, right, always look for opportunities which are scalable in nature. Which you can take it to, let's say, at least 100 million users, let's say.
+Deepk Anchlia:  Let's assume, right? So if you create solutions or look for problems which are very, very specific, the number of people are very less, uh, towards the end you will not make money out of it, your business will suffer.
+Deepk Anchlia:  It's not scalable. It's, it's like running an NGO, which is not bad.
+Deepk Anchlia:  However, if you don't want to run an NGO, then don't go on that line, right? So again, impact, it has to be, it has to have a huge impact.
+Deepk Anchlia:  You must at least—deco, uh, very recently I was speaking to one person, he was doing a product idea to Shravan and me, and we were looking at, looking at it, and Shravan asked one very beautiful question. He asked, "Yeah, you are, you have created this product, right?
+Deepk Anchlia:  The only thing I would want to understand, which I'm not able to understand, is what are you actually replacing?" The product was on, it's called a work quest, right?
+Deepk Anchlia:  It will take all your messages, all your emails, has some agentic solutions in WhatsApp, every other place. It will place on one, you know, one dashboard, right?
+Deepk Anchlia:  And it will do tasks on your behalf. The question is, Grockbot is doing the same thing.
+Deepk Anchlia:  Bots is doing the same thing. Instinct kind of is doing the same thing.
+Deepk Anchlia:  They all are billion-dollar companies. They will eat you, right?
+Deepk Anchlia:  What is your edge? And edge only differs on eight places.
+Deepk Anchlia:  Either you have a strong technical edge, or the founders have strong fundamental, foundational, uh, functional edge, right? Your engineering is your edge.
+Deepk Anchlia:  Design used to be an edge. It's not anymore, right?
+Deepk Anchlia:  Or you have some sort of technological advancement, and you have, just like Anthropic has technology edge, right? Google has distribution as an edge.
+Deepk Anchlia:  It has the most users across platforms, you know? ChatGPT also kind of has technology X distribution edge.
+Deepk Anchlia:  It's also the simplicity as an edge. So your product must solve some sort of burning pain point, and you, that becomes actually your edge.
+Deepk Anchlia:  What is, what is your differentiator, right? So even in, when you're looking for opportunities, and most of the founders and operators make this mistake, even when you're looking in opportunity space, right, and this is what judgment is, by the way.
+Deepk Anchlia:  You should understand how big of an impact it would be on users. How big of an impact it would be on, uh, let's say, market.
+Deepk Anchlia:  What sort of ROI I will make from this, right? What sort of effort is there?
+Deepk Anchlia:  It could very well happen that, yeah, my ROI is extremely high, I will make billion dollars from this. Uh, I will at least impact a billion, a billion lives, right?
+Deepk Anchlia:  But it takes me at least 25 years to do this. Effort is extremely huge.
+Deepk Anchlia:  In 25 years, world will be a very completely, uh, different place, right? So that's why you will have to balance all these three. 
+Deepk Anchlia: ठीक है? Now, uh, Keerthi, I hope I answered your question.
+Abhinav Dwivedi - ABD:  Yes, yes, Deepak, thank you.
+Deepk Anchlia:  Awesome, awesome, awesome. Yes, Osho, yes.
+osho.kharbanda@gmail.com:  Uh, to Deepak, I have a question. Okay, let's say during discovery call, uh, let's say you are talking about developing that understanding. We found an insight, uh, which is like a hidden insight.
+osho.kharbanda@gmail.com:  And when we are collating all the, all the different discoveries, that hidden insight didn't come up. So, uh, as a PM, let's say, my gut is telling me this is a very good insight and we should focus on it.
+osho.kharbanda@gmail.com:  But when we are collating our discovery, that insight is not coming up, coming out.
+Deepk Anchlia:  Yeah.
+osho.kharbanda@gmail.com:  So in that case, what should we do? Should we listen to data, or should we listen to gut?
+Deepk Anchlia:  Uh, I would give you a very, I would say, personal, experienced way, and a logical way. My experience says that you should always follow your gut, right? Uh, but my experience also says that there has to be some sort of signal.
+Deepk Anchlia:  For example, for Sam Altman in 2017 when he was building this AI lab, uh, and 2022 he launched ChatGPT, there was very less signal. But he had very strong gut feeling that, you know, it can become very huge, right?
+Abhinav Dwivedi - ABD:  Mm-hmm.
+Deepk Anchlia:  However, uh, if that is the case, when you are not finding good signal, then you will have to do extremely good user discovery. Your user interviews has to be top-notch, right? And, uh, this will also happen once you're speaking to the user.
+Deepk Anchlia:  The user will give you very weak signals. Weak signals would mean that user itself doesn't understand that.
+Deepk Anchlia:  And we call it least aware markets. Least aware market is a market where user do not understand the user has a problem.
+Deepk Anchlia:  And since वो उसको समझता नहीं है, he or she will never look for a solution. 
+Deepk Anchlia: ठीक है? Least aware markets are the markets where most of the scalable opportunities are built. Then there is problem aware market, where user understands that there is a problem, but don't know there is a solution, right?
+Deepk Anchlia:  So that is a second large market. The third largest market is, uh, a solution aware market, where the user understands there is a solution and there is a problem.
+Deepk Anchlia:  But those are very competitive market, right? So what you are asking is, you are asking about least aware and problem aware markets.
+Anil Vignesh:  Okay, so, uh, just giving an example from our current case study.
+Deepk Anchlia:  Yeah.
+osho.kharbanda@gmail.com:  So there is one problem which came from my user interview, which was like, uh, every time. Uh, my there is a car cleaner, right? He had to clean the car once a week from inside.
+osho.kharbanda@gmail.com:  And for that, he had to go upstairs and get the keys from each household, then open the car, clean it, and then return back the key to the household, right?
+Deepk Anchlia:  Yeah.
+osho.kharbanda@gmail.com:  Now, this is the problem I believe would everyone of us would be facing because each of us, one, once would, would be having a car and would be not thinking about it. And this thing came up, came out in the discovery collation part, right? Uh, and the solution can be created for it.
+osho.kharbanda@gmail.com:  I mean, let's say, uh, we are, like, adding an app and setting some time and schedule, or some other solution which, which, uh, I'm not thought out in detail, but yeah, that can be done. And that can be, like, let's say, uh, a, a good solution in my, my mind right now.
+Deepk Anchlia:  हाँ, it, it could be, यार. लेकिन again, वो solution है.
+Anil Vignesh:  Mm-hmm.
+Deepk Anchlia:  You will first, again, come back to how big of an opportunity this is.
+Anil Vignesh:  हम्म.
+Deepk Anchlia:  देखो, solution में जाने का मतलब है you are investing 100% of your time.
+Anil Vignesh:  हम्म.
+Deepk Anchlia:  ठीक है? Never do that. That is why the first, uh, MVPs, the first thoughts, the first problem statements that you are solving, they are very shitty.
+Deepk Anchlia:  The purpose of an MVP is to fail. People think the purpose of an MVP is, you know, you will just take it to user, then you will get it adopted, you know, then you will make a business out of it, then you will be rich.
+Deepk Anchlia:  That's not how it works. Your first MVPs, they are built in the least and the most least amount of times you can do it, right?
+Deepk Anchlia:  And the only purpose is to get a better signal. That is why, uh, even if there is a problem, thinking of a solution would mean that you understand that, that the problem is extremely huge.
+Deepk Anchlia:  You understand that the market is very huge. You understand that it will create some sort of ROI.
+Deepk Anchlia:  You understand that effort to, you know, build any sort of product around it is least, right? Which we are not aware of, you know?
+Anil Vignesh:  ठीक है, ठीक है, makes sense.
+Deepk Anchlia:  So, yeah, that, that's why we would again come to problem space first. ठीक है? And उसके बाद we will first finalize the persona, and then we, we will move forward. 
+Deepk Anchlia: ठीक है? Is everyone aligned?
+Anil Vignesh:  Yes.
+Deepk Anchlia:  चलो, ठीक है. मेक एंड प्लीज, यार, कैमरा पे आ जाओ, यार. मैं तो वॉक-वॉक कर रहा हूँ, यार.
+Deepk Anchlia:  आप लोग तो प्लीज कम ऑन कैमरा. 
+Deepk Anchlia: ठीक है? Rest of the folks also, please, यार, come on the camera after breakfast. अच्छा.
+Deepk Anchlia:  अरे हाँ, लकी यू. 
+Deepk Anchlia: ठीक है, चलो. 
+Deepk Anchlia: ठीक है, चलो. Let's do one thing. You have, चलो.
+Deepk Anchlia:  Instead of explaining your parts, because since we have already spoken about this for the last 20, 25 minutes, uh, present a sheet. 
+Deepk Anchlia: ठीक है? And all of you as a team, just choose one opportunity space, specific opportunity space. 
+Deepk Anchlia: ठीक है? You can also club two different opportunities as well, right? Uh, you can also use AI on this. 
+Deepk Anchlia: ठीक है? You can actually figure out which to club, which one is the largest opportunity space here, right? And after 10 minutes, which is, it's 10:43.
+Deepk Anchlia:  चलो, you have 17 minutes. At 11:00 PM, I just want one opportunity space.
+Deepk Anchlia:  It could be as huge as it can be, right? But one oppor- sub-opportunity space, let me put it this way. 
+Deepk Anchlia: ठीक है?
+Deepk Anchlia:  Aligned? हाँ, बिनफ.
+Deepk Anchlia:  Quickly, quickly.
+Anil Vignesh:  So out of the, uh, problem which we discussed yesterday, in that opportunity space, within that.
+Deepk Anchlia:  हाँ, जो, जो आपने कल रात को.
+Anil Vignesh:  उसी में सब कैटेगरीज़.
+Deepk Anchlia:  सारे सब-सब कैटेगरीज़ क्रिएट करे थे, उसी के ऊपर you will have to do discussion for 10 minutes. You would have to see which one makes the most sense. And since a lot of these categories, they were overlapping.
+Anil Vignesh:  हम्म.
+Deepk Anchlia:  Right? You just have to recategorize them into a little larger space.
+Anil Vignesh:  Okay, got it.
+Deepk Anchlia:  ठीक है? So over to you folks. I'm giving host access.
+Deepk Anchlia:  I've given it to Keerthi. I'm giving it to Sarin. 
+Deepk Anchlia: ठीक है? Discuss. And today we have a time limit.
+Deepk Anchlia:  You only have now 16 minutes. Start ASAP.
+Deepk Anchlia:  Discuss the opportunity space. Choose one.
+Deepk Anchlia:  And after the end of this, after, at 11:00 PM, you have to tell me who are the stakeholders in this. 
+Deepk Anchlia: ठीक है? कूल?
+Anil Vignesh:  ओके.
+Deepk Anchlia:  चलो.
+Anil Vignesh:  Okay, so someone can share the clot, the yesterday's points, and then let's walk through.
+Abhinav Dwivedi - ABD:  Give me a second. You, you have it handy, Sarin?
+Anil Vignesh:  I'm just trying to open it, yeah. Uh.
+Abhinav Dwivedi - ABD:  Yeah.
+Deepk Anchlia:  And, and folks, uh, one feedback I have to give you is that start working in sprints. स्प्रिंट्स का मतलब होता है, let's say, we are sitting here for 3 hours, right? For 30 minutes, or for 25 minutes, or 25 minutes, for 25 minutes is a good time.
+Deepk Anchlia:  For 25 minutes, you will have to work like a lion. You will just have to very consciously aim at one thing.
+Deepk Anchlia:  You must know your objective in that 25 minutes. For the next 25 minutes, take some break.
+Deepk Anchlia:  It's okay. Because your brain works in sprints only.
+Deepk Anchlia:  You can't work for 2 hours, you know? हाँ, 2 मिनट, 2 मिनट, वहीं रख दे.
+Deepk Anchlia:  हाँ. You can't work for 2 hours straight and at least at night, after, after, after the active day.
+Deepk Anchlia:  It's, it's nearly impossible. वो scalable भी नहीं है.
+Deepk Anchlia:  Jada achha solution is that, you know, you are taking just 25 minutes out, and that's what we are going to do. Right now we only have 15 minutes.
+Deepk Anchlia:  In 15 minutes, do not divert. Even if anyone else is, anyone of you is diverting, very politely, bring yourself back.
+Deepk Anchlia:  Very, very politely. 
+Deepk Anchlia: ठीक है? Am I clear?
+Abhinav Dwivedi - ABD:  Yes.
+Anil Vignesh:  Yes.
+Deepk Anchlia:  Awesome. Yes.
+Deepk Anchlia:  And please, energy यार. कहाँ है आप लोग की energy?
+Anil Vignesh:  काम खा गई सारी energy.
+Abhinav Dwivedi - ABD:  So Osho has shared the document.
+Deepk Anchlia:  नहीं यार, wait, पहले, पहले do a farm. What the hell is this? Where is your energy?
+Anil Vignesh:  हाँ. हाथ खड़े करो.
+Deepk Anchlia:  अरे रोहित भाई, क्या बात है.
+Deepk Anchlia:  ये हुई ना बात, यार. Now, now this is cool.
+Deepk Anchlia:  Right. देखो, remember, always, always change your physiology first.
+Deepk Anchlia:  Be energetic. Your brain will be energetic.
+Deepk Anchlia:  Remember this. You move with your body first.
+Deepk Anchlia:  You know there was this actor, his name is Rajesh Khanna, right? And so there were three top-class actors in India.
+Deepk Anchlia:  Rajesh Khanna, ठीक है? Uh, there was this guy Gurudatt, right?
+Deepk Anchlia:  And there was this, uh, I forgot his name, a very legendary actor. And apparently one of my favorites as well, but मैं नाम ही भूल गया.
+Deepk Anchlia:  Have you seen those old movies? हाँ?
+Deepk Anchlia:  राज कपूर. नहीं, not Raj कपूर यार, this, this different dude.
+Abhinav Dwivedi - ABD:  Devanand?
+Deepk Anchlia:  I forgot his name. Not Devanand यार, the third one, the ultimate one. Right.
+Deepk Anchlia:  So यार, अपने को देखना ही पड़ेगा.
+Deepk Anchlia:  You know, that's why you don't, you, you should never have ADHD.
+Anil Vignesh:  But he has any movies, any movies you can remember?
+Deepk Anchlia:  I just wa- watched his movie. Uh, the name of the movie was, uh, Ka- Kaagas Ke Fool something.
+Abhinav Dwivedi - ABD:  Oh, it's very old.
+Deepk Anchlia:  Very old movie. It's a very, very old movie.
+Anil Vignesh:  It's not divert. We have, we have already run out of minutes.
+Deepk Anchlia:  I forgot his name. But ठीक है. Uh, let it be.
+Deepk Anchlia:  You know, uh, that one person जिसकी मैं अभी बात कर रहा हूँ, मैं आपको नाम बताऊँगा उसका, right? Do you know, and he also did the movie called, हाँ?
+Anil Vignesh:  Gurudatt Mahimuj.
+Abhinav Dwivedi - ABD:  काकी, fool तो was Gurudatt only.
+Anil Vignesh:  Gurudatt Mahimuj.
+Deepk Anchlia:  Haan, it was, sorry, it was Gurudatt only. Uh, the actor acted in Devdas, the first Devdas. Right?
+Deepk Anchlia:  If you can just search for his name.
+Anil Vignesh:  Yusuf Khan.
+Deepk Anchlia:  The story is कौन?
+Anil Vignesh:  Yusuf Khan, Dilip Kumar, I think.
+Deepk Anchlia:  Dilip Kumar, Dilip Kumar, yes.
+Abhinav Dwivedi - ABD:  Dilip.
+Deepk Anchlia:  Yes.
+Anil Vignesh:  Dilip Kumar.
+Deepk Anchlia:  Right. Do you know why Dilip Kumar was famous?
+Deepk Anchlia:  What was the reason of he was one of the legendary actors in the world, not just in India. Do you, do you know the reason?
+Deepk Anchlia:  Because he used to act with his body first. His body used to move first, then the expression used to come.
+Deepk Anchlia:  And that is why you should see the breakdown between the पुरानी वाली Devdas and नई वाली Devdas. You would definitely go and see, and you would say, "Shah Rukh Khan is the shittiest actor in front of this guy."
+Deepk Anchlia:  Right? And it makes sense.
+Deepk Anchlia:  Science has also proven this. And of course, I know I'm taking your time, but it's important.
+Deepk Anchlia:  Be extremely energetic. And once we are having our one-on-ones, I will tell you why is it important.
+Deepk Anchlia:  Because all of you will be SPMs. You will not be PMs.
+Deepk Anchlia:  It is going to be a part of your role. 
+Deepk Anchlia: ठीक है? बट ठीक है, चलो. अभी, अभी you guys do it.
+Deepk Anchlia:  I will join back in 15 minutes. 
+Deepk Anchlia: ठीक है? चलो. Bye-bye.
+Abhinav Dwivedi - ABD:  I will share.
+Anil Vignesh:  While we were talking. I will share. I will share, yeah.
+Abhinav Dwivedi - ABD:  All right.
+Anil Vignesh:  So while we were talking, I just, uh.
+Abhinav Dwivedi - ABD:  You had added, right, details there. Uh, sorry, Abhinav, you were saying something?
+Anil Vignesh:  So I was saying, while we were talking, I just clubbed for the categories of clot. And in the sheet, from row number 47, you should find those.
+Deepk Anchlia:  So are we pitching the ideas now or the problem space?
+Anil Vignesh:  Out of this, we have to identify, like, which one is the most feasible one, right? Or which one has the most potential, correct?
+Abhinav Dwivedi - ABD:  Right. So we are going to choose a category, or probably just, uh, club a couple of categories to make one.
+Anil Vignesh:  First, club. Club is clubbed. I have clubbed it from row number 47 to 54.
+Abhinav Dwivedi - ABD:  Can you zoom in a bit? Sarin?
+Abhinav Dwivedi - ABD:  Yep, yep, yep.
+Sonam Khandelwal:  Can we all just one. By one by one go about and. Pick one of the categories and say why we feel that this is the best category, and then towards the end maybe we'll just found words on what's the best.
+Anil Vignesh:  Yeah, yeah, sure.
+Anil Vignesh:  So can I start? For things to land in it.
+Abhinav Dwivedi - ABD:  Guys, sorry, uh, just a quick, uh, for a recap. So is it going to be a used, uh, product marketplace?
+Anil Vignesh:  Use the new boat like it is. Whatever you have in your.
+Deepk Anchlia:  Whatever you can reach.
+Anil Vignesh:  Generally. I will say. I think we, we are talking about which one creates more opportunity, or can create more opportunity.
+Abhinav Dwivedi - ABD:  We still, uh, have to decide that. Okay.
+Sonam Khandelwal:  So, so my understanding of this category is more like, it's not like you're buying, you're just land- lending the product, and it's for something very specialized. Let's suppose, uh, somebody is going hiking. Now, not a lot of people would buy and keep hiking equipment on a day-to-day basis.
+Sonam Khandelwal:  So you just lend it from one of your neighbors, come back, and, like, you know, do your hiking trip and give it back to them. So something of that, that's.
+Abhinav Dwivedi - ABD:  For some value, right?
+Sonam Khandelwal:  Yeah. Yeah, something which is a little bit expensive or complicated, those kind of heavy equipments which not everybody can keep on owning. So instead of buying, it's a better option to, uh, lend it from somebody and give it back.
+Abhinav Dwivedi - ABD:  Is it also not happening in the market outside as well?
+Sonam Khandelwal:  Um, there are, I think there are renting spaces which are very specialized. And, like, about other equipments, I don't know. But, uh, regarding, uh, your, uh, baby equipments, there are places, some of them.
+Sonam Khandelwal:  But it's not like within the same ecosystem or something. It's more of a subscription of 3 months to 6 months on that front.
+Sonam Khandelwal:  Abhinav has something to say.
+Anil Vignesh:  And guys, we have less time, so we should, like, either agree on which one should be the correct category and then just put points on those.
+Abhinav Dwivedi - ABD:  Yeah, yeah. I think we should also consider the three points Deepak said, like effort, impact, and ROI as well. Maybe something to keep in mind.
+Anil Vignesh:  Just, just add a few columns. Like effort.
+Deepk Anchlia:  Let's vote like yesterday night.
+Anil Vignesh:  Impact, yeah, impact. And, uh.
+Abhinav Dwivedi - ABD:  Let's make it a little bit more.
+Anil Vignesh:  Co-co-cost or capex, right? Which, which will involve more.
+Abhinav Dwivedi - ABD:  I think.
+Sonam Khandelwal:  If we're not doing any of this, then why would there be a capex? चलो ठीक है, अभी for simplicity's sake, just put it.
+Abhinav Dwivedi - ABD:  I think cost would be the correct word, not capex. Like, in case of equipment, should feel like expensive equipment, so it would not be rendered something like this. Okay.
+Abhinav Dwivedi - ABD:  So for things to lend and rent.
+Deepk Anchlia:  I think, uh, also we should separate vehicle in spaces because they are very different entirely.
+Anil Vignesh:  Which one?
+Deepk Anchlia:  Vehicle in spaces. So the cars and cars.
+Anil Vignesh:  And the city. Start from beginning. Just start from first and then we can, like, go over.
+Anil Vignesh:  So.
+Deepk Anchlia:  Yes. In the category I'm saying, we should separate them out.
+Anil Vignesh:  Yeah, Osho. We'll, we'll do that once we are here. Can we will go line by line.
+Anil Vignesh:  Like, things to things to lend and then.
+Abhinav Dwivedi - ABD:  Good.
+Anil Vignesh:  Like, uh, somebody would have done per Abhinav, Keerthi would have done persona, right?
+Anil Vignesh:  Can you explain what persona would be?
+Abhinav Dwivedi - ABD:  Persona. Yeah. From my point, it is like the equipment and garrets, like, they are personal.
+Abhinav Dwivedi - ABD:  They are expensive also sometimes. So not everyone would like to, like, uh, lent it out.
+Abhinav Dwivedi - ABD:  And there are maintenance costs associated with that. So it could be a category which would not easily fit for everyone.
+Abhinav Dwivedi - ABD:  So, and it would be involving cost as well. Like, it could be reason of disputes as well when something gets broken.
+Abhinav Dwivedi - ABD:  The other does not agree to, uh, like, repair it. It will also have, like, deposits will not be given on something.
+Abhinav Dwivedi - ABD:  So it could be, uh, uh, high effort, less impact, and less worry, but high cost on this.
+Sonam Khandelwal:  Less ROI also, you're saying.
+Anil Vignesh:  Yes, yes.
+Keerthi Sagar:  There was a suggestion when I analyzed that maybe equipments-wise, if, you know, society bears the cost, that, that option also was there. Like, maybe the machines, right? The tools, basically.
+Keerthi Sagar:  If society can bear the cost and then residents can use it, rent it, like that. That option also came up during my analysis.
+Abhinav Dwivedi - ABD:  Ideally, like, society has to maintain a list of all the things which it is having. And they usually tend to avoid, like, the, you can say, uh, like, depreciation assets or whatever, like, they have to maintain. So it is like, usually they go on the rental models to avoid, like, to have, uh, like, all these maintenance-related things.
+Abhinav Dwivedi - ABD:  Yeah. Shall we vote or be?
+Anil Vignesh:  Yeah. Yeah, so just vote, like, how many feel this is. Uh, uh, you can say.
+Abhinav Dwivedi - ABD:  Guys, don't you think it, uh, this way it is going to take a lot of time? And we just have, like, 5 minutes.
+Anil Vignesh:  So let's vote on first, then we'll just move quickly to other things.
+Abhinav Dwivedi - ABD:  Can we vote for effort, everyone?
+Sonam Khandelwal:  Yeah.
+Anil Vignesh:  Uh, I would say no for it.
+Sonam Khandelwal:  Uh, we are raising hands for no or yes?
+Deepk Anchlia:  It's a no from my end.
+Abhinav Dwivedi - ABD:  Let's raise hands for only for yes, and those who are not raising it, we'll consider. Whosever say, yeah, whosever say yes, just raise your points. Raise your hands.
+Abhinav Dwivedi - ABD:  Okay, so there's one, one hand on this.
+Abhinav Dwivedi - ABD:  One, and two.
+Abhinav Dwivedi - ABD:  Sarin, your screen has gone. Okay, two votes on this.
+Abhinav Dwivedi - ABD:  Okay, next. Vehicle and spaces.
+Abhinav Dwivedi - ABD:  Cars to office, parking space.
+Abhinav Dwivedi - ABD:  Vehicles.
+Abhinav Dwivedi - ABD:  Anil, Osho, you guys want to speak about it.
+Abhinav Dwivedi - ABD:  Uh. Shall we go by votes, like, in the interest of time right now?
+Abhinav Dwivedi - ABD:  Yeah, sure. Then if we have time, then we can speak about this.
+Abhinav Dwivedi - ABD:  Six, six for this.
+Sonam Khandelwal:  Uh, so anybody who has done the analysis on this, can they just quickly.
+Deepk Anchlia:  Yeah, yeah, yeah. Um, yeah, rent your flat doesn't make sense, actually. I've done the analysis, but I think parking space and, uh, cars can make sense.
+Anil Vignesh:  Okay. Yeah, so one, one main part I got, uh, one date I had was, one second.
+Abhinav Dwivedi - ABD:  So.
+Anil Vignesh:  Like, 71% of the people who go drive to office either drive solo or there's only one passenger. That's like a, that's a huge gap like that, right? So carpooling does make sense, right?
+Anil Vignesh:  Only 30% of the cars actually have more than one passenger. So there is a huge gap there.
+Anil Vignesh:  Uh, right. Also, what else was there?
+Anil Vignesh:  Yeah, and that, that was the main part. Everything else was just, like, how they can save money and all those things.
+Anil Vignesh:  But this was one, uh, main point I found. Also on the parking slot, also, like, same stuff, right?
+Anil Vignesh:  We are quickly becoming a, a community where we have more than one vehicles, right? And usually when you, let's say, 30, 35, or you go above 35, right?
+Anil Vignesh:  So, uh, there are plenty of, there's a huge, like, proper division where there are apartments where they don't need, they have a, like, bike parking only. And then you have this.
+Anil Vignesh:  Guys, we have the last minute now, so I just ran it through Claude, and from row number 63, you would see some numbers. So based on the data, it has few points as well.
+Anil Vignesh:  So for presentation, I think it could be handy. So do we agree on the basis data and the, like, the numbers which we see?
+Anil Vignesh:  So the potential one is, I think, childcare and tuition. Food.
+Anil Vignesh:  Yeah, I, I did, uh, on childcare and tuition. I'll just share two biggest assumptions over there.
+Anil Vignesh:  Uh, childcare, the problem is, uh, when your neighbor is, you know, doing babysitting for you, it is mostly out of a, I mean, out of a, out of a gesture. And people might find it very uncomfortable to have a payment in place, right?
+Anil Vignesh:  Like, you are asking somebody for money for that term. And tuition is a very tricky, uh, zone because there are already coaching centers that are available.
+Anil Vignesh:  Secondly, all your online, online coaching classes, online tutoring, etc., that is also coming up in a big way. So that's one of the biggest competition to it, because of which your market size can be very small.
+Anil Vignesh:  But tuition is something which has been happening in neighborhood, in your societies, like, for a very long time. Because it.
+Sonam Khandelwal:  There is an informal ecosystem around it.
+Anil Vignesh:  Yeah, because it excludes the travel time, right? It's within the, it's safe.
+Anil Vignesh:  Childcare, food, jobs, referrals, learning and coaching, I think all these are, uh, like, learning and coaching. They also, like, you can say, uh.
+Deepk Anchlia:  So I have done some analysis on this. I can share my screen.
+Anil Vignesh:  Yeah. It's the second. So, uh, the data is pretty skewed because.
+Anil Vignesh:  Can, can you see my screen?
+Abhinav Dwivedi - ABD:  Yes.
+Deepk Anchlia:  Yeah, yeah.
+Sonam Khandelwal:  Yes.
+sohan naik:  So the data is pretty skewed because, uh, this is based on my discussions with. Survive people only, okay? And those survive people are basically gym trainers and music teachers, right?
+sohan naik:  Uh, so what I am thinking is, you know, seasoned professionals inside the gate, meaning seasoned professionals can go ahead and teach yoga, music, uh, training gyms, right? For residents, it's a, uh, you know, who have only seasoned professionals will be allowed, uh, you know, for the residents.
+sohan naik:  And this is not like tuition, what, uh, which is like, you know, you just have to learn. Or this is not like, uh, you know, any other exercise.
+sohan naik:  This adds value when you build a relationship. And that's why you need seasoned professionals.
+sohan naik:  Uh, for professionals, the core pain area right now is, uh, that they tend to get one client and then there is no continuity, right? So getting a good pipeline, uh, of clients would help.
+sohan naik:  And for the societies, basically, if you see all the ultra-premium or premium societies, there's a lot of space which is, uh, just, uh, uh, vacant, right? There is no activity going on.
+sohan naik:  So with such activities, the society might also get benefited. I'll take the questions.
+sohan naik:  I think there's a question, but I'll take the question. And for the research.
+Anil Vignesh:  Yeah, yeah.
+Deepk Anchlia:  I mean, Abhinav, just give me a minute.
+Anil Vignesh:  Yeah, sure, sure.
+sohan naik:  Yeah. So the premium societies, which is, uh, the dataset is for the Worli, Bandra, Loparel, Pavai. These are basically the premium societies in Mumbai.
+sohan naik:  And you can see the flats range here, approx 100 flats, right? Also, there is, now, you guys must be thinking that there are already applications for gym trainers, etc.
+sohan naik:  But what I looked for is, there is no aggregator which provides an umbrella of applications. When I say applications, on one screen, uh, you know, uh, the gym trainer, the music and arts, uh, teachers, or, uh, you know, any, anything else.
+sohan naik:  And that also background verify. So that is a gap which I see.
+sohan naik:  And this, this would be typically for premium, ultra-premium societies where people have retired or people are above 40s, or there is one homemaker. This is where this app would, uh, be a fit in.
+sohan naik:  That's what I think. I'll just pull my screen off and maybe take a, take questions.
+sohan naik:  Yeah.
+Abhinav Dwivedi - ABD:  We have 4 minutes left, team. So we need to, I think.
+Anil Vignesh:  So I also, like, agree on, uh, like, Aarav, please, you can.
+Deepk Anchlia:  Vikas? Thank you.
+Anil Vignesh:  Sorry, sorry, it was.
+Deepk Anchlia:  Everybody's putting their hand now. Abhinav?
+Abhinav Dwivedi - ABD:  Abhinav, then maybe you can go ahead.
+sohan naik:  Yeah. So I was saying, like, uh, I was also, uh, like, under the impression that this could be a potential area because it does not involve any, like, you can say, a capital or, uh, you can say, going out of the society, you are already knowing the same people. And I have a similar experience in my place.
+sohan naik:  Like, the, especially for females, like, there are few female professionals for yoga and Zumba who reside in society. So they tend to more jaleb with the same people and then go in the clubhouse in the morning or whenever they are available in the afternoon or in the evening.
+sohan naik:  So it could be a great opportunity. And even for the gyms, like, usually it's like you don't have any professional trainers within the gym.
+sohan naik:  So if we have the similar mindset people, they can be, like, more, uh, like, helpful for all in such cases. So I think that is a good space.
+sohan naik:  And we can use the aggregator model within society or any other apps for this.
+Deepk Anchlia:  Yeah.
+sohan naik:  Yeah, there's also a reason why we were not very comfortable with, uh, those equipment. Because, uh, like, we are going for service-based. Because we were not very confident in products.
+sohan naik:  There's a lot of wear and
+Himanshi Aggarwal:  tear. There's a lot of trust factor. Because people are scared if, uh, there something happens to their products, if there's a maintenance or something like that.
+Himanshi Aggarwal:  I think it is safer to go with services, and it has a larger scope as well. There is actually a need for that.
+Himanshi Aggarwal:  Because it is something, uh, it is all a personalized experience. It, uh, keeps awaiting.
+Sonam Khandelwal:  Yeah.
+Keerthi Sagar:  So this is something I ran on our sheets and that came up. So again, I think it's mainly around services, right? Parking, which has low effort, high impact, very high ROI.
+Keerthi Sagar:  I think this is what you were discussing, right, till now?
+Anil Vignesh:  Yeah.
+Abhinav Dwivedi - ABD:  Such services. That is, like, effort medium to high. Like coaching, training.
+Deepk Anchlia:  I think we came up with coaching, training, and, you know, tutoring. And some of the value.
+Sonam Khandelwal:  Yeah, but what, Sohan, you were discussing and, uh, babysitting, coaching, training, uh, babysitting, tutoring. This is, this is completely different. We are talking more of a very professional service.
+sohan naik:  So yeah, yeah. So what I was presenting is the SME and workshop opportunity, right? It's for the SME business.
+sohan naik:  Now, it's kind of for seasoned professional or a very professional business. Not in terms of the first one.
+Abhinav Dwivedi - ABD:  Yeah.
+Deepk Anchlia:  I think which, uh, Sohan, you highlighted.
+Sonam Khandelwal:  So tutoring, babysitting, all of those are, uh, there, there are no certified professionals around it as such. But what you are talking about is more around certification, which gives you a certain, uh, trust factor in terms of this.
+sohan naik:  More of a relationship, long-term relationship. Because for such activities, you need a relationship. And not just to find anybody in the market, you know, and onboard them.
+sohan naik:  Especially for the premium, ultra-premium societies.
+Abhinav Dwivedi - ABD:  Sohan.
+Anil Vignesh:  But the ultra-premium society, sorry, uh, Himanshi just wants to say, but, uh, in an ultra-premium society, I don't think people would of these categories would be there, right? I mean, it won't match, right? If you go to a very ultra-premium society, I don't think there will be somebody who is a gym trainer who will be there, right?
+Sonam Khandelwal:  It doesn't have to be, uh, from within the society, right? It can, it can also be, I mean, like, that is, that is more deep into the solution space.
+sohan naik:  So Anil, I'll answer that question. So, uh, look at Lodha in Worli, Mumbai. It's an ultra-premium society, flats worth, uh, 15 crores, uh, and upwards.
+sohan naik:  Now, they have a gym, they have a trainer. But these ultra-premium people, or HNIs, they look for a personalized trainer.
+sohan naik:  You can customize a lot many things for them. And, uh, they take a pride in them that I have a trainer with me.
+sohan naik:  Not like us. I mean, not like me.
+Vikas B:  Yes, yes. Actually, I was also thinking of, in the same lines of what Sohan you were saying, that these guys need personalization because it is more of their pride and ego, which is their pride.
+Deepk Anchlia:  Okay. I think Sohan was saying something. I missed that, sorry.
+Sonam Khandelwal:  I don't remember what Himanshi is referring to.
+Himanshi Aggarwal:  So you were saying, uh, the professional, uh, if people have necessarily from, uh, to be from apartments itself, from the society, or can they be outsiders? Because we see we have a lot of demand, but we are not really sure about the supply. So I think, uh, we will need to analyze this factor if we are, uh, going for this.
+Sonam Khandelwal:  So I'll also give you an example. I, uh, spoke to a person who is working with Camelias, like, in the same service providing zone. And in very ultra-premium societies, it's the, your society only which provides you with very professionalized services, which also includes, for them, it includes, uh, home-based catering from, uh, and, and those kind of services as well.
+Sonam Khandelwal:  But yeah, on the similar lines, that within the society, you also get a trainer who can train you on any sort of, uh, sporting equivalent, sports that you want to, uh, pursue and those kind of things. So this has a great potential.
+Sonam Khandelwal:  And it's a proven, uh, kind of model also.
+Deepk Anchlia:  Yeah, yeah. But the target audience would not be Camelias because Camelias is 100 crores beyond. So the target would be 10 to 50 crores anywhere between that, I think.
+Sonam Khandelwal:  So those are the places where it already exists. But even in the mid-segment, there is a scope of it. Maybe less premium, but yeah, there is a scope of it.
+Abhinav Dwivedi - ABD:  Sorry to interrupt, guys. I, I think our time is up, but yeah, Deepak hasn't joined yet. So are we all aligned to the specialized services?
+Abhinav Dwivedi - ABD:  Rohit, you have some other.
+Deepk Anchlia:  Rohit has a question.
+Abhinav Dwivedi - ABD:  Yeah.
+Deepk Anchlia:  Yeah, Rohit.
+Anil Vignesh:  No, I'm okay with it.
+Abhinav Dwivedi - ABD:  If we are okay with it, then, uh, we can, I guess, uh, uh, name a category and just, uh, figure out persona. Yeah. Are we looking at clubbing categories or is this the only one specialized one we are going at?
+Anil Vignesh:  So sharing screen, like.
+Abhinav Dwivedi - ABD:  Oh, sorry. I think I'm sharing my bed. Yeah, sorry.
+Abhinav Dwivedi - ABD:  One second. Give me a minute.
+Anil Vignesh:  So, Sohan, I mean, I'm a bit still confused. So basically, somebody from the society itself will be giving their time to other people in society for these specialized services. Is that the thing?
+Deepk Anchlia:  No, no, no. This is not, it's an aggregator. So we have professionals outside who are certified.
+Deepk Anchlia:  Guys, can you hear me, right?
+Abhinav Dwivedi - ABD:  Yes, yes.
+sohan naik:  These are professionals in the market, right? And we are trying, I mean, on the second slide, I also mentioned that there are, uh, point solutions in place where I can, I have an app for trainers, but I don't have an app which has umbrella of services, right? Uh, and some good testimonials to back it up with certifications.
+sohan naik:  Also, different societies would differ, would require different levels of certified professionals. Uh, ultra-premium or premium would require certified professionals from, let's say, K-12, uh, which is a good, uh, fitness thing.
+sohan naik:  But for a very, uh, lesser premium society, might be okay with a normal certification. So that's kind of a differentiator what we can build in, uh, with this, uh, with the supply piece to it.
+Abhinav Dwivedi - ABD:  So we are basically coordinating or, like, bringing together such professional as per the need.
+Anil Vignesh:  Yeah, I mean, this idea understood, but the, the core thing we were coming to was shareability, that shareability marketplace something, right?
+Sonam Khandelwal:  So, uh, I, I'll just give a shot to explain this for 2 seconds. We have community space, like the community halls, the gyms, which are not 100% utilized by the residents for whatever n number of reasons. Now, we bring in a professional who provides you, so your professional services can include workshops around Zumba, dancing, something else.
+Sonam Khandelwal:  Uh, badminton court can have your, uh, trainers coming in. Now, these people are helping to utilize the vacant space and at the same time provide specialized services to the residents also, who might then have to go out and, you know, uh, find all of these services individually.
+Sonam Khandelwal:  So that's where we act as an aggregator, where all of this comes in picture. Now, residents can also be part of being service providers over here, but that's not, it's not restricted to just the residents.
+Anil Vignesh:  Yeah, it should be, like, professionals, like, not outside anyone, like, they might, there might be many people who are residing and they are also professionals.
+Deepk Anchlia:  Agreed, agreed. I mean, uh, that's a good point. Yeah.
+Abhinav Dwivedi - ABD:  So it will be, sorry, sorry, sorry.
+Sonam Khandelwal:  No, no, Keerthi, you go.
+Keerthi Sagar:  Yeah, I was just asking, like, so it will be coordinated by someone as in, like, or we'll just say these professionals are available, they can register, like that?
+Anil Vignesh:  It is like a marketplace, like, you have professionals.
+Sonam Khandelwal:  There can be two parts to it. Sorry, Abhinav, I'm interrupting you. Uh, but there can be two parts to it.
+Sonam Khandelwal:  One is key for professionals. Uh, society can charge, uh, basically money to rent the space, whether they need the, uh, uh, yoga room or the, uh, gym area, whatever.
+Sonam Khandelwal:  So the professional can book the yog, book the community space for a 2-hour workshop. And we also open it for residents.
+Sonam Khandelwal:  Now, the residents know that a 2-hour workshop will be happening for whatever X, Y, Z. And they can, uh, you know, buy in their, their spot by paying that, uh, amount.
+Sonam Khandelwal:  So it, it can be something of that sort.
+Anil Vignesh:  Why can't it be something like we bring some very professional influencer and we show it, saying that we are.
+Sonam Khandelwal:  It's, it's right now, it's just a very, very high-level idea. We're just trying to understand if this makes sense. It can be a lot many things or something very different as well.
+Abhinav Dwivedi - ABD:  Yeah. I think we just need to realize, I mean, analyze and finalize the opportunity space, right? Not the solution yet, I guess.
+Abhinav Dwivedi - ABD:  Yeah.
+Anil Vignesh:  Analyze this and Deepak is back. Just, yes.
+Abhinav Dwivedi - ABD:  Hello, Deepak.
+Anil Vignesh:  Great idea, Keerthi. So what's our opportunity space? क्या finalize करा आप लोगों ने?
+Abhinav Dwivedi - ABD:  Yeah. I'll maybe hand it over to Sohan. You had, like, more data, right?
+Abhinav Dwivedi - ABD:  Maybe you can present it from your side.
+Anil Vignesh:  Yeah, you can, you can just give, you can just give me one name. I'm okay with that.
+sohan naik:  It's the work, workshops, and professionals training the residential communities. Uh, it can be into fitness, it can be into music, it can be into yoga. Not restricted to outside people, but it can also be the residents taking, uh, participating in these, uh, workshops.
+sohan naik:  Uh, so there is a wide space there because currently we have point solutions, wherein there is application only, uh, doing, uh, gym trainers as a setup, as a marketplace. But we were thinking of an, uh, we were thinking an application with an umbrella of services, uh, which can cut through each of the services, whether it is music, art, uh, you know, gym, or there are many examples, but yeah.
+Deepk Anchlia:  Got it. Makes sense. So you are saying kind of shared fund, where correct me if I'm wrong, uh, it would include each and everything from, let's say, hiring a gym trainer, or, uh, hiring a tuition tutor, or, uh, for a music teacher, some kind of, let's say, uh, shared activity together, some sort of that.
+Deepk Anchlia:  That's.
+Anil Vignesh:  Huh?
+Deepk Anchlia:  Yeah. Makes sense. चलो, ठीक है।
+Deepk Anchlia:  I'm totally aligned with that. अब, अब एक छोटा सा काम करो।
+Deepk Anchlia:  सबसे पहले, मेरे को ये बताओ, who are the people involved into this? जैसे एक होगा तुम्हारा resident.
+Abhinav Dwivedi - ABD:  Residents.
+Anil Vignesh:  है ना? Residents एक हुआ। दूसरा क्या होगा?
+Anil Vignesh:  नाम बताओ।
+Abhinav Dwivedi - ABD:  Service providers.
+Anil Vignesh:  Service providers.
+Deepk Anchlia:  Service providers, which is again residents only. So resident demand.
+Abhinav Dwivedi - ABD:  Outside residents.
+Deepk Anchlia:  We can bring someone who is very professional also.
+Anil Vignesh:  Oh, so you are saying, uh, अच्छा, I got it. So you are saying it's like residents are coming together and the service provider is outsider. That way.
+Abhinav Dwivedi - ABD:  Residents can be also the service provider, but it's not restricted to that.
+Deepk Anchlia:  Yeah. Makes sense. Makes sense.
+Deepk Anchlia:  So अच्छा, ठीक है। In a nutshell, you are just structuring the unstructured market right now inside the society.
+Deepk Anchlia:  Makes sense. चलो, ठीक है।
+Deepk Anchlia:  Service providers, residents, और क्या होगा? Uh, your association.
+Abhinav Dwivedi - ABD:  Building management.
+Deepk Anchlia:  Building management.
+Abhinav Dwivedi - ABD:  Use the common spaces, like recreational centers and stuff.
+Anil Vignesh:  Yes, correct, correct. Housekeeping stuff, yes.
+Abhinav Dwivedi - ABD:  Security.
+Anil Vignesh:  What else? Security, yes. What else?
+Sonam Khandelwal:  Some app interface to.
+Anil Vignesh:  Correct.
+Sonam Khandelwal:  Enable all of this.
+Anil Vignesh:  Maintenance workers. Correct. Maintenance workers, which is, of course, जो उन्होंने बोला, stuff, basically.
+Sonam Khandelwal:  Treasury, which will handle the collection from.
+Deepk Anchlia:  Correct. Correct. Money has to come somewhere.
+Deepk Anchlia:  है ना? That is there, right?
+Deepk Anchlia:  What else? Sorry.
+Deepk Anchlia:  हाँ, please यार, without even, you know, raising hands, you can just speak. क्योंकि अभी तो you are just putting pointers, ना?
+Sarin Sudhakaran:  Bro, I know, like, we discussed through this problem, but, uh, like, I had this question in my mind, right? Once you, uh, fix a professional, what is the guarantee that they will come through your solution or the app, right? Why will not they bypass?
+Sarin Sudhakaran:  And the subset of people who will do it or give service is very less, right? So, uh, that was something I was thinking about.
+Abhinav Dwivedi - ABD:  Yeah. So I have a point for that. Like, usually what happens, like, in any society, like, whoever professional is visiting, so if they are using some common amenity space, let's say a clubhouse or any room, so they have to pay a certain amount to the society.
+Abhinav Dwivedi - ABD:  Let's say they are charging, they are having 20 students. So society says, you give us a fee of one student as, uh, like, using the premise.
+Abhinav Dwivedi - ABD:  So anyone cannot, uh, like, organize such things without society's approval. So, like, going to that space where only a few people are, uh, like, aligned to a particular person and they are conducting the private workshops, that anyway the requires are using of amenity, right?
+Abhinav Dwivedi - ABD:  So they are already, like, getting caught or noticed. So it's unlikely that these things can prevail for long.
+Abhinav Dwivedi - ABD:  It may happen for a few, sometimes, but as the spaces get occupied, people start notifying it to the committees.
+sohan naik:  Yeah. I also adding to that, uh, Sarin, these are, like, luxury societies, right? So we also need contracting or NDAs in place, uh, for security reasons.
+sohan naik:  I see that also happening, uh, which should be GST registered and various other things. So that only a company would be able to do, not a solo person in the longer run.
+Anil Vignesh:  Uh, Deepak, uh, I think I've been trying to, uh, I mean, bugging VFKs also, but, uh, I'm not able to fully figure out, right? So yesterday we were talking about the shareable marketplace, right? So.
+Deepk Anchlia:  Yeah.
+Anil Vignesh:  And this idea, I mean, I, I, I'm not able to fully connect what just happened. I mean, idea is great, but that shareable marketplace and here what is, so instead of a single individual calling for a professional, group is calling. Is that the thing?
+Deepk Anchlia:  Uh, if I have to put it in just few words, uh, it could be, let's say, for this, अरे, क्या चाहिए इसको? It could be, let's say, uh, shared subscription.
+Anil Vignesh:  हम्म.
+Deepk Anchlia:  है ना?
+Anil Vignesh:  सो. Yeah, yeah, yeah. So instead of calling one gym, uh, gym trainer alone, I'm an expensive guy, the entire, like, people can pitch in and.
+Anil Vignesh:  Yeah.
+Deepk Anchlia:  Session, that sort of thing, right?
+Anil Vignesh:  Yeah.
+Deepk Anchlia:  And for any sort of activity in the, in the society. Yeah. It's like you have options and you have, like, subscription options to this and you are sharing multiple things.
+Deepk Anchlia:  Not just this, it's, it's a, your discovery solution, or sorry, your discovery is basically, uh, you are focusing on shared economy, which could actually mean sharing cabs, which could actually mean sharing cars, which could actually mean, you know, sharing parking spaces. There are multiple opportunities.
+Deepk Anchlia:  है ना? So you are actually solving for that.
+Deepk Anchlia:  But you have to scope down, just for scoping down, you are, let's say, you're the first actress, you are, uh, you are solving for shared subscription. Okay, okay.
+Deepk Anchlia:  Got it.
+Abhinav Dwivedi - ABD:  Okay. Uh, for stakeholders, do we need the insurances for the professionals who are coming to train and coach?
+Anil Vignesh:  It would be personal, I think, which they would have to maintain, not from outside.
+Deepk Anchlia:  Also, I think. No, I didn't understand the question. Sorry, Vikasi.
+Deepk Anchlia:  Insurance for what?
+Himanshi Aggarwal:  Insurances for the people who are coming to train, and insurances, uh, for, I mean, just to build the trust, and for even the people who are the, I mean, getting trained, the trainees.
+sohan naik:  I mean, the only one insurance what I can think of is, uh, uh, leakage or breaking of the amenities of society. And that society will already have since a luxury, it's a luxury society. That's what comes to mind.
+sohan naik:  Yeah, sorry, Vikasi.
+Vikas B:  I was trying to answer, uh, Sarin's question of what if they bypass the marketplace and they just go directly. So if we start incentivizing, uh, the whoever the professional, uh, professionals are there, they'll still be in the stuck in the system, right?
+Sonam Khandelwal:  Sorry, Vikasi, what did you say? I did not understand.
+Vikas B:  Sarin had a question where, uh, yeah, so I was saying that what if we incentivize those guys to maybe do more, uh, sessions so that, uh, or maybe we'll, we'll reduce our margins if, if it happens.
+Sonam Khandelwal:  But they are already incentivized, ना, because they are getting collective demand with very little effort, right? Because for, even for a professional to go to an individual client and do things is very expensive. So I'll just give a very, uh, random small example.
+Anil Vignesh:  No, Sarin was telling, like, that the lead can be lost. Yeah, the first time. So even I have, even I have, I'm the same page, right?
+Anil Vignesh:  So if I am in a community, let's say there are 20 people who uses an app to find someone, they schedules the first session, right? We would probably uninstall the app and just ask him to come next, next week and we can pay him directly, right?
+Anil Vignesh:  Why would we pay extra?
+Sonam Khandelwal:  But where will you get the space? How will you do that?
+Anil Vignesh:  We are the society, right? So I'm living in the society. If the society decides that we don't have to pay extra to the application, we'll pay him directly, they can still get the space, right?
+Anil Vignesh:  After the discovery is done, why would I still keep it? There'll be a person that I can save, right?
+Abhinav Dwivedi - ABD:  But usually what happens, like, uh, in societies, if you are, like, bringing those people, so they have to, like, register with the society, let's say, as soon as they come inside, they have to submit their IDs and all, right? So if that is mandated, so society can enforce these apps as well, right? So if you're calling any professional, register via this app only.
+Abhinav Dwivedi - ABD:  If they are onboarded, then only, like, you, you are allowed to bring professionals inside the society, right?
+Deepk Anchlia:  No.
+Anil Vignesh:  Verified mechanism. No, that I understood, right? But already the app gave us a verification and everything, right?
+Anil Vignesh:  Now if I register the individual directly, I can save a lot of money. Even society is basically the set of people, right?
+Anil Vignesh:  They can save money, right? Then why would the society stand against that?
+Keerthi Sagar:  But it may not be the same person always as well, right? I mean, there are different opportunities in the marketplace that we are exposing. It's not just one gym trainer or, I mean, just my thought.
+Keerthi Sagar:  So we are giving.
+Deepk Anchlia:  No, no, I'm just, it's the same thing with any sort of servicing, right? Once you discover.
+Sonam Khandelwal:  See, we are, we are, here, the assumption is that there is only one service that is happening in one society at one point of time. If that is so, then obviously they can directly hire the gym trainer. But if there are multiple services that are going into the, uh, into the society.
+Deepk Anchlia:  But as a marketplace, we'll definitely.
+Sonam Khandelwal:  Society, then that is not going to be the case. Because for them, maintaining each and every vendor is a very.
+Abhinav Dwivedi - ABD:  Sohan has raised his hand. He wants to say something.
+sohan naik:  Yeah. So couple of things. So looking at the target audience, it is the premium, ultra premium folks, right?
+sohan naik:  For us at least, that might change. Now what Sonam mentioned is they have, uh, 10 services which are happening on a weekly basis.
+sohan naik:  Could be anything. Maintaining 10 services and the folks who would come in, that's a challenging point.
+sohan naik:  Because as we raise up the ladder from, uh, a middle class to an upper middle class to a premium person, the time, uh, and money, money can, time versus money would be inversely proportional. So they are okay to pay money, but they want, uh, lesser hassle and lesser, uh, infra operations, and they want in lesser time, they want the people.
+sohan naik:  That's one. Second is, also what I see to it is, these people are very competitive in nature.
+sohan naik:  Uh, the ones at least who I have met, you know, the directors and senior directors. Now, why this insight is important here is, since they are, they are competitive in nature, they also want people who are really good to teach their kids or to, you know, get things done.
+sohan naik:  Now that comes to a replacement funnel for us. Now to replace individuals who they don't like in the initial two sessions, Anil, to your question, we have replacements in place with a good history, uh, to it that he has good testimonials across the vicinity of societies.
+sohan naik:  Now, these are all aspects. However, Anil, I think out of 10, there would be 4 cases at least wherein we would lose the, uh, demand.
+sohan naik:  Because the supply would be sent by someone else. That I agree.
+sohan naik:  But the opportunity would be around 50-60%.
+Anil Vignesh:  No, no, I, I agree that on the recurring side, people would value time over maybe saving some sort of pennies, right? That, that I agree. The only thing that conflicts my mind is, uh, the reason why would someone collectively go for us.
+Anil Vignesh:  My thought initially was to save maybe instead of calling them for a single, uh, just for me, right? Maybe if I get 10 people, I may get a better price.
+Anil Vignesh:  But in the luxury segment, they want people also want privacy or the individual sessions rather than a group session. Again, that just conflicts me.
+Anil Vignesh:  That's why it, I mean, if you're targeting ultra luxury, then they are also, they would like, like, if you look at this, like, the rich people, right? They want personalized trainers, right?
+Anil Vignesh:  Would they go for group sessions?
+Sonam Khandelwal:  See, but it's also about the infra, na. There is a Olympic-sized swimming pool in your society. You want your kid to be a swimmer, or your kid, your kid wants to be a Olympic-grade swimmer.
+Sonam Khandelwal:  But you need a professional in between to tie that thread, right? Now, finding a sports academy where there are such facilities available, again, it's a, it's a additional task effort.
+Sonam Khandelwal:  Your kid is going out. Rather than that, you are getting all of that within the society.
+Sonam Khandelwal:  Society's existing infra is getting monetized in a way. Because anyways, people can come in and free, uh, they can swim in the pool for free of cost.
+Sonam Khandelwal:  But because now a trainer is coming in, society is monetizing it. The trainer is getting collective, uh, fees from a couple of people.
+Sonam Khandelwal:  And for the people, it's the convenience, right? They don't have to find it individually.
+Sonam Khandelwal:  They know that there is a, uh, professional of a certain grade who's coming in. The safety and security of the child is safe because it's within the society.
+Deepk Anchlia:  Okay, okay. Sorry, Abhinav and Kika.
+Abhinav Dwivedi - ABD:  Another factor.
+sohan naik:  Point I'll add, Anil, sorry. This one point I'll add. This is, uh, if you look at it from the dimension standpoint, the dimension has demand, supply, shared teaching, singular teaching, plus, uh, shared infra.
+sohan naik:  So what Sonam, I think I, uh, echo with Sonam, that the shared perspective could be anything. In, in, in a nutshell, right?
+sohan naik:  So that's, uh, where I am thinking, uh, from.
+Abhinav Dwivedi - ABD:  No, no, I think, I think I agree with you guys. Yeah. One, one point I heard, like, if I remember, like, yesterday while we were discussing, like, our, uh, like, the main target area.
+Abhinav Dwivedi - ABD:  So I think Deepak said, like, most of the societies in budget of, let's say, flat of 1.25 CR to 1.5 CR, right? So those are usually not HNIs, like, if you see the target audience.
+Abhinav Dwivedi - ABD:  They are the middle class in all the cities, right? So they would mostly be in, mostly be inclined to services which are beneficial and are common to them.
+Abhinav Dwivedi - ABD:  Okay? And one more thing, why would they go out of the ecosystem and, uh, like, uh, hire them, like, individually, uh, among two or three of them and not get noticed?
+Abhinav Dwivedi - ABD:  So we thought from a resident perspective that the residents would be beneficiaries out of that they are, like, doing these things. But there's a lens of the society management as well, right?
+Abhinav Dwivedi - ABD:  So they are also, they also have some revenue streams which they try to build in every society out of the maintenance. So, uh, simple example is, like, they rent out the common spaces for family functions, birthdays, right?
+Abhinav Dwivedi - ABD:  So that gets added as a revenue for them in every year. That is predicted in their reports as well, in the annual committee reports, right, which they present to residents.
+Abhinav Dwivedi - ABD:  So they also have that motive. So if they have that motive, so it cannot be, like, let go from their eyes, like, that this is happening, uh, for these professional services and, uh, like, people are engaging in such sort of activity.
+Abhinav Dwivedi - ABD:  So there would always be a barrier to stop them, right? So that would not, uh, like, have the cascading effect of, uh, this happening, uh, many times, right?
+Abhinav Dwivedi - ABD:  So it will ultimately be caught and then, like, it can be curbed by them.
+Deepk Anchlia:  Okay, okay. So which session are you targeting? The middle class or the HNI?
+Deepk Anchlia:  Which one?
+Abhinav Dwivedi - ABD:  HNI would not be, I think, in 1.25 to 1.5 CR, like, right? Which we said that this is our target, uh, like, audience, right?
+Sonam Khandelwal:  No, but even if, even if you say it's not HNI, but still, uh, the, I mean, people in 1.52 CR is also not a low-income group. It will still be somewhere in a high to middle income group. And the insight that people are competitive and they want the best for themselves, for their kids, etc., that does not change irrespective of what the segment is.
+Abhinav Dwivedi - ABD:  Yeah, but anyways, if they want a professional services, they would not, like, engage within the society. They have many big clubs and all, right, where they usually send their kids or they individually have the memberships. So this is just for a convenience point of view, like, for household, uh, like, you can say ladies or the kids, right, who are, who don't want to step out much out of the society or go commute long distances.
+Abhinav Dwivedi - ABD:  I think Deepak is back. Hey, Deepak.
+Anil Vignesh:  Deepak muted.
+Deepk Anchlia:  So I have shared what one discovery document with you. It's an old one. 
+Deepk Anchlia: ठीक है? We will be using the same thing, right? Second is, so, uh, I just checked a few stuff, right?
+Deepk Anchlia:  Currently, I think all of us have written down till, uh, specific opportunity space. Hana?
+Deepk Anchlia:  Correct me if I'm wrong.
+Anil Vignesh:  Hmm.
+Deepk Anchlia:  Hmm. Hana? लेकिन larger opportunity space हमारा है shared economy. 
+Deepk Anchlia: ठीक है? So अब हमें क्या करना है? हमें बस stakeholder और उसके pain points लिखने हैं and we are done.
+Deepk Anchlia:  We are not writing solutions this week. I just checked. 
+Deepk Anchlia: ठीक है? लेकिन, लेकिन, however, uh, in one or two paragraphs, which is, like, almost one page at max, you will have to mention why does it make sense? Why are we saying that, you know, this is a good opportunity?
+Deepk Anchlia:  And what sort of solutions we are proposing? तो हमें वो propose करना है, but it is very high level, which is, like, a 30-minute discussion on, you know, very creative solutions.
+Deepk Anchlia:  We can do that, of course. But अभी के लिए, very simple thing, we have done almost 95% of the work so far, at least for this week. 
+Deepk Anchlia: ठीक है? Next step for all of you is just put all your data into this. 
+Deepk Anchlia: ठीक है? Second, just explicitly mention that these are my personas. जैसे अभी हमने जो बात करी, all these people involved.
+Deepk Anchlia:  उसके बाद कहीं लिख लो, write it down somewhere. उसके बाद just make connections, how these personas are connected to each other. 
+Deepk Anchlia: ठीक है? And whenever you are writing personas, you will have to write उनके pain points, current pain points. For example, let's say, why would somebody, you know, collectively buy a subscription?
+Deepk Anchlia:  Why not individual subscription? है ना?
+Deepk Anchlia:  The problem is, because once you are in a group, right, you have an accountability partner. Your motivation to do something is high, right?
+Deepk Anchlia:  Second is, a lot of families who are living, uh, there, they have, they might have elderly parents, they might have young kids, right? So they would want a safe space.
+Deepk Anchlia:  तो आप एक तरीके से, you are also, also for elderly people, you are actually solving for loneliness as well.
+Deepk Anchlia:  Right? Just write down problem, uh, pain points for every persona. 
+Deepk Anchlia: ठीक है? And we will do a 30-minute discussion on the solution and we are done. We will then focus on discovery doc, finalizing discovery doc, and second is our script, which is extremely important.
+Deepk Anchlia:  Not started yet, right? So yes.
+Deepk Anchlia:  हाँ, yes, Anil.
+Anil Vignesh:  So Deepak, uh, so our, I think only maybe, uh, Sohan's and maybe, uh, Sonam's have some sort of primary reserve, which is connects to what we finally decided, right? So do we include everything we found out?
+Deepk Anchlia:  Everything, yeah, yeah, yeah. Yeah, yeah, yeah. See, uh, everything that we discussed yesterday, right, it has to be part of your discovery doc.
+Deepk Anchlia:  Everything is a part of your discovery doc. It's just that you highlight that while building a product.
+Deepk Anchlia:  See, you have limited time, na, and you can test on one or two journeys. The first journey you will be testing is this journey, right?
+Anil Vignesh:  Okay.
+Deepk Anchlia:  But slowly you will also be including, let's say, shared cabs.
+Anil Vignesh:  No, no, I'm not talking about that. The, the, the way we reached into the shared economy was, like, I think somebody suggested that. Not, did not come through the research, right?
+Anil Vignesh:  I think we were not able to find anything and suddenly, I think Sar and somebody just suggested that, let's do this, and then everyone agreed.
+Deepk Anchlia:  Oh, no, no, no. It was, it was actually a part of your data discovery only. It, it happened two days, two nights back, right, when we had all this data, right?
+Deepk Anchlia:  And I think yesterday, yesterday we emphasized on this fact, that we have a lot of data, but since the data is not very accurate, because A, the number of user interviews is very less, B, the number of secondary interviews or secondary research, the data is kind of biased. Then we will have to take a sweet spot based on common sense.
+Anil Vignesh:  Mm-hmm, mm-hmm.
+Deepk Anchlia:  Right? And that's where we thought that if we are talking about something collective, the most issue which arises is that people are very individualistic in nature. So what makes sense is shareability makes sense, right?
+Deepk Anchlia:  That was our hypothesis, and that's how we arrived. So it actually came from your data only.
+Abhinav Dwivedi - ABD:  And I think one point in the opportunity space as well was unused assets, unused, uh, spaces, infra, all those. So maybe we can connect it.
+Deepk Anchlia:  Yeah, you will have to connect the dots.
+Abhinav Dwivedi - ABD:  Yeah.
+Deepk Anchlia:  Every time you are writing some, some sort of discovery doc or some sort, some sort of page, always connect dots.
+Anil Vignesh:  Okay.
+Deepk Anchlia:  ठीक है? तो presentation के number होते हैं। That's how you storytell.
+Deepk Anchlia:  You storytell in a way that it looks mega, it looks larger than life, right? That's what you have to do here now.
+Deepk Anchlia:  है ना? तो ठीक है, I hope I am clear.
+Deepk Anchlia:  Just write down your personas, sit down together, and in just 30 minutes max, I'm saying 30 minutes max, write down pain points and use AI here for thinking. Don't outsource your thinking.
+Deepk Anchlia:  Use AI for thinking here. Yes, Abhinav.
+Deepk Anchlia:  Yes, quickly.
+Abhinav Dwivedi - ABD:  Deepak, the document, is it shared? It's going to fill that, right, with our insights?
+Deepk Anchlia:  It's, it's a high-level reference document. You might have to change it a little bit, that we will see. But yes, you will have to fill that.
+Abhinav Dwivedi - ABD:  We can utilize the header, right? The data header.
+Deepk Anchlia:  Ah, yes, yes, yes, yes. Yes. Yep, yep, yep.
+Deepk Anchlia:  You will have to utilize header.
+Abhinav Dwivedi - ABD:  Until which point? Like, there are multiple, like, points in it.
+Deepk Anchlia:  Just before solution. Let me, let me just check it. Just before the solution.
+Deepk Anchlia:  So current ecosystem, we will have to do secondary research, yes. Current solutions, yes.
+Deepk Anchlia:  Uh, you can leave comparator analysis for now because this is a new opportunity space. But you can still mention that different, you know, apps are doing this.
+Deepk Anchlia:  Like, uh, I don't know what apps exist, which tool. You can say Uber is doing some sort, then maybe MyGate is doing some sort.
+Deepk Anchlia:  So it's a mixture of everything. So you would say these are my indirect competitors.
+Deepk Anchlia:  These are not my direct competitors. 
+Deepk Anchlia: ठीक है? Observations, insights, research gaps, key insight, summary head, opportunity areas, scope down, existing solution gaps. Uh, yes, till.
+Abhinav Dwivedi - ABD:  Presumptions?
+Deepk Anchlia:  Hmm. No, I think this is, this is good enough, na? हमने सब कुछ, सब कुछ तो कर लिया।
+Deepk Anchlia:  Just don't write success criteria. You don't need that.
+Abhinav Dwivedi - ABD:  Okay.
+Deepk Anchlia:  ठीक है? You also don't need existing solution gap is basically problem gap only.
+Deepk Anchlia:  Like, what people are facing and what do they need, right? That is a gap.
+Deepk Anchlia:  So in a way, this solution is, uh, this document is more than enough. 
+Deepk Anchlia: ठीक है? चलो, let's do this. Let's take a 5-10 minute break.
+Deepk Anchlia:  थोड़ा भी chill करो। एक-दूसरे, एक-दूसरे के साथ बात करो।
+Deepk Anchlia:  तब तक मैं भी थोड़ा अपना, let me, you know, uh, finish my call. And I'll also come back.
+Deepk Anchlia:  Then we'll start on the, uh, document and stakeholder वाला side, sorry, problem statement वाला side. 
+Deepk Anchlia: ठीक है? चलो, I'll see you folks in 10 minutes.
+Abhinav Dwivedi - ABD:  One question I have, like, uh, do we, like, update the document incrementally one by one on the, like, common screen share?
+Abhinav Dwivedi - ABD:  Or everyone puts their points and then we format it within?
+Sonam Khandelwal:  Should we put all our data collected and maybe ask Claude only to just pull it and then we'll review it? I mean, which is, like.
+Anil Vignesh:  I was, I was about to say that.
+Sonam Khandelwal:  Do we all have the transcribes or any recordings of the interviews that we did?
+Abhinav Dwivedi - ABD:  I have, I have.
+Sonam Khandelwal:  I have.
+Abhinav Dwivedi - ABD:  I have.
+Sonam Khandelwal:  So I think Kirti and I had shared it yesterday. Actually, one of the biggest call I'm not able to transcribe, वो मेरे phone से transfer ही नहीं हो रहा है। It's a 44-minute recording already.
+Abhinav Dwivedi - ABD:  You, uh, online.
+Sonam Khandelwal:  Data collected, right? Sorry, Abhinav, you were saying something?
+Abhinav Dwivedi - ABD:  So use online, uh, like, tools. There is one, uh, I just used to transcribe. It is called...
+Abhinav Dwivedi - ABD:  You must be having the phone recording, right?
+Sonam Khandelwal:  Yeah, it's a phone recording.
+Abhinav Dwivedi - ABD:  Okay. So I just.
+Sonam Khandelwal:  Actually, wherever I'm trying to transcribe it, na, it has to share. And while share, it's just showing preparing the file probably because it's a huge file and my, maybe the phone storage is limited or something. That's why.
+Sonam Khandelwal:  But yeah, I mean, like, apart from that, I have shared, like, I already have the transcribes of everything. I think I shared.
+Keerthi Sagar:  We collected some, we did some primary research, secondary research, all those, right? And we do have summaries of that as well, right? Some, I mean, some people would have saved it, I guess, whenever we are presenting.
+Keerthi Sagar:  So everything we'll have to put, right? Those.
+Keerthi Sagar:  Maybe can we collect everything, maybe in 5 minutes, whatever we all have, and then.
+Abhinav Dwivedi - ABD:  Is there a, okay, so the place where we have all these, like, minutes of meeting, can someone create a folder there and we'll drop our, uh, like, items there collectively? And maybe create a drive location that will work, or?
+Anil Vignesh:  Yeah, that should work.
+Abhinav Dwivedi - ABD:  Yeah, let me just do that once again.
+Anil Vignesh:  Yes, Sohan.
+sohan naik:  I mean, uh, I think first we should create a drive. There are 4-5 topics we need to cover. Just put it in that drive, give it to Claude, create the document, and get done.
+sohan naik:  I think that'll be the easier approach.
+Anil Vignesh:  Yes.
+Sonam Khandelwal:  Maybe we'll have to categorize the folder maybe, like, whenever we are pasting the things.
+Anil Vignesh:  Mm-hmm.
+Sonam Khandelwal:  Primary research, secondary research, like that we can put in different folders and then.
+Deepk Anchlia:  Kirti, but do you know how, I mean, I—Deepak said it came from our research, but from, I don't know, I can't find it.
+Keerthi Sagar:  No, I think what he mentioned is, Anil, a couple of days back, I think we were talking about unrealized, sorry, what was it, unrealized collective value, something like that, right? So I think he's connecting that to this thing where we are using a shared subscription.
+Anil Vignesh:  But do we have the—if we put the data, do you think, I don't know, I'm just, yesterday's slide we created, the secondary data, none of this even mentions this. I'm just.
+Keerthi Sagar:  This, uh, opportunity space is as the shared infra. I saw that, but it's not like shared. And I think we mentioned, I don't know if it was there, like, subscription, no, right?
+Deepk Anchlia:  I have not seen it, actually.
+Sonam Khandelwal:  I'm priced very, no, it's all about workers. I think maybe it's because our data is biased also, right?
+Deepk Anchlia:  Yeah, but that's why, so then suddenly this just, I don't know how that.
+Anil Vignesh:  Change the data, Anil, now.
+Anil Vignesh:  Fit to the solution.
+Rohit Dwivedi:  I mean, remember, we were focusing on how money moves. So our, the data that we were creating were more, like, focusing what are the opportunity with respect to the money, if you remember.
+Anil Vignesh:  Yeah.
+Rohit Dwivedi:  And then, and then later on we discussed and, like, we all, we tried to dig deeper and then we came out with certain more things. So as Kirti said, like, our data was biased towards a different thing which we were doing and then we ended up something else. That has happened.
+Anil Vignesh:  Yeah, no, no, I mean, I'm just saying, so even if we put, like, you said, na, in the drive, maybe if we put all these things, I don't know how that, the report will end up, like, because.
+Deepk Anchlia:  If someone else, if someone else is going to read, then he will understand. I don't know.
+Sonam Khandelwal:  I think we'll have to specifically mention maybe, like, this is what we are going to do.
+Anil Vignesh:  Yeah, yeah, let's try it out. I mean, let's try it out.
+Sarin Sudhakaran:  So, uh, Kirti, for the document, uh, do you want to go step by step or do you want everyone to dump their data here so that you put it in Claude and then ask Claude?
+Sonam Khandelwal:  I'm actually.
+Deepk Anchlia:  You're doing it.
+Sonam Khandelwal:  Creating a folder.
+Deepk Anchlia:  Okay.
+Keerthi Sagar:  Drive folder. Maybe we can put everything there and then ask Claude to do it, right?
+Keerthi Sagar:  Just thinking out loud. Sorry, I'm doing multitasking.
+Anil Vignesh:  Let's try it out. I mean, I think we just see how it goes and then let's see.
+Anil Vignesh:  I'm just trying to see if anywhere we have mentioned this.
+Deepk Anchlia:  No, I think in some of the interviews, there was shared.
+Sonam Khandelwal:  I think in my interview, someone mentioned shared pool they used for multiple blogs or something.
+Anil Vignesh:  Yeah, I mean, let's, let's see it. I mean, like, we will say, let's try to join the notes where our other notes are.
+Sonam Khandelwal:  I'll put one link. Can you all see if we can access it?
+Anil Vignesh:  Yeah, sure.
+Sonam Khandelwal:  I'll just now post it. You send an attachment.
+Abhinav Dwivedi - ABD:  Do we create individual folders within this or just drop?
+Keerthi Sagar:  Ah, we'll have to maybe create primary data, secondary data, something like that, I guess. Just, I haven't seen the PRD yet.
+Keerthi Sagar:  Can you access the drive or?
+Anil Vignesh:  Yeah, we can access the drive.
+Abhinav Dwivedi - ABD:  But it's not allowed to add folders.
+Keerthi Sagar:  Yeah, we have few links as well, right? The Google Docs, Google Sheet. So those, I think we can directly give to Claude, right?
+Keerthi Sagar:  No need to, if we have all transcripts and things like that, maybe we can use this.
+Keerthi Sagar:  I've create, I'm creating a folder for user interviews. Maybe all transcripts you can add here.
+Anil Vignesh:  Yeah.
+Sonam Khandelwal:  User interviews.
+Abhinav Dwivedi - ABD:  I forgot to use my Windows laptop. Every day I use my phone. So every time I see, like, I have to use my three fingers and then I remember it is Windows.
+Sonam Khandelwal:  I have never used Mac in my life.
+Anil Vignesh:  Yeah, same here.
+Sonam Khandelwal:  I somehow don't like.
+Anil Vignesh:  I don't know how to use also. I don't know how to.
+Keerthi Sagar:  I have seen people do like this. That's all I know.
+Keerthi Sagar:  Okay, I have uploaded all my transcripts. What else do I have?
+Keerthi Sagar:  I think yesterday's some links I have shared. I don't know what they are.
+Keerthi Sagar:  Let me check.
+Keerthi Sagar:  We also did some research on which city, all those things, right? As more growth.
+Keerthi Sagar:  That also we'll have to put, right?
+Anil Vignesh:  Hmm.
+Sonam Khandelwal:  And I remember we did some other research also. I'm not able to.
+Deepk Anchlia:  Sarin, do you have that document handy wherein MMR region was the second or third?
+Anil Vignesh:  Yeah, yeah. Everything is in my cloud.
+Sonam Khandelwal:  What is this?
+Sonam Khandelwal:  Okay, this is.
+Sonam Khandelwal:  I'll be right back, guys. Meanwhile, you can add everything into that folder.
+Anil Vignesh:  Sure, Kirti. Thanks.
+Anil Vignesh:  So, apparently, there are already companies who do this. Should I put that?
+Anil Vignesh:  I think I have some commentator stuff also. Shall I put that also here?
+Anil Vignesh:  Yeah.
+Deepk Anchlia:  So, Anil, I've also pasted some companies in this chat. Maybe you can pick those also and put it to them. Competitor is your document, right?
+Anil Vignesh:  Yeah.
+Deepk Anchlia:  Yeah.
+Anil Vignesh:  Hmm, MyGet, yeah, I also got the same. MyGet is already doing this one.
+Abhinav Dwivedi - ABD:  Are you guys able to add files to this folder which Kirti shared?
+Sonam Khandelwal:  You're not able to add? Let me check. One second.
+Sonam Khandelwal:  Let me check.
+Abhinav Dwivedi - ABD:  No, I don't have access. It said user interest.
+Sonam Khandelwal:  My bad. I just gave viewer access. I have changed it now.
+Sonam Khandelwal:  Just a second. Ha, try now once.
+Anil Vignesh:  Yeah, now it's there.
+Abhinav Dwivedi - ABD:  Yeah, now it's.
+Sonam Khandelwal:  All good, all good.
+sohan naik:  Anil, I've created a folder called competitors. Uh, do you want to paste it or I'll paste it?
+Anil Vignesh:  Oh, actually, I create, okay, I just created one doc here inside here.
+Deepk Anchlia:  I can only see two folders now. There's user interest.
+Anil Vignesh:  I put outside. I just put it outside. Okay, I'll just put it inside that, your competitors folder.
+Deepk Anchlia:  Yeah.
+Anil Vignesh:  Yeah.
+Deepk Anchlia:  Guys, meanwhile, please like my post, ya. Posted.
+Anil Vignesh:  Like?
+Deepk Anchlia:  Paisa like it, like paisa.
+Anil Vignesh:  Guys, sometimes I feel they create these cohorts, like a network.
+Abhinav Dwivedi - ABD:  Marketing.
+Anil Vignesh:  No, it's a network. Now there are 9 groups, 9, maybe around 100 people.
+Deepk Anchlia:  So I think in the 3 months at least, the algo will be built, right? And then after that, your post would organically be liked, I feel so.
+Anil Vignesh:  Yeah, that can be a reason, yeah, yeah.
+Vikas B:  Actually, I have a lot of doubt, Vamas. Like, after my first post, I didn't post anything. So is there, like, a lot of people say that we need to have consistency.
+Vikas B:  If you're doing just two posts in a week, do just two posts in a week. How are you guys approaching it?
+Anil Vignesh:  No idea. Deepak told us about 7 times. We don't even know how to do that.
+Abhinav Dwivedi - ABD:  I used.
+Rohit Dwivedi:  I haven't posted anything as of now. I saw you guys, like, few of the comments on LinkedIn, few of the posts. And they were really good as well.
+Rohit Dwivedi:  In other groups, I think they are posting a lot. Every time I see a message on WhatsApp.
+Anil Vignesh:  Yeah. I have to ask this to people.
+Abhinav Dwivedi - ABD:  So are you renaming your files, like, primary source or something, or just putting here?
+Anil Vignesh:  Should we put that? That second resource data is a biased idea. I should be put that there.
+Anil Vignesh:  That did not, like, just a right.
+Deepk Anchlia:  Guys, I'll just be back in 10 minutes. I'll have my dinner and be back, okay? I'll join the call at 10.
+Abhinav Dwivedi - ABD:  Dinner, okay.
+Deepk Anchlia:  Bye-bye.
+Anil Vignesh:  10:20, right.
+Abhinav Dwivedi - ABD:  Hmm, where is this last?
+Abhinav Dwivedi - ABD:  2.
+Sonam Khandelwal:  Can you do?
+Anil Vignesh:  So have you put that, uh, the Google Sheet also, that opportunity? We should put that also, right?
+Abhinav Dwivedi - ABD:  Yes, we should, Anil.
+Anil Vignesh:  Um, yeah, I can do that.
+Anil Vignesh:  Anything more? I think we can, we can try generating one sample and see about how it ends up.
+Keerthi Sagar:  I have a few documents on, like, what makes, uh, apartment ecosystem or system, shared infra. I think those were the primary research that we did, right, to arrive at that three answers, like what has fundamentally changed. So those also we need to upload, right?
+Anil Vignesh:  Hi, just, I think let's upload everything we have and see how, like.
+Abhinav Dwivedi - ABD:  Uh, second research should we create a folder for that? I think many of us had data, right?
+Anil Vignesh:  Yeah, I just put it outside. I mean, outside those.
+Sarin Sudhakaran:  Is there any Excel anyone has? Like, downloaded Excel from internet or? Somebody was sharing, I think.
+Sarin Sudhakaran:  I don't know. Abhinav or Rohit, you guys have the Excel?
+Sonam Khandelwal:  Which one?
+Abhinav Dwivedi - ABD:  For the secondary research.
+Anil Vignesh:  Secondary research.
+Abhinav Dwivedi - ABD:  Can you create a folder? I'll just, uh, upload that.
+Anil Vignesh:  Yeah, I'll create it, yeah. Uh, Kirti, can you create that folder called secondary research?
+Sonam Khandelwal:  Secondary research, okay.
+Anil Vignesh:  Yeah.
+Sonam Khandelwal:  Yep, done.
+Abhinav Dwivedi - ABD:  Anything else, guys? Anything we're missing?
+Deepk Anchlia:  I'm trying to create more. Let's see.
+Abhinav Dwivedi - ABD:  Yeah, I think secondary research might be helpful. Like, from a data point, it might, we might have to tell why this opportunity is space.
+Sonam Khandelwal:  I just stepped out for 5 minutes. Can you guys tell me what are we doing right now?
+Abhinav Dwivedi - ABD:  Yeah, just, uh, dumping all data for Claude to make the PRD.
+Sonam Khandelwal:  Okay, so, uh, transcribed I have added to the user interview folder. Uh, what else?
+Abhinav Dwivedi - ABD:  Secondary research, if you have, you can put that. There is a folder maybe, uh, called secondary research.
+Sonam Khandelwal:  Specifically pertaining to this particular solution or any other secondary research that we have done on, like?
+Sarin Sudhakaran:  Like the first two days, whatever we have done, right? We discussed why, why we want to do this. Those questions we did, right?
+Sarin Sudhakaran:  Uh, do you have anything, anything wrong?
+Keerthi Sagar:  I think that's the one I have. I'll just put that. But that's just for a couple of questions.
+Keerthi Sagar:  I think we divided into three rooms.
+Abhinav Dwivedi - ABD:  Yeah, yeah.
+Vikas B:  For user interviews, uh, I have recordings. Should I post it that or should I create a transcript out of it and?
+Abhinav Dwivedi - ABD:  Put a link on the chat to upload those to that website, TurboScribe. It will transcribe all your audios. You can attach that file.
+Abhinav Dwivedi - ABD:  Claude will not do it. It'll say, "Use any website or something to do it."
+Anil Vignesh:  Okay.
+Anil Vignesh:  Hmm, does did Deepak paste the PRD here?
+Abhinav Dwivedi - ABD:  Yeah.
+Sonam Khandelwal:  It's in the chat.
+Sarin Sudhakaran:  Yeah. Thank you.
+Sarin Sudhakaran:  Anything else, guys? Anything missing?
+Sarin Sudhakaran:  Secondary research, opportunity space, competitors, user interviews.
+Sarin Sudhakaran:  Any other discussion?
+Sonam Khandelwal:  I'll paste my Excels outside. In which folder will that fit? It's mainly that questions we answered.
+Abhinav Dwivedi - ABD:  Secondary research.
+Sonam Khandelwal:  Secondary research, okay.
+Abhinav Dwivedi - ABD:  Yes.
+Abhinav Dwivedi - ABD:  So, Himanshi, you guys have any data that you want to put in?
+osho.kharbanda@gmail.com:  Yeah, I'm just adding, uh, secondary research there.
+Abhinav Dwivedi - ABD:  Okay.
+osho.kharbanda@gmail.com:  I don't have a transcript for the user interview, but secondary research I have.
+Abhinav Dwivedi - ABD:  Can we just raise hands once everyone is done, like, with their data so that we can, somebody can pull it and put it in Claude?
+Anil Vignesh:  I need some time. Give me 5 minutes.
+Abhinav Dwivedi - ABD:  Yeah, bro, take, take all your time.
+Sonam Khandelwal:  And, uh, I don't have any data to enter here right now.
+Sarin Sudhakaran:  Yeah.
+Sarin Sudhakaran:  Anything else, Himanshi? I think you were speaking something we, some of us maybe, we all were speaking it together.
+Sarin Sudhakaran:  You wanted to speak about anything or?
+Sonam Khandelwal:  Like, now? I was just saying that I don't have any data to.
+Abhinav Dwivedi - ABD:  A few minutes ago, I think all of us were speaking.
+Abhinav Dwivedi - ABD:  We probably cut it.
+Sonam Khandelwal:  I forgot it.
+Abhinav Dwivedi - ABD:  Yeah, yeah.
+Sonam Khandelwal:  Uh, in the folder that Kirti had shared, there is only one folder. I mean, like, subfolder is user interviews. So, uh, do I create a secondary folder within that for secondary research documents?
+Sonam Khandelwal:  There are four folders in that. You can choose one.
+Abhinav Dwivedi - ABD:  Refresh. Yeah.
+Sonam Khandelwal:  Rethink case study only, no?
+Anil Vignesh:  Ha, rethink case study one, competitors, opportunity, secondary research, user interviews. Four.
+Abhinav Dwivedi - ABD:  Refresh, Sunam. I think I created maybe now.
+Sonam Khandelwal:  Okay.
+Abhinav Dwivedi - ABD:  You can refresh.
+osho.kharbanda@gmail.com:  Should we also add, uh, transcript from this call as well?
+Sarin Sudhakaran:  Uh, hmm, yeah, you could. For sure. I think more the data, better the answer will be.
+Sarin Sudhakaran:  I have, I also have that. Uh, but today's data I don't think I have, but I can add, like, from Whisper.
+osho.kharbanda@gmail.com:  Okay, I'm just adding.
+Abhinav Dwivedi - ABD:  Yeah, just add, create a folder also, which calls transcript. I will also dump mine.
+osho.kharbanda@gmail.com:  Uh-huh. I've got it already.
+Abhinav Dwivedi - ABD:  Okay, thank you.
+Sonam Khandelwal:  Guys, while we are entering the data, uploading the files, how's first week treating everyone?
+Abhinav Dwivedi - ABD:  So kind.
+Sonam Khandelwal:  Being effective.
+Abhinav Dwivedi - ABD:  So sleepy, yeah.
+Sonam Khandelwal:  Tough, tough questions. It's a rapid session now.
+Anil Vignesh:  I got new coffee, extra caffeine one. That's why I'm sleepy.
+Abhinav Dwivedi - ABD:  I need, uh, cocaine.
+Abhinav Dwivedi - ABD:  Coffee won't work now.
+Anil Vignesh:  Something dark or something.
+Sonam Khandelwal:  Sarin, like, are there, like, uh, the drugs, uh, like marijuana and stuff, are they legal?
+Abhinav Dwivedi - ABD:  No, bro. No, no, no.
+Sonam Khandelwal:  They're legal here.
+Abhinav Dwivedi - ABD:  Yeah.
+Abhinav Dwivedi - ABD:  Yeah. Yeah.
+Abhinav Dwivedi - ABD:  I, I don't know if I want to. You will get, you know, you will get it anywhere, so.
+Anil Vignesh:  Yeah.
+Abhinav Dwivedi - ABD:  Good.
+Anil Vignesh:  Transcript, transcript. Guys, guys, transcript.
+Sonam Khandelwal:  Delete this whoever is taking notes.
+Anil Vignesh:  But Netherlands, we are, we are immigrants, bro.
+Sonam Khandelwal:  Hmm. And what's your status there? How does it work there?
+Sarin Sudhakaran:  I'm currently on stamp 4. So, yeah, I will have to probably spend 5 more years for passport, I guess. 3 to 5. They are changing rule now, I think.
+Sarin Sudhakaran:  They are changing it from 5 years of residence to 8 years.
+Sarin Sudhakaran:  So, yeah, I am in my fourth year now.
+Sonam Khandelwal:  Wow. Guys, have you, have any of you explored more of that Desi Backman?
+Anil Vignesh:  My Instagram is fully filled with Desi Backman.
+Abhinav Dwivedi - ABD:  I've seen all the videos today.
+Sonam Khandelwal:  Ever since we wrote the first? Oh my god. But that's crazy, no?
+Abhinav Dwivedi - ABD:  I have not watched Desi Vatsman.
+Himanshi Aggarwal:  Yeah, because you were not here yesterday, nah. So Deepak just showed this viral trend. Uh, this is like, uh, this typical Indian filmmaker, Hana, and using AI, he's, uh, creating, he's, uh, telling some stories.
+Himanshi Aggarwal:  Using his stories, telling skills and everything. He's just creating some videos which are very cool.
+Abhinav Dwivedi - ABD:  Yeah, I have never tried.
+Sonam Khandelwal:  He's getting millions of views.
+Abhinav Dwivedi - ABD:  Yeah, video creation is not something which I have not tried with AI. Rest everything I have tried. Video creation.
+Anil Vignesh:  It's super easy.
+Abhinav Dwivedi - ABD:  Is it? It's super easy. I just used Gemini today.
+Abhinav Dwivedi - ABD:  I just, so what happened is, like, today my.
+Sonam Khandelwal:  Show.
+Abhinav Dwivedi - ABD:  Yeah, I just show. So what was happening is, today my wife was scrolling a reel. And it was a, like, a reel where a husband and wife are there, and the husband doesn't listen to the wife.
+Abhinav Dwivedi - ABD:  So there's a cat that comes from the top, and it has a hammer, and it puts on the, uh, husband's head that, like, she wanted, like, how to create that reel. And she was, uh, like, seeing the video.
+Abhinav Dwivedi - ABD:  So I said, like, give me the link, give me the screenshot, I just put it in Gemini. And within seconds, it created that same video.
+Abhinav Dwivedi - ABD:  And audio was different, but it was realistic. I'll just share with you guys.
+Abhinav Dwivedi - ABD:  Then I created, then I just gave a photo, like, we were at downstairs, like, picked up my kid from school. So we were three of the friends, uh, in the downstairs.
+Abhinav Dwivedi - ABD:  So we said, okay, let's click a, uh, selfie. So we three of us clicked.
+Abhinav Dwivedi - ABD:  And then I said, Gemini, so just create a welcome movie short video. And it created in Giphy.
+Sonam Khandelwal:  Wow.
+Anil Vignesh:  I, I just.
+Sonam Khandelwal:  Wow.
+Anil Vignesh:  Beautiful. And even it adds all the expressions, like, without anything. I'll just share.
+Abhinav Dwivedi - ABD:  Guys, I am done with whatever I have. Okay, if you guys are done with data, just raise your hand so that we know we can ask Claude to push.
+Sonam Khandelwal:  I think the analysis we did yesterday will be in that opportunity space, right, Anil?
+Abhinav Dwivedi - ABD:  Yeah, I, I put it there. I put it there. Yesterday?
+Sonam Khandelwal:  Yesterday he added one big prompt and then something came up.
+Anil Vignesh:  Yeah, yeah, everything's, everything's there. I will add it.
+Sonam Khandelwal:  And then today's opportunity space activity, this also we have.
+Anil Vignesh:  Excel, yeah, Excel we can add.
+Sonam Khandelwal:  I think you people did some secondary research on user interviews, right? That is added. I think your team combined all the interviews and then that is added.
+Anil Vignesh:  I think Sunam has added that slide.
+Abhinav Dwivedi - ABD:  I'm adding, I have to add it. I'm just adding now.
+Anil Vignesh:  And I added, I created two purely based on our club. This club also I've added some secondary data right now. I just generate with AI, Gemini, and add it there.
+Anil Vignesh:  Let's see how it ends up.
+Sonam Khandelwal:  Yeah, I will.
+Sonam Khandelwal:  So how's it gonna work? Like, uh, so on weekends, now we are going to have the presentations.
+Sonam Khandelwal:  No, uh, like, uh, lessons.
+Anil Vignesh:  No, no, Sundays, I think half an hour, one hour each, we get 5 minutes or something to present and then normal class.
+Sonam Khandelwal:  Hmm.
+Abhinav Dwivedi - ABD:  Tomorrow will be normal class, right? Tomorrow is not the presentation, right?
+Anil Vignesh:  No, no, day after, yeah.
+Abhinav Dwivedi - ABD:  Day after, yeah. Who is going to present from our team?
+Anil Vignesh:  Everyone, I guess. He was telling us something like a skit sort of thing where.
+Abhinav Dwivedi - ABD:  We can divide, we can divide, yeah.
+Anil Vignesh:  We should brainstorm and make it.
+Himanshi Aggarwal:  What he told is, 3, 4 people will do first week, then next week, next 3, 4 people. Something like that.
+Himanshi Aggarwal:  I'm not really even sure how would I manage attending those sessions on my weekends.
+Himanshi Aggarwal:  Even if you attend, I think, skit, you'll be in sleepy mode. I'm telling you, I tried for, I, I think we, uh, we had 3 sessions so far, and I have tried in each of the sessions, and I would just fall asleep, like, 15 minutes before it starts.
+Abhinav Dwivedi - ABD:  Last time we slept.
+Anil Vignesh:  When I am unable to finish the session.
+Sonam Khandelwal:  Earlier I used to think that I'm not a night person, but now I feel like I'm not even a morning person.
+Abhinav Dwivedi - ABD:  No, I feel I'm not a person. I mean, I feel.
+Sonam Khandelwal:  Yeah, I swear, I feel the same. I'm not a person anymore.
+Abhinav Dwivedi - ABD:  I am AI.
+Sonam Khandelwal:  You guys are, I'm sure you guys are going to turn into zombies anytime soon.
+Sonam Khandelwal:  My husband tells me, like, you do one thing, you don't sleep for 2 months, just like, and then go for 10 days break after 2 months and only sleep.
+Abhinav Dwivedi - ABD:  Earlier it was different in my home. Like, I usually make plans, like, let's go travel this place, that place. So my wife will say, like, every time you want to go to some place and travel.
+Abhinav Dwivedi - ABD:  Now, in this time, like, when it is the year-end and all this other thing, this program I've registered for. Now she's saying, I have to go somewhere and you're registered for this program.
+Abhinav Dwivedi - ABD:  So I said, like, it was reverse. When I was saying you're not going now, if I've registered for this program and you want to go now somewhere.
+Sonam Khandelwal:  I already have a travel plan booked from 22nd of December to 30th December, and this started before I even thought of doing this program. Uh, like, now I'm stuck because all of that is booked.
+Abhinav Dwivedi - ABD:  You can go, you can go. You will return by 8:30 or 9:00 at the hotel or someplace and just take the class.
+Sonam Khandelwal:  My sister will literally kill me. Better you get the refunds. Don't ruin the vacation.
+Sonam Khandelwal:  No, I think I'll, I'll go, but yeah, that's what I'm going to do.
+Anil Vignesh:  I started sleeping in office.
+Abhinav Dwivedi - ABD:  Wow. Wow.
+Sonam Khandelwal:  So you guys have Christmas, New Year plans already?
+Anil Vignesh:  Yeah. I didn't rethink sessions.
+Abhinav Dwivedi - ABD:  Rethink about it.
+Sonam Khandelwal:  Yeah, I don't think they're going to do sessions on that particular weekend. We'll ask Deepak.
+Anil Vignesh:  You never know.
+Sonam Khandelwal:  They also have a life.
+Anil Vignesh:  We'll think about it.
+Sonam Khandelwal:  I'm pretty sure. We are not the only people in their life.
+Anil Vignesh:  So Sunam, which weekend?
+Abhinav Dwivedi - ABD:  Christmas weekend.
+Sonam Khandelwal:  Christmas weekend, New Year weekend. Because Christmas 2 is on Saturday only, right? I don't think.
+Anil Vignesh:  Oh, Christmas is Saturday?
+Sonam Khandelwal:  I think so it's Saturday.
+Anil Vignesh:  I think it's Friday. Friday 25th.
+Sonam Khandelwal:  Yeah, Friday 25th.
+Anil Vignesh:  We actually have another session.
+Sonam Khandelwal:  We have 3 sessions, Sunam nah. 28th is our session nah. I mean, like, this internal call at night.
+Keerthi Sagar:  I think we'll all celebrate Christmas together, I guess, 12:00 AM. It will be a happy Christmas. Christmas, New Year, everything.
+Sonam Khandelwal:  And do a Santa Claus skit all together, like, 85 of us.
+Abhinav Dwivedi - ABD:  Um, sorry, Abhinav, you have done with the data?
+Anil Vignesh:  Yeah, yeah.
+Vikas B:  Uploading? Okay, you're done. Sunam, you're done.
+Vikas B:  Vikasz, you're done. Kirti, you're done.
+Vikas B:  Suhan, I think he's gone for dinner. Anil, you're done.
+Vikas B:  For sure, you're done.
+Anil Vignesh:  Let's give it a shot and just give it a fold and see what comes out of it.
+Abhinav Dwivedi - ABD:  Yeah, I'm just downloading.
+osho.kharbanda@gmail.com:  Anil, um, have you uploaded the Claude artifact which we created?
+Anil Vignesh:  Yeah.
+osho.kharbanda@gmail.com:  Okay, I don't see it. So just refresh.
+Anil Vignesh:  The PDF, it's not an artifact. I think I've uploaded into a.
+osho.kharbanda@gmail.com:  Ah, okay.
+Sarin Sudhakaran:  So can, uh, anyone write, like, what is, what are we, what we finally discussed, like, in one or two lines? Like, what is the thing that we are going to solve for in the chat or something? I can give that to Claude also.
+Sonam Khandelwal:  I think, uh, Sunam had some data, right? Some, something you were sharing. Will that be useful or?
+Abhinav Dwivedi - ABD:  It's like, we said, right, we are solving it for who, like, the people.
+Sonam Khandelwal:  So we mentioned that in the chat box where we were talking about, uh, the opportunity space and even the personas. So I think we can use that as well.
+Anil Vignesh:  How long do we have?
+Sonam Khandelwal:  I don't know. I think Deepak has a 20.
+Anil Vignesh:  30 minutes.
+Sonam Khandelwal:  He'll be back in 10 minutes, right?
+Anil Vignesh:  Oh, shit.
+Sonam Khandelwal:  We'll give a try by the time he comes. We'll.
+Anil Vignesh:  I made a sample. I don't know if everything was included and it's.
+Sonam Khandelwal:  Oh, you already did.
+Keerthi Sagar:  No, it's just, I mean, I'm just trying to see how biased it will be, but.
+Sonam Khandelwal:  Do you want to share or?
+Anil Vignesh:  It's, I can share, but I'm not sure if I have got everything.
+Keerthi Sagar:  I mean, we can share your screen and we'll refine it, maybe give better prompts or, I mean, if it is not, I mean, properly. Yeah, we can maybe do a very quick read of that and, but, uh, I would suggest, Sarin, you just do it.
+Abhinav Dwivedi - ABD:  Yeah, I'm doing it.
+Anil Vignesh:  I mean, I just did a very quick one just to see how it will be.
+Abhinav Dwivedi - ABD:  I just shared the AI videos in the WhatsApp chat.
+Anil Vignesh:  Can you guys see my screen?
+Sonam Khandelwal:  Yes.
+Keerthi Sagar:  Okay.
+Keerthi Sagar:  So all of these are the initial things we decided, right? I mean, all the discussions, right?
+Keerthi Sagar:  We did society of authors definition, what are we trying to understand, the different stakeholder mapping that has come up here. Then the ecosystem has come up.
+Keerthi Sagar:  That case study document also you gave, right? Or no, that you should give in this thing.
+Keerthi Sagar:  What was it in the document? I mean, whatever was in the drive, I've given the drive link, actually.
+Keerthi Sagar:  Did anyone move it there? I'm not sure.
+Keerthi Sagar:  No, I didn't. Did anyone post it there, that case study document?
+Keerthi Sagar:  No, I guess.
+Anil Vignesh:  I don't think.
+osho.kharbanda@gmail.com:  I think we not added it.
+Sonam Khandelwal:  Let me put it now.
+Keerthi Sagar:  Okay, okay. Yeah, yeah, we didn't. So we can just understand what all things it's catching.
+Keerthi Sagar:  The journey is her
+Anil Vignesh: e. Then the entire secondary research has come up. Uh, stakeholder understanding.
+Anil Vignesh:  Then the current solutions, what all things are currently there, right? MyGate, WhatsApp groups, all those come up.
+Anil Vignesh:  Then there's a small concrete and I'll solve also here. Different tools currently being deployed, right?
+Anil Vignesh:  Then some facts and figures have also come up here. Uh, club vouchers, club vouchers, and stuff.
+Anil Vignesh:  Then some observations. These observations are mainly, I think, some from the primary researchers here, right?
+Anil Vignesh:  Long guard shifts, apartly chosen, night grade, night security. Committees look weak too, strong at once.
+Anil Vignesh:  Uh, how long? Okay.
+Anil Vignesh:  Key insights, we observe the compliance has made more there. Observe don't work as a reproduction.
+Anil Vignesh:  I think these are some of the things we in the research from our side, right? And this is the opportunity things that also come up here.
+Sonam Khandelwal:  Okay.
+Anil Vignesh:  And here, I think, uh, do we have the other one?
+Sonam Khandelwal:  The two shared infra is there here.
+Anil Vignesh:  Yeah, that's what I'm thinking.
+Sonam Khandelwal:  Something I think, right?
+Anil Vignesh:  Yes. Presidents committee instructor shared space to work.
+Sonam Khandelwal:  Ah, okay, good.
+Anil Vignesh:  Then we just made, like, we have decided the scope down direction chosen for residents.
+Sonam Khandelwal:  Ah.
+Anil Vignesh:  We just did a couple of secondary research and market scan. This is something I created right, just right now.
+Sonam Khandelwal:  This is the direction. Secondary research. Even deeper on its primary evidence, I guess.
+Anil Vignesh:  Right. Uh, okay. So these things, again, I, I you can just check that one.
+Anil Vignesh:  I've added some second research, which especially on these, right? So these are the existing ones.
+Anil Vignesh:  Currently, there are different competitors in the market right now. Sport to here are cultured by independent instructors, WhatsApp groups.
+Sonam Khandelwal:  I was actually thinking cult, I mean, something similar.
+Anil Vignesh:  I get all the decisions. I get all these people already have it, yeah. They already made it.
+Sonam Khandelwal:  Like this.
+Anil Vignesh:  That is there. Then some assumptions. I have no idea from where they got those parents, data, class, insight, convenience.
+Anil Vignesh:  But I think it matches.
+Sonam Khandelwal:  Hmm.
+Anil Vignesh:  Club vows committees will allow only safety and liability handled for them. Instructors dropouts are the main reasons. Commission only listing will be bypassed too.
+Anil Vignesh:  I think, I don't know.
+Sonam Khandelwal:  Commission only listing will be bypassed.
+Anil Vignesh:  Bypassed is the thing you are discussing right now.
+Sonam Khandelwal:  I don't know how to read it.
+Anil Vignesh:  But Anil, what, is there a solution on that or just a.
+Sonam Khandelwal:  Yeah, yeah, let me see.
+Anil Vignesh:  Primary research, fine.
+osho.kharbanda@gmail.com:  This empathy, is it okay if me.
+Anil Vignesh:  Okay, this is a primary research thing. I don't think anything related to this came up here. A club house was booked twice in Korea by the family paper and it was outside.
+Sonam Khandelwal:  That is in my interview, I guess.
+Anil Vignesh:  Oh, nice.
+Sonam Khandelwal:  Good. Nice. I'm seeing it for the first time now.
+Sonam Khandelwal:  Very good.
+Anil Vignesh:  But again, I think then we went out to, what is the synthesis clusters who repeated final problem statement.
+Sonam Khandelwal:  Problem statement, especially.
+Anil Vignesh:  And then there's a small disconnect in between, right? Then, then I think it works. The opportunity space we have taken.
+Anil Vignesh:  Success criteria, open questions here. I think in between suddenly there are something else has come up, I guess.
+Sonam Khandelwal:  We can tweak, we can also tweak our prompt to come to the conclusion where we have arrived.
+Anil Vignesh:  No, I think still here it's fine, but suddenly this primary research comes and I think only, only this one thing is there.
+Sonam Khandelwal:  But I think that is, I mean, that is the truth as well, right? Because.
+Anil Vignesh:  Yeah, here it is. But from there, suddenly synthesis maybe just putting this.
+Sonam Khandelwal:  I think Sarin is on another call.
+Anil Vignesh:  Yeah, it's okay. It's okay. Okay, uh, did we add anything?
+Anil Vignesh:  I mean, this was done, let's say, before maybe Abhinav was done. So anyway, we can just try it again.
+Anil Vignesh:  But I think we get a decent one coming out, I guess, at least. Uh, did we add anything more in the folders?
+Abhinav Dwivedi - ABD:  I have added with the things I had.
+Anil Vignesh:  Okay, okay.
+Sonam Khandelwal:  Maybe you can read prompt once more. Do we need to tweak it anymore or then we can add that also?
+Anil Vignesh:  I'll just share. You guys can just, if you guys want to intuitively read.
+sohan naik:  Guys, have you seen Abhinav's post on WhatsApp group? Crazy.
+Abhinav Dwivedi - ABD:  Gemini.
+Sonam Khandelwal:  I know, right? This is so cool.
+Anil Vignesh:  I just gave one photo and nothing. Only a photo.
+sohan naik:  Dude, do we have the pro version or the free?
+Abhinav Dwivedi - ABD:  Ambani ji ki krupa hai? Jio? I had with Jio.
+sohan naik:  Oh, I don't have a Jio.
+Anil Vignesh:  A Jio dungeon.
+Sonam Khandelwal:  This cat is coming. Nice.
+osho.kharbanda@gmail.com:  I've shared a prompt in the group.
+sohan naik:  Sorry, Abhinav and Kirti, you guys were discussing, but this was too cool, so that I shared.
+Sonam Khandelwal:  I also forgot what I was discussing.
+sohan naik:  I think Osho, Osho, आप कुछ बोल रहे हो?
+osho.kharbanda@gmail.com:  I've shared a prompt in the group call.
+sohan naik:  Ah, okay. Okay. This probably stays behind.
+osho.kharbanda@gmail.com:  Okay.
+Sonam Khandelwal:  Is it hot today in Bangalore, guys? I'm actually sweating. Wow.
+Anil Vignesh:  No, that's because of sublimation Kirti. Not because of temperature.
+sohan naik:  So Osho, one, one question. Yeah, sorry, I got it.
+Anil Vignesh:  Yeah, yeah. So I'm adding, guys, sorry, but I have to drop after half an hour. Actually, there is a family visit at my home tomorrow.
+osho.kharbanda@gmail.com:  Oh, it's a ticket? It's just.
+Anil Vignesh:  Yeah.
+sohan naik:  Oh, Osho, one question. So this prompt is really good. Do we use any skill for this on Claude or it's on your own?
+osho.kharbanda@gmail.com:  No, no, I just, I created a rough version and then I refined with Claude.
+sohan naik:  Okay.
+Sonam Khandelwal:  Are you using this prompt Anil now? The one.
+Anil Vignesh:  Yeah, I just given it what Osho has given, let's see.
+Sonam Khandelwal:  All good, all good.
+Anil Vignesh:  And on that, I've shared the previous one also. So you can just comment there and I think Claude will change it, I think. Something of that feature is also there.
+Anil Vignesh:  On the artifact because you can just comment what is required and.
+Sonam Khandelwal:  Do we really need to read this 15 times?
+Anil Vignesh:  We're getting lazier by the day.
+Sonam Khandelwal:  Not at night. Morning I'll read.
+Sonam Khandelwal:  The funny thing. That happened, I think, yesterday, right?
+Sonam Khandelwal:  When after that thing we created this Claude artifact of that six-pager PPT. So while we were in the call, I was just about to finish it and then I came back on the call and Anil said, "We have created a PPT."
+Sonam Khandelwal:  I was also reading it for the first time and Deepak was asking, "What have you created?"
+Sonam Khandelwal:  I was just creating answers on the fly that this is what we discussed.
+Anil Vignesh:  Wait, wait, you did a great job. I think you did.
+Sonam Khandelwal:  No, you did a great job, actually.
+sohan naik:  Yeah, it just reminded me of my MBA days when, like, in the presentation room only we would be seeing, "Okay, oh, yeah, this is what we did."
+Sonam Khandelwal:  I think your people did detailed preparation. You discussed.
+Anil Vignesh:  Guys, I'm saying that it's not fine.
+sohan naik:  No, I was just adding that as a joke. I think Anil is doing some serious work.
+Anil Vignesh:  Sorry.
+Sonam Khandelwal:  No, no, go on, Anil.
+sohan naik:  No, no, go ahead.
+Anil Vignesh:  No, no, I mean, where are those transcripts? Where are those? The Claude saying that it can't find the transcript.
+Sonam Khandelwal:  User interviews.
+Abhinav Dwivedi - ABD:  User interviews.
+Anil Vignesh:  Okay. But why can't it find it?
+Sonam Khandelwal:  Case study also I placed, Anil, outside all folders. Case study is also there. Maybe you can.
+Anil Vignesh:  No, but what I got written is template, file, teams, and the talk is for summaries.
+Sonam Khandelwal:  I think transcript another folder also I can see.
+Anil Vignesh:  Nothing in your drive mentions Deepak or shared subscription. What is that?
+Sonam Khandelwal:  Deepak?
+Anil Vignesh:  Do we have something called Deepak in the prompt?
+osho.kharbanda@gmail.com:  Yeah, Deepak mentioned in the call. We can call it shared subscription.
+Anil Vignesh:  No, no, I think omit success criteria for now as Deepak inspected. Oh.
+sohan naik:  Also, Osho, this one will have been there.
+Anil Vignesh:  Okay. Uh, okay.
+sohan naik:  I think, Anil, you can remove that Deepak instructor because does Claude know?
+Anil Vignesh:  No, no, no.
+sohan naik:  I don't know if the transcripts were submitted on Claude, so that's why I asked.
+sohan naik:  This Abhinav, this Batman वाला जो Deepak ने reel डाला था, वो Gemini वाला ही है क्या?
+Abhinav Dwivedi - ABD:  I think it is AI generated. And he has, like.
+Sonam Khandelwal:  Yes.
+Anil Vignesh:  No, no, AI generated.
+Abhinav Dwivedi - ABD:  Storytelling he has done, like how to go ahead, how to use it. So that all things he has done. But everything is, I think, AI generated.
+Abhinav Dwivedi - ABD:  Because if you have spotted that video, it says like it is AI generated.
+sohan naik:  Uh, it has crossed. I don't know how many millions of views here. We're just looking at all the videos.
+Abhinav Dwivedi - ABD:  But it is very, you can say, very minute details have been captured in those videos.
+sohan naik:  Yeah, yeah, yeah. I saw the series one, two, three, and in that series, all the minute details have been captured.
+Abhinav Dwivedi - ABD:  You see the, like, comments. You'll find hilarious, like, observations. One, in that, where he's washing his buffalo, it is like the buffalo puts his her tail and slaps the guy.
+Abhinav Dwivedi - ABD:  So it is like buffalo is, like, slapping him all the.
+Anil Vignesh:  Abhinav, just one sec. So do we have the team discussion transcripts anywhere?
+Abhinav Dwivedi - ABD:  Team discussion?
+osho.kharbanda@gmail.com:  Yes, yes, I have added that protocol call transcript.
+Anil Vignesh:  You added? Okay, it's already there right now. Try me, we can't find it for one second.
+Anil Vignesh:  Uh, it's in the user interface. Where have you added it?
+osho.kharbanda@gmail.com:  Call transcript folder.
+Anil Vignesh:  Okay, I can't find that. Oh, okay, okay, okay. Call transcript.
+Anil Vignesh:  Okay, okay, okay.
+Abhinav Dwivedi - ABD:  I can also add, Anil. Just give me, like, two minutes.
+Anil Vignesh:  Transcripts.
+sohan naik:  Yes.
+osho.kharbanda@gmail.com:  So Abhinav's kid is more enthusiastic than Abhinav.
+osho.kharbanda@gmail.com:  He is coming and asking what you're doing.
+Abhinav Dwivedi - ABD:  Tomorrow is Saturday, so it's too many rounds.
+Abhinav Dwivedi - ABD:  When he hears about AI, when he hears about AI, like, from last one month or two, three months back, then we tell him to study. He says, "बढ़ाई करके फायदा ही क्या है?
+Abhinav Dwivedi - ABD:  जब सब काम ही आई, कोई करने आए।"
+Anil Vignesh:  Yeah, that's true.
+Anil Vignesh:  Yeah, value of it. Studying education will go down.
+Abhinav Dwivedi - ABD:  Then I told him, like, to understand AI, you have to study. Like, I can understand because I have studied. Then I gave him that if you do everything for next 10, 15 days, then I'll teach you how to, like, create these roadblock videos with Claude.
+Abhinav Dwivedi - ABD:  So I'll teach you how to do, how to put those games. Now he's focused okay.
+Abhinav Dwivedi - ABD:  I'll study for next 15 days and teach me how to create.
+Sonam Khandelwal:  Nice bribe.
+sohan naik:  What's your son's name, Abhinav?
+Abhinav Dwivedi - ABD:  Athar.
+sohan naik:  Oh, nice.
+Anil Vignesh:  Athar?
+sohan naik:  Co-founder of something in the future.
+Himanshi Aggarwal:  So in our group, who else is married and have kids? I know about Sonam, I know about Abhinav, and I think Sohan, you are married. Osho has a father.
+sohan naik:  Rohit, you have two?
+osho.kharbanda@gmail.com:  No maiden kids happen after marriage.
+sohan naik:  Anil, Anil is also, I think, married.
+Anil Vignesh:  Married? Okay.
+sohan naik:  See, I have two kids. My daughter is, today has become one year old and.
+Sonam Khandelwal:  Oh, congratulations.
+sohan naik:  Yeah. It was her first birthday, but only because of office. We didn't plan anything.
+sohan naik:  So we have a puja tomorrow.
+Sonam Khandelwal:  What is your daughter's name?
+sohan naik:  So daughter's name is Kaushiki, and son's name is Kostya. Guys, let's sing a small Happy Birthday song for Kaushiki. I know she's asleep, but let's do that.
+sohan naik:  First, first, one year, yeah.
+Anil Vignesh:  Happy birthday.
+sohan naik:  Happy birthday. Kaushiki. Happy birthday to you.
+Sonam Khandelwal:  Can we use AI to coordinate our work?
+Anil Vignesh:  Rohit can use all the things.
+sohan naik:  Everybody is, everybody is Harjit Singh in this group. That's a joke.
+Sonam Khandelwal:  Yeah, and we'll realize the value when we will not be able to sleep after this.
+Rohit Dwivedi:  Sohan, like, you first day you told us, right, your voice resembles with Farhan Akhtar. Like, you want to do it, right? No, no.
+Rohit Dwivedi:  So whenever I listen to you, it actually makes me think that Farhan Akhtar is speaking. It's very much resembling.
+Rohit Dwivedi:  Like, we are listening on it, like, daily we are, like, talking to each other, right? We are listening to each other.
+Rohit Dwivedi:  And first I didn't realize unless you said. But then, like, it is kind of a shock.
+Rohit Dwivedi:  And every time you say, it appears that you maybe can Farhan Akhtar.
+sohan naik:  No, I've genuinely done some crimes also. And it's fun sometimes.
+Sonam Khandelwal:  And guys, like, do you all now recognize each other's voice? But who's speaking?
+Abhinav Dwivedi - ABD:  We can try that in another session.
+sohan naik:  I think I sometimes get confused with another land because sometimes.
+Anil Vignesh:  Really?
+sohan naik:  Because. Say something.
+Anil Vignesh:  Hi, Sonam. How are you doing?
+Sonam Khandelwal:  No, yeah, Anil and Vikas have very different voices.
+sohan naik:  I didn't say something, Anil.
+Anil Vignesh:  No, I've got it.
+sohan naik:  Same sentence. Say, "Hi, Sonam." Say, "Hi, Sonam," only.
+sohan naik:  It's like it's comparable.
+Sonam Khandelwal:  It's like hi.
+Anil Vignesh:  Yeah.
+sohan naik:  Have you watched Ravi Kishan and Akshay Kumar episode?
+Sonam Khandelwal:  I just watched it today morning.
+sohan naik:  Crazy. I saw the reels, but I have to watch it. It's happening in the hall, but I'll watch it later.
+sohan naik:  It's crazy. It's too much fun.
+Anil Vignesh:  Watch this.
+Sonam Khandelwal:  Dude, I travel half of the time. That was when Akshay Kumar called Twinkle Khanna and she picked up the phone and started dancing.
+sohan naik:  Yes, are you. Now you'll work for free. What is this?
+sohan naik:  What will happen? Who sings bhajan?
+sohan naik:  You're Anoop Jano or what? It's close.
+sohan naik:  At least close by washroom door. बाहर हो गया अभी।
+sohan naik:  But no, no, Anil, because ours तो same नहीं लग रहा है यार. It's different.
+sohan naik:  My bad.
+Anil Vignesh:  I think we are all going crazy due to lack of sleep.
+sohan naik:  Sorry?
+Anil Vignesh:  I think the lack of sleep is affecting all of us.
+sohan naik:  Yeah, I don't know what to do.
+Anil Vignesh:  Guys, I think this is much better talk.
+Sonam Khandelwal:  Happy first birthday.
+Vikas B:  I told my boss to give me work from home because I'm not able to focus on my work. Then he's like, "Did I tell you to join the course?"
+Abhinav Dwivedi - ABD:  You told him that you have joined the course.
+Anil Vignesh:  I told him.
+Rohit Dwivedi:  I haven't told anyone. So yesterday, like, one of my colleagues, like, came to know that I have got a Claude subscription. Suddenly he's asked, "Are you doing any certification?"
+Rohit Dwivedi:  I told him, "No, no, no, I am not doing any certification. I just got I just for playing with Claude, I just got a subscription."
+Rohit Dwivedi:  That's it. No, no, you tell me what are you doing.
+Rohit Dwivedi:  I'll follow the same. I am not doing anything, yeah.
+Anil Vignesh:  Crazy.
+Anil Vignesh:  I think it's almost 10.
+Keerthi Sagar:  Yeah, I was just reading through first few points. I'm not getting concentration, but one thing. Can you go to that 4.4 section?
+Anil Vignesh:  You read that much?
+Sonam Khandelwal:  No, no, I didn't read. I was just.
+Anil Vignesh:  No, this is a new one. This is a new one. Okay, this is the one which Osho.
+Sonam Khandelwal:  Oh, this is new one. I understood.
+Anil Vignesh:  Yeah, yeah. I think it's much better, I guess. The other one is.
+Sonam Khandelwal:  Can you share the link on the chat?
+Anil Vignesh:  Yeah, I don't think it's done. I think it's just finishing up.
+Keerthi Sagar:  Because what I wanted to say is that competitor analysis, they are mainly focusing on this, our solution, like, coaching things. But till that point, we have not mentioned about that solution. I guess I didn't read every word by word, but.
+Anil Vignesh:  Yeah, I've shared the link. Just try if you have access there.
+Sonam Khandelwal:  Yeah, it's opening.
+Anil Vignesh:  Okay.
+sohan naik:  I think yes, Anil, can access.
+Sonam Khandelwal:  I also can access.
+Anil Vignesh:  But I think it's very explicit. It is not giving a solution. We chose it from the 10 things.
+Keerthi Sagar:  I think scope the problem space. Students have an admit need to access professional. That is our solution only, I guess.
+Keerthi Sagar:  Coaching fitness together, play space. Then I think it's fine.
+Keerthi Sagar:  Maybe I didn't read that.
+sohan naik:  Sorry, guys, one question. So every header is supposed to be submitted or only two, three headers? I think Deepak was mentioning.
+Abhinav Dwivedi - ABD:  Till point number 20, I think. Where it says.
+Anil Vignesh:  Before solution, I guess he said.
+Abhinav Dwivedi - ABD:  Yeah.
+Keerthi Sagar:  And solution also, I think he mentioned one pager we have to give, right? Something on that.
+Keerthi Sagar:  How many pages are there?
+Abhinav Dwivedi - ABD:  Till success criteria only.
+sohan naik:  Anil, did it give any prompt for the flowchart? Like for scope down, there is a flowchart and things like that, or it came up with its own?
+Anil Vignesh:  I'm not sure, to be honest. I had given it on the other one.
+sohan naik:  No, just for my knowledge I'm asking. Nothing else.
+Sarin Sudhakaran:  Anil, I shared another file, bro, on WhatsApp. Check if that can add more context. But yeah, if it used that also.
+Sarin Sudhakaran:  It has all our call transcript also. Like our discussions.
+Anil Vignesh:  Okay. Yeah, I'll give that.
+Abhinav Dwivedi - ABD:  What for dinner? What's for dinner? Oh my god, that's how they got the name.
+Abhinav Dwivedi - ABD:  What's for dinner? Oh my god.
+Anil Vignesh:  Anybody reviewing it?
+Abhinav Dwivedi - ABD:  Yeah, I'm just reading through it.
+Anil Vignesh:  Okay.
+sohan naik:  Yeah, I'm reading the proper one.
+Anil Vignesh:  Guys, how many pages is it? I think maximum 15 pages, right? As per the.
+Abhinav Dwivedi - ABD:  Yes.
+Sonam Khandelwal:  Yeah, that's what I was thinking. I cannot see pages here as in separation, like.
+Anil Vignesh:  My only concern is this does not, I mean, this looks very good, but doesn't have our primary research and all those things, right? That's it? This looks very focused on, and ideally it should be like this, but.
+Sonam Khandelwal:  We had so many numbers and all, right? All those are added here. Like some research numbers.
+Anil Vignesh:  Yeah, I think this is more of a refined version where, I mean, this is very, I would say, focused on what we finally decided.
+Abhinav Dwivedi - ABD:  Sure. The prompt, like, the document which Deepak has shared, just give it a prompt that to use that particular template. And we can exclude whatever content is there in it.
+Abhinav Dwivedi - ABD:  Then fit it.
+sohan naik:  Yeah, I think Anil has done that, no?
+Sonam Khandelwal:  This is the same template, I guess, but.
+Abhinav Dwivedi - ABD:  But staple mapping, like, those things are not there, right?
+Anil Vignesh:  No, the last one I shared is based on what Osho's prompt. He's given a prompt, right?
+Abhinav Dwivedi - ABD:  Okay, I did.
+Anil Vignesh:  Based on that. So it's very focused. I mean, there are, like, proper guardrails and instructions, right?
+Anil Vignesh:  So that's why it's very refined.
+Abhinav Dwivedi - ABD:  Okay, I'll refresh it. Maybe if it's old instance or not.
+sohan naik:  Sorry, just one question. The prompt which Osho gave, and the document which Deepak gave, both were there in your prompt, right?
+Anil Vignesh:  Yeah, yeah, yeah. Those things are there.
+sohan naik:  So now your question on the primary research, we only have the research findings. This is point number 12. Will that suffice?
+Anil Vignesh:  Yeah, I think now it's, I think I will ask it to include a bit more. I think it's the cloud is sort of changing some bits and pieces.
+Abhinav Dwivedi - ABD:  Anil, which model are you using?
+Anil Vignesh:  Sorry?
+Abhinav Dwivedi - ABD:  Which model are you using?
+Anil Vignesh:  Opus.
+Abhinav Dwivedi - ABD:  5.5.
+Anil Vignesh:  5.5.
+Abhinav Dwivedi - ABD:  I got Bharatanatyam.
+Anil Vignesh:  No, I think now it's adding more things, I guess.
+Abhinav Dwivedi - ABD:  I'm not hungry.
+Anil Vignesh:  If anybody have fable, feel free to write out that also.
+Abhinav Dwivedi - ABD:  I have fable, bro. Complete fable.
+Anil Vignesh:  Try to just ask it to give us something.
+Abhinav Dwivedi - ABD:  Yeah, that's that PRD is the first one I shared is from.
+Sonam Khandelwal:  I have shared one with fable as well.
+Sarin Sudhakaran:  Yeah. So the first one I shared is with fable only. In WhatsApp it is there, right?
+Sarin Sudhakaran:  And I think this link, but this is not from Osho's prompt. From Osho's prompt, it's taking a bit of time.
+Sonam Khandelwal:  Okay, so I've shared one version in fable with my prompt. It's still basically working on it.
+Anil Vignesh:  Okay.
+Sonam Khandelwal:  But WAP version is there.
+sohan naik:  The document looks okay. I mean, good. It is for me.
+Sonam Khandelwal:  I pasted that content into, like, a Google Docs.
+Sonam Khandelwal:  I can see 25 pages.
+Anil Vignesh:  Okay.
+sohan naik:  So can you put a blank Word doc and say that, as per this aspect ratio, make a 15 page of it?
+sohan naik:  Guys, what else? What's happening?
+Abhinav Dwivedi - ABD:  I was searching for this Aethelio and Spotted, which it showed in the document, right? The manage operators, Aethelio and Spotted, it's mentioned in the document, right? Who organize multi-sport programs.
+Abhinav Dwivedi - ABD:  I was just searching that how they operate.
+sohan naik:  And the target size, the target market size is pretty less, what I understood.
+Abhinav Dwivedi - ABD:  Mostly, like, they are focused on sports, right? So in that case, it needs to have big amenities in terms of badminton court, cricket pitch, all those.
+sohan naik:  Totally.
+Sonam Khandelwal:  Shall we try texting Deepak on WhatsApp? If he is going to join or not.
+Anil Vignesh:  Wait, wait, having given it five more minutes, I'll just ask him to bring it down to 15 pages.
+Sonam Khandelwal:  Here, the document which I think Anil shared, I just see one gap over there. It's not clearly mentioning out that, you know, why we came to this particular solution as a conclusion.
+Anil Vignesh:  Yeah, yeah.
+Sonam Khandelwal:  And the whole discussion that we did around the effort, impact, ROI matrix, because obviously it's not covered in any of the documents. So that's not coming out in the PRD.
+Anil Vignesh:  Yeah.
+Sonam Khandelwal:  Could you give the transcript maybe, like, our discussion transcript?
+Anil Vignesh:  No, what? I haven't given it. So it is making some changes.
+Sonam Khandelwal:  Oh, that he gave, right?
+Anil Vignesh:  Yeah, yeah. And I also added that sheet also. I've given it.
+Anil Vignesh:  Let's see what changes it makes.
+Abhinav Dwivedi - ABD:  But we have not given today's transcript now. We wanted it yesterday. We have given only thing yesterday.
+Sonam Khandelwal:  Maybe if we don't have the transcript, we can just add it in the prompt that, you know, this is how the solution is derived and this particular process can be captured.
+Abhinav Dwivedi - ABD:  Is my screen visible?
+sohan naik:  So keep that effort ratio. Yes, Anil.
+Anil Vignesh:  This is fabulous.
+Sarin Sudhakaran:  Yeah, is my screen visible? I think in some of the interview, I think we said learning, coaching, hobby, and sport. We have scored as 9 and 9.
+Sarin Sudhakaran:  And this is from the Excel, I think, we did, right?
+Anil Vignesh:  Okay. Yeah, yeah.
+Abhinav Dwivedi - ABD:  So, yeah, it says that.
+Abhinav Dwivedi - ABD:  My question was that
+sohan naik:  this numbers are there, but do we also want to give a storyline on why this is 10 and 9?
+Abhinav Dwivedi - ABD:  Yeah, yeah.
+sohan naik:  Maybe. I think, Saren, you are using Fable, right? Or Anil, you?
+Sarin Sudhakaran:  I'm using Fable only, but the amount of data it has to crunch, I think it's a lot of time. It will take a lot of time, bro.
+sohan naik:  Okay.
+Anil Vignesh:  Should we try with Gemini Neo? I think Deepak's a big fan of Gemini's Neo, right?
+Abhinav Dwivedi - ABD:  Yeah, feel free to. If you have access, feel free to do it. Then we'll combine both the reports.
+sohan naik:  I think Abhinav would have access, right?
+Abhinav Dwivedi - ABD:  Yeah, I have. I have it.
+Sonam Khandelwal:  Actually, we can do that. We can upload Claude's PPT and then ask it to refine it with better reasoning.
+Anil Vignesh:  Yeah.
+Sonam Khandelwal:  I mean, like.
+Abhinav Dwivedi - ABD:  Give me the link to the, okay, I have a link. I'll just try it.
+Anil Vignesh:  मतलब दिमाग यूज़ करना इतना मुश्किल हो रहा है ना?
+Sonam Khandelwal:  Seriously.
+Anil Vignesh:  Can we have the other one? ChatGPT also saw it as 6.1, 6.2. And that's available in the party.
+Abhinav Dwivedi - ABD:  Yeah, I have. I have ChatGPT.
+Sonam Khandelwal:  He has everything, I guess.
+Anil Vignesh:  Dude, how much is your AI bill?
+Abhinav Dwivedi - ABD:  ChatGPT, it was free, right? Last year when in December the offer came, right? For one year it was free.
+Anil Vignesh:  Yeah, yeah. ChatGPT Plus one. Ah, okay.
+Anil Vignesh:  But do they give the friendly models in that? Only in Pro, right?
+Abhinav Dwivedi - ABD:  I have to check that. I didn't check that extensively.
+Anil Vignesh:  Yeah, Plus 7 I also have, but I think they have limited.
+Abhinav Dwivedi - ABD:  How do I download this from this link, the Claude one?
+Anil Vignesh:  Export it. Ah, in the right tab, you have Export. Ah, Export.
+Anil Vignesh:  Take the MDF and mark down the letters. It's easier for them to read.
+Anil Vignesh:  Okay, it has updated categories for some findings, persona.
+Anil Vignesh:  Notes on the 26th November session is still missing. That's yesterday.
+Anil Vignesh:  Okay.
+sohan naik:  Anil, how would I come to know that what is the .md file once the link is open? Whatever you shared.
+Abhinav Dwivedi - ABD:  Yeah, how to, like, navigate from that link to download MD file.
+Anil Vignesh:  One sec.
+sohan naik:  Open desktop.
+Anil Vignesh:  So this one now, from one sec.
+Abhinav Dwivedi - ABD:  It is here because it's owned in your account. The link which you have shared, we do not see this option.
+sohan naik:  Right, so yeah, we don't have the, oh, wait.
+Anil Vignesh:  We will keep it there. You guys are logged, okay? Not visible for you?
+Anil Vignesh:  Anyone needs the link?
+Abhinav Dwivedi - ABD:  I'll share the screen. I'll show you.
+sohan naik:  So only owner or manager can edit it.
+Anil Vignesh:  Okay, then I'll just.
+Sonam Khandelwal:  What are going to be the next steps once this discovery document is finalized?
+Abhinav Dwivedi - ABD:  I think preparing the skit.
+Sonam Khandelwal:  PPT, what are we going to exactly?
+Abhinav Dwivedi - ABD:  Not PPT, but I think he mentioned that there should be a skit, not PPT.
+Sonam Khandelwal:  No, but we'll at least still, we'll present something, right? Skit would support the presentation.
+Sonam Khandelwal:  We'll use this document and create one PPT.
+Sonam Khandelwal:  That's a fairly easier thing to do once we finalize on the PRD piece.
+Anil Vignesh:  So guys, now it's like 12 pages.
+Sonam Khandelwal:  12 pages, okay.
+Anil Vignesh:  Right.
+Sonam Khandelwal:  How much was our maximum? 15? What was told?
+Anil Vignesh:  Yeah, yeah.
+Sonam Khandelwal:  Yeah, 15.
+Anil Vignesh:  But this is not the, oh, this is the Opus one, okay. I just tried to make it small.
+Abhinav Dwivedi - ABD:  Do you have any.
+Sonam Khandelwal:  Are you trying with Fable also, or?
+Abhinav Dwivedi - ABD:  Do you have any prompt you want to give in Gemini for this?
+Anil Vignesh:  No, I haven't really.
+Abhinav Dwivedi - ABD:  I'm just writing a review and refine this document.
+Anil Vignesh:  Yeah, yeah, yeah.
+Abhinav Dwivedi - ABD:  Any, like, within 15 pages?
+Anil Vignesh:  Yeah, yeah.
+osho.kharbanda@gmail.com:  So Abhinav, एक minute रुको. I can give you a better prompt. Also, just give Gemini access to all the previous files.
+osho.kharbanda@gmail.com:  But it's saying like I have to ask the previous files other than this? Yeah, no, no, just give it access to previous file as well so that it has complete context.
+Anil Vignesh:  Okay.
+Anil Vignesh:  Please check the, if someone reading it, check the 7th session. I think that's a big gap we need to close.
+Anil Vignesh:  And I'm not adding intent. Primary research has come up here, but.
+Abhinav Dwivedi - ABD:  Okay, I've shared the prompt, Abhinav.
+Anil Vignesh:  Abhinav, maybe just remove the work reference from it.
+Abhinav Dwivedi - ABD:  Okay.
+Anil Vignesh:  Then my Anil's booster reference, maybe I'll share. Oh, this is based on, okay, you are giving. Did you got today's transcript also?
+Abhinav Dwivedi - ABD:  Sorry, Anil, can you please repeat?
+Anil Vignesh:  I mean, do we have today's transcript also? Because I think.
+Abhinav Dwivedi - ABD:  Yeah, yeah, I'm adding it. I'm adding it. I'm adding it on the same folder.
+Anil Vignesh:  Take it, take it. Then it's fine.
+Abhinav Dwivedi - ABD:  Just give me two minutes more.
+Abhinav Dwivedi - ABD:  So new hostile in Mumbai or came to Pune?
+sohan naik:  I came in. Yesterday I was in Pune. And yesterday night I went to Amritabad, now in Mumbai.
+sohan naik:  And sometimes I've been to Pune.
+sohan naik:  But Pune is sundown now? It's becoming cold?
+sohan naik:  Because I did not feel any cold weather there.
+Abhinav Dwivedi - ABD:  Last year also Pune was cooler than Mahabaleshwar.
+sohan naik:  Oh, is it?
+Abhinav Dwivedi - ABD:  This time also, like, the minimum temperature dropped to 12 in one of the days at night.
+sohan naik:  That's good, yeah. I don't think for Mumbai it doesn't go below 20, 21.
+Abhinav Dwivedi - ABD:  Yeah, maximum.
+sohan naik:  Yeah, that would be okay.
+Abhinav Dwivedi - ABD:  In that it is winters in Mumbai, you have all the wool and stuff. People are wearing.
+sohan naik:  So my girls, if they actually go to Delhi or Goregaon, they would need multiple layers of clothes. Based on, they wear one layer of hoodie or a sweatshirt.
+Abhinav Dwivedi - ABD:  So Abhinav, I've added today transcript. Oh, no, it just gave me output as a share. I didn't add a transcript.
+Abhinav Dwivedi - ABD:  Okay.
+sohan naik:  Also, is the Neo model better than Fable or Gemini's?
+Abhinav Dwivedi - ABD:  I have not tried Neo. I don't think. I think Hydrogen is better.
+sohan naik:  Which is better? Hydrogen?
+Abhinav Dwivedi - ABD:  Hydrogen would be on the same level. Neo would be closer to Opus, I think. But I'm not.
+Rohit Dwivedi:  I don't know. Like, I was watching a video and, like, the people are saying, like, these are the videos of Technical History. They are saying anti-gravity is a very good.
+Abhinav Dwivedi - ABD:  Oh, the Neo Hydrogen, yeah.
+Anil Vignesh:  They are saying, like, it is built, you use kind of like a competitor to Claude Code and Codex.
+Anil Vignesh:  I think Gemini's main, I mean, advantage is their research is better in Gemini. They have this Google's search and all those tools connected, right?
+Anil Vignesh:  So Claude, if you search, not that great, actually. Gemini has a better job in research and all.
+Anil Vignesh:  Claude is good at coding, those kind of tasks.
+sohan naik:  So why I ask? Because I'm just thinking, I only have Claude code, sorry, Claude subscription. Others, if I have to put in, then it becomes an expensive recurring expense.
+Abhinav Dwivedi - ABD:  अभी don't search. अभी बहुत ज्यादा difference नहीं होगा.
+sohan naik:  और I think, Abhinav, I can buy a Jio SIM, right? When we.
+Abhinav Dwivedi - ABD:  They have stopped.
+Anil Vignesh:  They have stopped. They are not offering it anymore.
+Abhinav Dwivedi - ABD:  So what do you.
+Anil Vignesh:  Last month only they started. So what do you guys use for the photos, Google Drive, and all? They're limited in storage, right?
+Anil Vignesh:  So I bought Google one. Google can, I think, add up to 5, 6 pages.
+Anil Vignesh:  So in my family, I just bought one plan. So me, my wife, my brother-in-law, everyone is using that.
+Anil Vignesh:  So there you get all the Gemini plus YouTube plus the extra storage and everything.
+Abhinav Dwivedi - ABD:  I heard that first. Then when Jio came, so what I did is it canceled our subscription and refunded my amount. And then.
+Anil Vignesh:  Oh.
+sohan naik:  Anil, how much is that for? The shared Google Drive actually used.
+Anil Vignesh:  Yeah, let me check.
+sohan naik:  I'll just calculate. If I have to buy each of the subscription, it will cost around 6 to 9 thousand per month.
+Anil Vignesh:  Oh, it's not that much. Are you sure about? Let me just.
+sohan naik:  No, no. I'm saying individual apps.
+Anil Vignesh:  Google One plan is 1950 per month.
+sohan naik:  How much? 500?
+Anil Vignesh:  5 TB.
+sohan naik:  5 TB.
+Anil Vignesh:  5 TB.
+sohan naik:  Yeah, it's basically same as Claude. Claude is 1990.
+Anil Vignesh:  Hmm.
+sohan naik:  So this one will give you more. I'll check this out.
+Sonam Khandelwal:  Can we check with Deepak if he would be coming back on the call?
+Abhinav Dwivedi - ABD:  I just sent the Gemini version.
+Anil Vignesh:  I just want to ask, like, Deepak has saying, right, this is kind of a group document, right? As a group.
+Abhinav Dwivedi - ABD:  Yeah.
+Anil Vignesh:  So we have to submit this in LMS as well because.
+Abhinav Dwivedi - ABD:  We have to submit the discovery doc in LMS. This will be the from group, right? Discovery part, I think we have to complete.
+Abhinav Dwivedi - ABD:  That's what I understood.
+Anil Vignesh:  So, like, this is what we are doing, right? A discovery. So this document, all of us have to submit in LMS as well?
+Abhinav Dwivedi - ABD:  There's only one doc, right? These are the, is there a doc different?
+sohan naik:  No, I think there is only one doc which anybody from our team can submit.
+Anil Vignesh:  Yeah, yeah, single file.
+sohan naik:  Okay.
+Anil Vignesh:  Okay.
+sohan naik:  So Abhinav, you want us to go through the document which you shared now?
+Abhinav Dwivedi - ABD:  Yeah, yeah, we can. It has a few of the discrepancies also, which it has referenced from the Claude version. So I think it should be there.
+sohan naik:  That's been written anywhere in the doc, ya phir? I mean, it's highlighted or?
+Abhinav Dwivedi - ABD:  Hmm, right. We'll just see if we can paste that.
+Abhinav Dwivedi - ABD:  Sonam, you're having your hands up.
+sohan naik:  Sorry, sir, is there a question?
+Abhinav Dwivedi - ABD:  Hi, has Sonam had a hand up or, like, I think it was blinking the tab.
+Sonam Khandelwal:  No, my hand is not up.
+Abhinav Dwivedi - ABD:  Yeah, okay.
+Sonam Khandelwal:  I was just reading through the document which Abhinav shared.
+Abhinav Dwivedi - ABD:  Yeah, yeah.
+Sonam Khandelwal:  Which is the latest document, the one you shared, Abhinav?
+Abhinav Dwivedi - ABD:  That is from Gemini. So we can, like, cross-reference and then see which one we want to.
+Sonam Khandelwal:  No, in the document in weekly space only, there are, like, it's clearly mentioned the space with the most evidence, S625 points was dropped with no recorded reason. So the idea closest to this focus got what? Okay.
+Sonam Khandelwal:  Because that's the only missing part where we are not able to explain that why we have come to this. In terms of all the quantitative or the numerical data, we have never voted or asked for this solution.
+Abhinav Dwivedi - ABD:  I think it came out because it was, like, non-CAPEX revenue. Most of them had high CAPEX.
+Sonam Khandelwal:  That piece we'll have to add maybe. Maybe after week links or something. That this came out with that effort, reach and impact matrix, something that we use, no?
+sohan naik:  Yeah, yeah. So I think what we can add here is, and MP understand, one is the less CAPEX, that is one. Second is the distribution, where the behavior change is not happening here.
+sohan naik:  I mean, that's what I feel. And maybe if there are a couple of more things.
+sohan naik:  What do you think, guys?
+Sonam Khandelwal:  I would also say that the signal of demand exists. It's just fragmented.
+sohan naik:  So Sonam, when you say signal, basically some insight, right? I mean, also Deepak also was using this word signal. So that is basically an insight only, right?
+Sonam Khandelwal:  Yeah, but it's not coming out in our exact transcripts.
+Sonam Khandelwal:  Because if that would be the case, then that link would have been established.
+sohan naik:  Right. What do you, what everybody thinks on this?
+Abhinav Dwivedi - ABD:  Link part, we need to add, like, a couple of full and at least 10-10 hour.
+Keerthi Sagar:  Yeah, maybe we'll have to specify that. Maybe I think we discussed all this yesterday only, right? Yesterday's call.
+Keerthi Sagar:  So maybe should we specify that, I mean, take that as the reference and then.
+sohan naik:  Yeah, maybe in the post, in the same prompt, we can add that to stitch the story, which gives a more, like, an inference in the end, right?
+Sonam Khandelwal:  Otherwise, we can also maybe give some pointers, maybe if that is easy.
+Anil Vignesh:  We can directly edit the document, yeah.
+Keerthi Sagar:  Ah, that also we can do.
+Keerthi Sagar:  I think we are becoming, like, always depending on AI for everything.
+Anil Vignesh:  So guys, I think first of all, let's, let's, maybe it's high time we start working on a single document. So which one should we go with? And I think let's put that in the Google Doc read and maybe put comments where we want to, let's do some manual work then.
+Anil Vignesh:  I think we have, like, a couple of versions right now.
+Sonam Khandelwal:  Hmm, I think we'll have to sit and read properly once.
+Anil Vignesh:  Yeah, but which one do we should go with? I mean, the Gemini one, how, how, what is the page size? How, how long is it?
+Sonam Khandelwal:  We didn't have one on my phone, so.
+Anil Vignesh:  And is there any, is there anyone who read both, like, just to get a comparison which one we should take?
+Sonam Khandelwal:  I have read two. The first one that you shared, and I think the last one which Abhinav has shared on WhatsApp.
+Anil Vignesh:  Okay.
+Sonam Khandelwal:  I don't see much difference between the two. At least my reading or glance, I glanced through a couple of points.
+Anil Vignesh:  Okay, okay. Sonam, did you, I think I've pasted a Google Doc that's, like, just 12 pages.
+Sonam Khandelwal:  Where? On the chat?
+Anil Vignesh:  Yeah, I just pasted once more.
+Sonam Khandelwal:  This last one Abhinav shared is also 12 pages.
+Anil Vignesh:  Okay, wait.
+Sonam Khandelwal:  No, sorry, wait. Not that. 12 pages only, okay.
+Anil Vignesh:  Okay.
+Sonam Khandelwal:  I think that is 14 pages.
+Anil Vignesh:  Ah, that's also fine. I mean, 14 is also okay. 15 is still a bit, so maybe just, so maybe from one of these we can choose and, like, read through it, start editing over, and maybe add things as we think is questioning.
+Sonam Khandelwal:  Can see Deepak has joined. Hello, Deepak.
+Anil Vignesh:  Deepak!
+sohan naik:  Yo.
+Anil Vignesh:  Hello. Hey, Deepak.
+Sonam Khandelwal:  Hi, Deepak.
+sohan naik:  Hey, folks.
+Anil Vignesh:  Sorry.
+sohan naik:  Hi, Deepak.
+Sonam Khandelwal:  We are generating multiple versions of PRDs using different models.
+sohan naik:  Okay.
+Anil Vignesh:  हाँ, ठीक है। Multiple versions or are you kind of.
+Sonam Khandelwal:  As in using different models, same data.
+Anil Vignesh:  Same data, different models.
+Sonam Khandelwal:  Correct. Same data, same prompt, different models.
+Deepk Anchlia:  So I can, I can suggest one idea here. What I can do is, how many of you are using Claude Code?
+Sonam Khandelwal:  I have Claude Code.
+Anil Vignesh:  If you're using Claude Code. Claude Code in CLI, which is टर्मिनल में यूज़ कर रहे हो, ना?
+Abhinav Dwivedi - ABD:  Yes.
+Anil Vignesh:  Yeah, ठीक है। How many of you are, let's say, even if you have basic subscription of ChatGPT?
+Sonam Khandelwal:  I have.
+Anil Vignesh:  Or Neon, or Google, any other.
+sohan naik:  Yeah, yeah.
+Deepk Anchlia:  Right? So the thing is, what you can do here is, in your Claude Code, if you're using, let's say, Opus 5.5, you can give all the data to it in a sheet, and you can, and you know what will happen? If you give chunk of data at one, in one go, it will miss context.
+Deepk Anchlia:  So what LLMs do is, they will. This skim like human skim, right?
+Deepk Anchlia:  If I give you a, you know, a long as, let's say, read, you might read the first few words or the first few lines, then you might read the last few lines properly, and जो बीच का होगा, you might miss. That's, that's how human do it.
+Deepk Anchlia:  LLMs भी same करते हैं, right? So you will have to write a very concrete, you know, your prompt, and then make a fight between Claude and Codex.
+Deepk Anchlia:  Have Codex in another terminal, have Claude in one terminal. Tell Claude that this is my data, this is my finding, like the prompt I gave yesterday, right?
+Deepk Anchlia:  Similar to that prompt. And tell Claude and Codex to fight over it.
+Deepk Anchlia:  Towards the end, what you want is unbiased opinion and convert it to PRD. And then check your PRD.
+Deepk Anchlia:  It will give you a very fine version of, you know, document. Right?
+Deepk Anchlia:  Because अगर if you just give it to one model, models have bias. They, they will 100% screw up.
+Deepk Anchlia:  मतलब यहाँ तो चलो चलता है। Of course, when you are at your work, you should know about this.
+Deepk Anchlia:  Deepak, just one quick, so do we need a PRD as such or. Discovery doc is fine.
+Deepk Anchlia:  The, the version that you have right now is a discovery doc. It's not a, it's not a PRD template.
+sohan naik:  Yeah, yeah, yeah.
+Anil Vignesh:  Right? So you can get it done.
+Abhinav Dwivedi - ABD:  ठीक है। Version which we generated from Claude. So we gave it to Gemini and Neon.
+Abhinav Dwivedi - ABD:  So I gave it.
+Anil Vignesh:  Yeah.
+Abhinav Dwivedi - ABD:  We had that. So we wanted to fit into Codex as well, right? Third model.
+Deepk Anchlia:  So देखो, दो तरीके हैं। पहला तरीका is that you already generated something from Claude and then you are fitting it to some other model. तो if already bias exists, तो it can amplify bias.
+Deepk Anchlia:  The better thing is that you have data, and in a terminal session, you ask two or three models to attack your data and finalize and fight with each other, basically. So even if they have bias, the other model will try to kill the bias.
+Deepk Anchlia:  Right?
+Abhinav Dwivedi - ABD:  Yeah, but Deepak, how those two models will interact with each other?
+Deepk Anchlia:  Very simple. Very simple. It's simple.
+Deepk Anchlia:  देखो, आप क्या कर सकते हो, you can just ask your Claude to, so you will have to give permission to your agents to use terminal. Right?
+Deepk Anchlia:  Once you ask your Claude, then your Claude will say you will have to do XYZ. Just tell it that pop up this setting, right?
+Deepk Anchlia:  And I will give a command to that. है ना?
+Deepk Anchlia:  तो if you have already enabled dev mode, तब तो हो जाएगा। If you have not enabled, then it will give you basic instructions.
+Deepk Anchlia:  So you will have to go to system settings, right? वहाँ पर there is, I think, access to terminal.
+Abhinav Dwivedi - ABD:  I have Claude on terminal. Let me share my screen, maybe you can tell me.
+Anil Vignesh:  Sure, sure, sure. मुझे बस एक मिनट दो। Just एक मिनट दो.
+Anil Vignesh:  I'll be back.
+sohan naik:  Guys, can whoever will be doing it, can the person share the screen here? Because I want to know this, how we do this exercise.
+Abhinav Dwivedi - ABD:  Sorry, Sonam, can you please repeat?
+sohan naik:  I'm saying, also, if you are doing this exercise, can you share your screen and do it? I mean, yeah, yeah. Because I want to learn this part, that's all.
+Abhinav Dwivedi - ABD:  Okay, okay. Sure, sure.
+sohan naik:  Yes, I'm back.
+Anil Vignesh:  ठीक है। So let's go to, ah, let's go to Claude in CLI.
+Abhinav Dwivedi - ABD:  Yes.
+Anil Vignesh:  Oh, it's like, you have a white screen. Damn.
+sohan naik:  I, I, I don't like that.
+Deepk Anchlia:  ठीक है। So, uh, you have Claude Pro. So you will have access to Opus 5.5.
+Deepk Anchlia:  Change the model. Type slash model.
+Deepk Anchlia:  Change model to Opus.
+Abhinav Dwivedi - ABD:  Sorry, sorry, sorry.
+Deepk Anchlia:  ठीक है। Effort, keep it medium. 
+Deepk Anchlia: ठीक है। Now, uh, introduce a new terminal. Just click on file.
+Deepk Anchlia:  नहीं, हाँ, you can right-click it, है ना?
+Abhinav Dwivedi - ABD:  I have opened a terminal.
+Anil Vignesh:  Makes sense.
+Abhinav Dwivedi - ABD:  Codex command doesn't work.
+Deepk Anchlia:  No, no, no. Don't. अच्छा, तो Codex you will have to install.
+Deepk Anchlia:  Codex command, if it's not working, that it means it is, the CLI is not installed.
+Abhinav Dwivedi - ABD:  Mm-hmm.
+Deepk Anchlia:  So for, अच्छा, for, for, you know, just, just for the know of it, uh, type Claude. 
+Deepk Anchlia: ठीक है। 
+Deepk Anchlia: ठीक है। Now change the model to Fable.
+Deepk Anchlia:  Fable 5.2. 
+Deepk Anchlia: ठीक है। Any other model you have?
+Abhinav Dwivedi - ABD:  Um, I have Codex, but yeah, terminal पे नहीं है।
+Anil Vignesh:  Terminal पे नहीं है।
+Abhinav Dwivedi - ABD:  Terminal पे नहीं है।
+Anil Vignesh:  Makes sense. ठीक है, कोई दिक्कत नहीं है। So now paste your PRD का link here.
+Abhinav Dwivedi - ABD:  नहीं, नहीं, वो that is in the folder itself.
+Anil Vignesh:  Oh, it's already in the folder?
+Abhinav Dwivedi - ABD:  Yes, yes.
+Deepk Anchlia:  Case ready, ठीक है। You have created the folder. Tell, tell Fable, tell Fable that this is your case study folder.
+Deepk Anchlia:  You have a discovery doc. You have primary research data.
+Deepk Anchlia:  You have secondary research data. And just tell it that it has everything.
+Abhinav Dwivedi - ABD:  Mm-hmm.
+Anil Vignesh:  ठीक है।
+Abhinav Dwivedi - ABD:  We had created.
+Anil Vignesh:  Just write it all.
+Abhinav Dwivedi - ABD:  Prompt. I've created a prompt before.
+Anil Vignesh:  Show me your prompt.
+Abhinav Dwivedi - ABD:  This was the prompt we created.
+Deepk Anchlia:  Create discovery PRD using attached PRD template. Uh, guardrails user supplied. Makes sense. 
+Deepk Anchlia: ठीक है। Give this prompt. 
+Deepk Anchlia: ठीक है।
+Abhinav Dwivedi - ABD:  On Opus or Fable?
+Anil Vignesh:  Fable. Fable पे दो।
+Abhinav Dwivedi - ABD:  Fable।
+Anil Vignesh:  ठीक है। ये prompt दिया। अभी prompt paste, paste करो सिर्फ।
+Abhinav Dwivedi - ABD:  Mm-hmm.
+Deepk Anchlia:  ठीक है। Now tell it that to create, in order to create this discovery document. 
+Deepk Anchlia: ठीक है। You will create a high-level plan first. Right?
+Deepk Anchlia:  And Opus in another terminal is going to work as adversarial reviewer and attacker. Ideally तो दो मॉडल, एक मॉडल review करना चाहिए, एक मॉडल attack करना चाहिए।
+Deepk Anchlia:  But ठीक है। We will, uh, use both. 
+Deepk Anchlia: ठीक है। Full stop. Then tell it, you will have to defend your guards, whereas the role of Opus 5.5 is to critically attack on every assumption, every bias, every failure node which we have put here. 
+Deepk Anchlia: ठीक है। Have you also given your, the link that I gave you, that PRD link?
+Abhinav Dwivedi - ABD:  Yes.
+Deepk Anchlia:  ठीक है। Then you can say, towards the end, I want the finalized version with second-order effect considered in the discovery doc already present in the folder. 
+Deepk Anchlia: ठीक है। Paste कर दो।
+Abhinav Dwivedi - ABD:  Okay. एक सेकंड। I just want to make sure I have this one with Opus.
+Abhinav Dwivedi - ABD:  यहाँ पे भी Opus ही है, sorry। Model change करना पड़ेगा।
+Anil Vignesh:  Model change कर दो।
+Abhinav Dwivedi - ABD:  Let me copy all of it.
+Deepk Anchlia:  Can you paste the prompt on chat also?
+Abhinav Dwivedi - ABD:  Oh, okay. I will paste it on chat. That would be better.
+Abhinav Dwivedi - ABD:  ये usage credit मांग रहा है।
+Anil Vignesh:  Okay यार, ठीक है। Usage credit है आपके पास?
+Abhinav Dwivedi - ABD:  Let me check. I'm not sure.
+Anil Vignesh:  आप Pro plan पे हो ना?
+Abhinav Dwivedi - ABD:  Pro पे है, but ये पहले Claude कुछ data था ना, top-up करता था, अभी अब।
+Anil Vignesh:  हाँ, एक बार देख लो।
+Anil Vignesh:  नहीं, usage credit सही है। 
+Anil Vignesh: ठीक है, कोई और present कर सकता है, कोई दिक्कत नहीं है।
+Deepk Anchlia:  Gemini करूँ मैं present?
+Anil Vignesh:  Gemini और कौन सा है?
+Deepk Anchlia:  Gemini ही है अभी तो। नहीं, दो, दो मॉडल चाहिए होंगे। मतलब दो, दो different companies के different मॉडल चाहिए होंगे।
+Deepk Anchlia:  मैं करके दिखाऊँ? मैं अपने laptop पे करके दिखाऊँ?
+Abhinav Dwivedi - ABD:  हाँ, कर दो।
+Deepk Anchlia:  चलो ठीक है। मैं आपको एक छोटा सा sample देता हूँ। मेरे को फिर दो मिनट दो।
+Deepk Anchlia:  Let me, let me join from a new system.
+Abhinav Dwivedi - ABD:  Okay.
+sohan naik:  So for Rabinov and Ocean. That case will need at least two subscriptions, right? Like at least for these three months.
+sohan naik:  What do you guys want?
+Abhinav Dwivedi - ABD:  Um, Codex का I think I have.
+Deepk Anchlia:  Claude और Gemini चलेगा ना? मेरे पास दोनों हैं। So Deepak, should it be actually two models or can we just write prompts in such a way that different agents will use it?
+Deepk Anchlia:  Uh, I would say two models is better, dude. Because agent-to-agent still contains some bias.
+Deepk Anchlia:  And every, every harness, every, uh, company builds their agent in a certain way. Right?
+Deepk Anchlia:  Claude और Gemini चलेगा ना?
+Anil Vignesh:  Claude, Gemini चलेगा। Yes.
+Abhinav Dwivedi - ABD:  तो वो है मेरे पास। मैं share करता हूँ।
+Deepk Anchlia:  मैं तो कल बताती हूँ, पर सुनना।
+Anil Vignesh:  करो, करो। आप करो या मैं करूँ?
+Deepk Anchlia:  अरे, आप ही कर दो फिर।
+Anil Vignesh:  मैं ही करूँ। रुको, मैं ही करता हूँ। कोई नहीं, एक मिनट दो बस।
+Anil Vignesh:  Let me join here. So cantigravity would be the CLI for Gemini, right?
+Anil Vignesh:  या, PGY।
+Abhinav Dwivedi - ABD:  I don't think so possible. क्यों?
+Deepk Anchlia:  क्योंकि Nishant और Kumar।
+Abhinav Dwivedi - ABD:  तो Nishant तो home के घर जा रहा होगा ना, right? और फिर वहाँ से।
+Deepk Anchlia:  Yes.
+Anil Vignesh:  Let me।
+Abhinav Dwivedi - ABD:  मुझे doubt लगा है क्योंकि मैं पता नहीं ना कितने बजे घर जाऊँगा।
+Deepk Anchlia:  Hello, hello, hello. Can you hear me?
+Abhinav Dwivedi - ABD:  अच्छा।
+Deepk Anchlia:  या बात कर लेना उनसे।
+Anil Vignesh:  मैं hear नहीं ना।
+Deepk Anchlia:  मैं देखता हूँ। नहीं, सुनना, उससे पहले एक बात सुनना कि, uh, uh, one person might join us.
+Deepk Anchlia:  It's a one person might join us.
+Anil Vignesh:  Sure. ठीक है।
+Abhinav Dwivedi - ABD:  Yeah, just a heads-up.
+Anil Vignesh:  Let me present.
+Deepk Anchlia:  Yeah. Okay, so सुनना, यहाँ पे तीन-तीन लोगों की जगह खाली है। तो तुम Raj को drop करेगा क्या?
+Deepk Anchlia:  अगर उससे बात कर ले, वो ये बोल रहे हैं office वाले।
+Anil Vignesh:  Can you see my screen?
+Abhinav Dwivedi - ABD:  बुला लो उसको।
+Deepk Anchlia:  हाँ, कहाँ drop करना है?
+Abhinav Dwivedi - ABD:  Not yet.Speaker 1: There is no fit for having 150 grams. I used to, you know, when I— even when I used to take high amounts of protein, which is 2 grams of my body weight, right? Then also there was no significant difference, right?
+Speaker 1:  So most of it is channeled around, you know, क्योंकि फिटनेस प्रोडक्ट है। फिटनेस प्रोडक्ट विल सेल बाय इटसेल्फ, राइट?
+Speaker 1:  सो वी आर— we are just getting fooled, और क्या?
+Speaker 2:  True, that. And most of it also is around, like, there are certain habits which are now created. Like, I was a breakfast person.
+Speaker 2:  I— I'm still, but now I just, like, I stick to maybe a protein shake for breakfast. But I was the person, like, who cannot operate without food in the morning.
+Speaker 2:  I need my breakfast. That has changed in the last 6, 7 months while I was trying to lose postpartum weight.
+Speaker 2:  So that's when I started skipping breakfast and sticking only to protein shake. And I can, like, now survive till 1:30 PM.
+Speaker 1:  Hmm, yeah.
+Speaker 2:  But are you vegan?
+Speaker 1:  Yeah, I— I tried. I tried for a very long time. I— I was almost vegan for 4 years.
+Speaker 2:  Okay.
+Speaker 1:  But however, when I was vegan, I— I was feeling the best.
+Speaker 2:  Vegan or vegetarian?
+Speaker 1:  Vegan, vegan.
+Speaker 2:  Oh.
+Speaker 1:  Currently. Now I am vegetarian, right? I used to.
+Speaker 1:  So I tried multiple diets. I tried fully carnivore diet, then it was proper non-vegetarian diet, then it was, you know, uh, went on vegan.
+Speaker 1:  I tried vegan. I thought, you know, I will not be able to sustain it.
+Speaker 1:  However, it went on for 4, 4 and a half years. That was the best, best time.
+Speaker 1:  Then vegetarian. Because vegan khana, यार, it's— you will have to arrange.
+Speaker 2:  Availability also becomes an issue, ना?
+Speaker 1:  Availability is an issue, yeah. That's— that's the only thing. But if given any choice— पर देखो, मेरे साथ प्रॉब्लम ये है कि I cannot eat घर का खाना daily.
+Speaker 1:  I have this, uh, we have this cook at our place, right?
+Speaker 2:  Oh, boblo.
+Speaker 1:  Right? We can't eat home. दोनों के दोनों, they— they eat उन्हीं का खाना, but I can't.
+Speaker 1:  I have to, you know, have this choice कि I can order whenever I want to order, right? So उसमें vegan खाना is extremely hard.
+Speaker 1:  Right? So that's why I moved towards more vegetarianism.
+Speaker 2:  Nice.
+Speaker 3:  तू इमोशन सेशन सुनके ही मुझे भूख लग गई, यार।
+Speaker 1:  I— I—
+Speaker 3:  मुझे भी लग रहा है।
+Speaker 1:  हाई मेटाबोलिक रेट।
+Speaker 2:  No, but I— I was suggesting that if you feel hungry, and like now, because we are sitting till late night, then.
+Speaker 1:  Hmm.
+Speaker 2:  Like, just drink chia seed water. It keeps you full, you don't feel hungry, and technically you are taking zero calories.
+Speaker 1:  No, no, I—
+Speaker 3:  No, chia seed has high calories because it has high fats, ना?
+Speaker 1:  Yeah, yeah, it's— it has high soluble fats, but.
+Speaker 2:  But it— but it keeps you fuller. And, like, compared to anything you are munching on at midnight.
+Speaker 1:  100%. 100%. Because it has fats, ना?
+Speaker 1:  देखो, fats will always keep you full. That— that is the work of, uh, of a fat, right?
+Speaker 1:  लेकिन fat में, per gram of fat has 9 kcal, which is almost more than double of carbs and protein. So better thing to do is have a protein shake.
+Speaker 1:  It will satiate you. लेकिन मेरे को लगता है, chia seed वाला is much better option because it also gives you fiber.
+Speaker 1:  Yeah.
+Speaker 1:  पर पता है क्या होगा, देखो, अगर जैसे ही if, देखो, अब मैं प्रॉब्लम बताऊँ, प्रॉब्लम पता है क्या है? Problem is very simple.
+Speaker 1:  Even if I take a 5-10 calorie thing, ना, in my mind it is like that I have eaten a calorie. And if I have even eaten 5 calories, then why not 500 calories?
+Speaker 1:  Right? So मेरे को फिर नींद नहीं आ पाएगी।
+Speaker 1:  मेरे दिमाग में बार-बार चलता रहेगा कि let's order something, let's order something. That is why, you know, I— I just control myself.
+Speaker 2:  Hmm, I mean, control. That's the best way to go about it, but yeah.
+Speaker 2:  Now I'm just feeling guilty. I've not been working out.
+Speaker 2:  So let's stop this conversation, right?
+Speaker 1:  Sure. So, Deepak, I also have a small framework with the red team, blue team. So, yeah, we got— I created a small one with some corrections.
+Speaker 1:  It had around 60 corrections. So it went and changed the artifact.
+Speaker 1:  Hmm. Same sort of thing.
+Speaker 1:  Uh.
+Speaker 3:  That— that is cool, यार. I think you should share it with everyone.
+Speaker 1:  Uh, sure, but the model thing I have not done. It's— it's same model only. I mean, it's load-only.
+Speaker 1:  Between Sonet and Opus. But I have not done the across vendors.
+Speaker 4:  Yeah. Uh, Deepak, I have a question.
+Speaker 1:  Hmm.
+Speaker 4:  How do we handle the handoff between them?
+Speaker 1:  Handoff between them, मतलब?
+Speaker 4:  मतलब, let's say कि what is attacking? After it's done, it's tell me to go back to orchestrator and type it to continue. And orchestrator is done, and it tell me to go back to attacker and tell it to continue.
+Speaker 1:  No, so you will be out of this. That is human out of the loop. That is why the orchestrator is managing everything.
+Speaker 1:  You don't have to do anything, right? Table will manage everything, and it— and it will give you a summary that this has every— every other agent has done so far.
+Speaker 1:  And it will take some, uh, basic decisions on its own behalf. A lot of times it takes more than basic decisions, but you just have to make sure of that.
+Speaker 1:  Right? For example, I'll tell you one example.
+Speaker 1:  Right? I was creating this video for my YouTube channel, and I asked it to upload.
+Speaker 1:  Now, uh, I asked it to use Claude in Chrome. You know what it did?
+Speaker 1:  Claude in Chrome, uh, uploading via an agent, you can only upload up to 10 MB. So it reduced the file size automatically, just to upload.
+Speaker 1:  Right? So on day one it uploaded, and I thought, यार, the quality is not good.
+Speaker 1:  But then I thought कि मेरा इंटरनेट ही खराब होगा। Next day it started doing the same thing.
+Speaker 1:  And then I saw कि there is 10 MB return. And then I asked it, why is there a 10 MB limit?
+Speaker 1:  And then it told me, oh, this is by Claude in Chrome, and for me to upload, I have to reduce the size. Then I asked, have you ever reduced the size?
+Speaker 1:  It says, yes, I reduced the size yesterday. Right?
+Speaker 1:  So you just have to be absolute sure of it, that it is not, you know, taking decisions which— because it doesn't understand. It's like, it's very, very, very smart intern.
+Speaker 1:  Right? But who is not, who doesn't have any judgment.
+Speaker 1:  एक और, एक और example बताऊँ? चलो, uh, so I was creating a video for you guys, uh, and it was a video on— it's— you will receive that video, I think, tomorrow.
+Speaker 1:  Uh, it's a video on CLI. Right?
+Speaker 1:  So, no, it's— I think API. Right?
+Speaker 1:  You know what it does? In that video, it takes an example of the restaurant, which is a classic API example, right?
+Speaker 1:  And it shows that there is a waiter. Waiter takes your order.
+Speaker 1:  Right? You know what it does?
+Speaker 1:  It— it takes an image of some random person, some random dude on internet, and it paste in the place of waiter. And that random dude is just walking and taking orders.
+Speaker 1:  Right? Now I gave it a command that, you have to humanize this, है ना, and just show actual examples wherever you can.
+Speaker 1:  But it doesn't understand that if you put an actual human's picture in front of a waiter, right, it's actually— it's actually not good. It's degrading in nature.
+Speaker 1:  Right? So that is why today that constraint is.
+Speaker 1:  Maybe future में नहीं होगा, लेकिन ध्यान रख के करना, बस। Otherwise फैल जाएगा वो।
+Speaker 4:  Okay. Okay.
+Speaker 1:  तो, uh, जो आपका डॉक्यूमेंट है ना, डॉक्यूमेंट पे it is saying कि it has been converged. इसको सही से converge करना पड़ेगा, basically। Divergence is nice, but converged— convergence has been, you know, there is some flat nature to it.
+Speaker 1:  Some sort of that. Because it's saying you have came to childcare or something.
+Speaker 3:  Yeah, in the discussion I think there was something like that.
+Speaker 1:  Yeah. So that's why it's not coming out right in this manner. We might have to change it.
+Speaker 1:  Right? So what I'm right now doing is, I'm asking it that it— if it can give me some other, you know, uh, apart from just subscriptions, if it can give me some other opportunity options as well from your data. 
+Speaker 1: ठीक है।
+Speaker 1:  Okay, let's do this. Uh, check on the web.
+Speaker 1:  I— it's not good for web, but let's see. Similar options in China, US, South Korea, and Japan.
+Speaker 1:  Let's see what are they doing.
+Speaker 1:  Also, tell me what else.
+Speaker 3:  ठीक है। Building management तो बेकार है। Key housekeeping, home decoration, bullshit.
+Speaker 3:  We can't do this. Committee group buying।
+Speaker 3:  Child group.
+Speaker 3:  Hmm, ठीक है। Personal mastery in societies.
+Speaker 3:  हाँ, भाई, बोलना। बोलना, भाई।
+Speaker 3:  अभी मेरी क्लास चल रही है, भाई।
+Speaker 3:  अरे। Code काफी basic दे रहा है, यार।
+Speaker 3:  अपने पास data काफी enriched है नहीं। अगर मैं इसको बोलूँ, सिर्फ completely web पे ही देखना है, and look for more ideas, nuanced ones।
+Speaker 3:  नहीं, वो product— वो project manager का काम है। मेरा नहीं।
+Speaker 3:  वो product manager है। Guard में घुसने वाले project manager हैं।
+Speaker 3:  वो, वो नहीं करता।
+Speaker 3:  मेरे, मेरे guard में लोग घुसे रहते हैं।
+Speaker 3:  कब, कब। और क्या opportunity हो सकती है इसमें?
+Speaker 3:  क्या, क्या? नहीं, नहीं, अब हो गया।
+Speaker 3:  लड़कियों को hack किया उन्होंने।
+Speaker 3:  उhm, Indian, यार, एक एस्टर करके। Okay।
+Speaker 3:  ये भी हो सकता है।
+Speaker 3:  और एक मुठाई है, फिर एक और Indian उठाएगी। तो दो Indian लड़कियाँ और एक Irish लड़की उठेगी।
+Speaker 3:  लड़कियों को लिया है क्योंकि लड़के बहुत ज्यादा हैं। तो कोई नंबर match करना है ना, gender gap भी तो है।
+Speaker 3:  हो जाता, हो जाता। Payment भी मिल जाता।
+Speaker 3:  हाँ, हाँ। एक 6 महीने wait करेगा तो लोग निकलेंगे। 
+Speaker 3: ठीक है? 6 महीने, मुझे पता है कि 6 महीने वो hike। Let's see, मैं तुक्का मार रहा हूँ बस।
+Speaker 3:  नहीं, नहीं, 6 महीने next hike cycle से उठके बहुत लोग हटेंगे। क्योंकि हो गया, यार, time हो गया।
+Speaker 3:  3 साल तो हो गया सबका, ना। तो मैं जानता हूँ जो लोग actively pursue कर रहे हैं।
+Speaker 3:  तो वो सब। So Deepak, what search quantity do you want to use?
+Speaker 3:  Claude only or Gemini?
+Speaker 1:  Obviously।
+Speaker 3:  Usually Claude, यार।
+Speaker 1:  या तो निकाल।
+Speaker 3:  Claude is not bad. I would say Gemini is better।
+Speaker 1:  हाँ, तो भाई, कल शाम को मैं assignment कर रहा हूँ, ना। मैं कहीं नहीं निकल पाऊँगा।
+Speaker 3:  So Gemini is better for research?
+Speaker 1:  Yeah, yeah, yeah. Because Google has a lot of search data, right? So it can index very well as compared to Claude.
+Speaker 1:  नहीं, भाई, मैं बोल रहा हूँ ना, मेरी क्लास है। कल सुबह 6:30 to 9:30 है मेरी क्लास।
+Speaker 1:  AM, not PM। फिर उसके बाद उस कल का assignment भी submit करना है।
+Speaker 1:  और मैं ही इस बार group leader हूँ, तो मुझे ही करना है।
+Speaker 3:  So Deepak, I think what's our plan?
+Speaker 1:  Uhm, देखो, your work is done, actually, right? Where are you guys? भाई, मेरे को।
+Speaker 1:  For the first document you have shared, right, it has some fundamental gaps. So what I'm doing right now is, I'm looking for some close opportunity space.
+Speaker 1:  वो नहीं है क्या? 
+Speaker 1: ठीक है। I'll just spend more 5 minutes on it. If I find anything, then, you know, we will change our direction a little bit, which is like by 5%.
+Speaker 1:  If I don't find anything, then we will go ahead with this, and tomorrow— tomorrow's day is very, very critical. Right?
+Speaker 1:  Because tomorrow we will have to refine this document. Plus, we have to prepare our presentation for Sunday.
+Speaker 3:  I am ready to.
+Speaker 1:  And everybody has to be there tomorrow.
+Speaker 3:  मैं भेजता हूँ, देखो। मैं बना रहा हूँ।
+Speaker 1:  ठीक है।
+Speaker 3:  तो just give me like, maybe 5 minutes.
+Speaker 4:  हाँ। हम भी वही, in the same direction as well.
+Speaker 3:  नहीं, नहीं, नहीं।
+Speaker 4:  तो open point to close them. I like, I'm also trying something on my CLI, CLI।
+Speaker 3:  पूरा out of note।
+Speaker 4:  I want to share that, I want to share that question once it।
+Speaker 3:  अभी मत पढ़, जब तेरा मन होगा तब पढ़।
+Speaker 1:  हाँ, क्या, क्या?
+Speaker 1:  बाहर तो नहीं आएगी, मतलब थोड़ा सा।
+Speaker 3:  Deepak, I've posted a corrected one. If it's possible, can you run just a critique on top of that? I mean, not the entire thing, but at least.
+Speaker 1:  कैसे होगा?
+Speaker 3:  Just want to see whether it has caught the issues.
+Speaker 1:  You should have delivered value, right?
+Speaker 3:  Let me just check it once.
+Speaker 1:  100K से? भाई, 100K तो चाहिए, भाई। तो मैं क्या करूँ, बता, बिना 100K के?
+Speaker 1:  क्यों कर रहा हूँ मैं इतनी मेहनत? 100K के लिए?
+Speaker 1:  उसके बाद तो मैं खुश हो जाऊँगा।
+Speaker 3:  यार, इसने बिना— it has taken assumptions.
+Speaker 1:  भाई, वो बातें, बातें कर रहा है। वो सुन नहीं रहा, वो मैं जाके करता हूँ। देखो, opportunity space पता है कैसे मिलता है?
+Speaker 1:  The only way to find a good opportunity space is when you can, uh, show me user. भाई, मेरा हो गया, भाई।
+Speaker 1:  JPMorgan last।
+Speaker 3:  Once. This down.
+Speaker 1:  एक और, दो company आ गए। Data rent। दोनों।
+Speaker 3:  You have to find it through user behavior. That is where your interviews are very useful, right?
+Speaker 1:  हम्म, हम्म।
+Speaker 3:  सो।
+Speaker 1:  वो 900K है, पर ठीक है। Dublin में कमी है 900K की। 20 से बढ़ जाएगा।
+Speaker 3:  Do once again. If not, then it's fine. Take complaints to WhatsApp because complaint raised on my gate, get more tension. 
+Speaker 3: ठीक है।
+Speaker 1:  ठीक है, अभी नहीं। ये, ये साल तो नहीं होगा। अगले, अगले साल end तक mostly।
+Speaker 3:  ओह, sorry। User journey।
+Speaker 1:  कब तक रहेंगे, भाई? 50 साल?
+Speaker 3:  User behavior, यार। हमारा user behavior is also useful।
+Speaker 1:  तो वही, तो वही। कितने दिन और करेंगे? 
+Speaker 1: ठीक है, भाई। मैं करता हूँ। 
+Speaker 1: ठीक है। मैं, मैं कल सुबह call करता हूँ तेरे को। 
+Speaker 1: ठीक है, बताता हूँ plan है तो। ठीक है, चल, bye।
+Speaker 1:  हाँ, हाँ। हाँ, तो वही है ना, फिर गाड़ी सब चलाना है, वो सब plan करना पड़ेगा मुझे।
+Speaker 1:  Camp जाना है।
+Speaker 1:  क्यों? बस लिख के, हाँ।
+Speaker 1:  देखता हूँ, बताता हूँ, भाई, अभी कुछ और नहीं है। हम्म, चल ठीक है।
+Speaker 1:  Bye.
+Speaker 3:  बबलू's night। His wife has gone. Tomorrow he's making butter chicken and drinking beer.
+Speaker 3:  He's like, "Do you want to join?" I said, "Okay."
+Speaker 3:  I'll let you know. After talking to my problem.
+Speaker 2:  And interview data is not surfacing around this. Uh, is it also because while interviewing there was an assumption of more around security and movement inside the building?
+Speaker 3:  Yeah. Yeah. Because we don't have a lot of, you know, data around it.
+Speaker 3:  We only have 23, 24 people.
+Speaker 2:  What a waste.
+Speaker 3:  Right. So that's why it's not— it will not give you better answers for this.
+Speaker 2:  So ideally, Deepak, we should have like more data and covering like pretty much all the actors, stakeholders.
+Speaker 3:  100%. Yes. That's why at least 10% each is— it's a good number.
+Speaker 2:  I think even our interviews were a little— as soon as I said only workers, household, like that, I think maybe.
+Speaker 3:  Yeah. It has to be a little bifurcated. Right.
+Speaker 4:  So, uh, Deepak, so in that case, should we like say, uh, put like two rounds in first, trying to find few opportunity spaces, and then doing interview in that opportunity space?
+Speaker 3:  Hmm. Yeah. You first find out opportunity space and by talking to people, then you speak to scope down persona, right?
+Speaker 3:  Then you do one more, uh, talking after you have created a product. You will take it to them.
+Speaker 3:  And then you will take it and feedbacks.
+Speaker 4:  Tomorrow also we can have interviews and then submit it in this.
+Speaker 3:  No, yeah, it will be very, very hard to do. If tomorrow you have a session, right, then you will have to collate this document, and based on this document, you will have to create a skit, right? And skit creation will take time, bro.
+Speaker 3:  It will generally take time.
+Speaker 4:  The thing on the skit is like everyone has to be like presenting it.
+Speaker 3:  Yeah. Yeah. Everyone has to be there.
+Speaker 4:  How much time, Deepak? Five minutes?
+Speaker 3:  It's five minutes only.
+Speaker 4:  Batman वाली opening करनी पड़ेगी, बढ़िया।
+Speaker 3:  हम्म। साजन, साजन।
+Speaker 2:  But Deepak, in the interviews, there is a— I'm sorry, sorry, when you were saying something.
+Speaker 4:  No, no, I was saying the sajan, sajan. The Batman reel. And the wisud just came.
+Speaker 2:  Yeah. I was saying during the interviews, there are— like, it is covered that, you know, a lot of people feel that paying for maintenance is of no use. They don't use most of the amenities.
+Speaker 2:  They are only using maybe the gym or the, um, pool or those sort of things. So can we not derive this particular opportunity out of that insight that how do we make, uh, those amenities for which users are paying maintenance more?
+Speaker 2:  Uh, how do we make it more valuable for them, or how do we derive more value from that? And also, uh, if we create revenue streams for the society, it helps to bring down the maintenance cost for people.
+Speaker 3:  Yeah, actually, maintenance cost is more like society के जितने भी managers हैं, they are eating money in between.
+Speaker 2:  Ha, that is— that is the reality. And that has also come out that people don't have full, uh, clarity or trust, uh, behind how the society money is managed. That has also come out.
+Speaker 2:  And that is why a lot of owners don't pay their— they default on their maintenance for years, and there is no way to recover also.
+Speaker 4:  मेरे लिए money money नहीं है, मेरे लिए about transparency है।
+Speaker 2:  But my end of chapter—
+Speaker 3:  ये सब point valid है। हर point is valid। It's just that, uh, when it comes to things like money, like, let's take example of maintenance, right?
+Speaker 3:  Uh, a lot of maintenance will go to a fund, right? For example, if I take example of my society, I pay usually 25 to— it's between 25 to 30k every month, right?
+Speaker 3:  So in a nutshell, I'm paying almost 4 lakh rupees of maintenance every year, right? Now, out of this 4 lakh, I don't use gym, I don't use swimming pool, I don't use any court.
+Speaker 3:  Uh, there is no lift system, right? So why the hell am I even paying for this?
+Speaker 3:  I don't use any, you know, any sort of— क्या कहते हैं उसको, office space and all, कुछ भी use नहीं करता। But the thing is, a lot of this money, this goes to the people who are taking care of the whole society, right?
+Speaker 3:  Who daily clean, who guard daily. Every, you know, every house has— every two house has one guard, right?
+Speaker 3:  That way. And a lot of— half of this money, it just goes to the fund.
+Speaker 3:  Just, they simply say that it goes to the fund, right? So it's near to impossible implementing the same thing on a scale.
+Speaker 3:  I mean, do you— do you get the point? Even if there is transparency, the thing is society is working in a—
+Speaker 2:  We are not trying to— we are not—
+Speaker 3:  No, wait. The thing is, society is working in a centralized way. They are not decentralized.
+Speaker 3:  When there is centralization, the power stays at one place, right? The power— the power also says that if it involves money, right, then it is very hard to implement.
+Speaker 3:  That is why you would see it has not been implemented earlier. One or two startups came, but they failed because the user was the— the prime user, which is— it's not your tenant or it's not your president.
+Speaker 3:  The prime user itself is a society manager. वो खुद ही नहीं करेगा, right?
+Speaker 3:  तो idea तो अच्छा है। It's— it's a valid idea.
+Speaker 3:  It's— there is an actual pain point. मतलब ये तो मैं खुद face कर रहा हूँ।
+Speaker 3:  But you know, these— these ideas are— मतलब, good ideas always come and go. क्या कर सकते हो उसका?
+Speaker 2:  No, I— I'm not trying to have an— or build an idea around, uh, you know, making this process more transparent. I'm just trying to create a weak reasoning link that from all of those discussions, how are we coming down to this shared professional services or subscription-based models? Because in this way, if people are using more of the society's areas, while they'll be paying additionally for any, uh, workshops or anything that they attend, but at least using those areas will increase the utility value of that place
+Speaker 2:  in their head, right? Now, if I never go and even see the gym, I feel like, why does it exist? I don't even care if it exists or not.
+Speaker 3:  That is true. That is true. लेकिन इसका counter सोचो।
+Speaker 3:  इसका counter सोचो। Let's say, if 60% of the people who— uh, never— more than 60, it's almost 80-85% people who never use this gym, right?
+Speaker 3:  Very, very less you would see people are going to society gyms, right? But there are few people who would go to gym, right?
+Speaker 3:  For society, it is near impossible to maintain. So the society attracts new tenants or new owners by selling them these— that you have, you know, all these amenities, right?
+Speaker 3:  But you use it or not use it, it's up to you. Because for people, uh, flaunting that my society has, you know, it has a tennis court, it has this— because it's a status game, right?
+Speaker 3:  The value of society itself goes down there, right? So वो systemic change करना बहुत मुश्किल है इसमें।
+Speaker 4:  Tennis तो मतलब पहले preference ही होता है इनका। मतलब swimming pool है कि नहीं है society में।
+Speaker 3:  हाँ, जाते कोई नहीं हैं।
+Speaker 4:  Correct, correct।
+Speaker 3:  अब देखो एक बार, nobody is— very few— I remember, यार, in my society, even in this society, I only see one dude. Only this one dude is swimming every day.
+Speaker 4:  मैं ग्रीष्म में भी डला ही।
+Speaker 3:  No one does.
+Speaker 4:  समर्स, like, जब बिल्कुल एकदम peak समर्स में, मार्च, अप्रैल, मई, जून में जब पूरी society सिर्फ pool में ही होती है, बस। उसके अलावा बाकी 8 महीने—
+Speaker 3:  अरे हाँ, तो वो भी नहीं देखा मैंने। But people are still paying and, you know, when— when we were coming here, right, it was a selling point for us. Oh, this has pool, this has this court, this has that.
+Speaker 3:  We never used it.
+Speaker 2:  Then why just this one insight cannot be the driving point for our opportunity? Like, we— it's— not just an insight, it's a universally known fact that people— these shared spaces or this shared infra exist, but people are not using it for XYZ reasons. Now, how do we make it, uh, more interesting, more accessible, or how do we invite more people from within the societies to these places, to using these?
+Speaker 4:  भाई—
+Speaker 3:  हाँ, actually, that— that is, I think, what we are trying to do here.
+Speaker 2:  And from there we can— we can then connect it back to that if we, uh, if we bring in professionals and we bring in managed services in these areas, then it becomes more appealing for the owners or for the residents to come and use these amenities. And plus, additionally in this process, it's also becoming a revenue stream.
+Speaker 3:  Absolutely. Absolutely. And I think your subscription model, right, the subs— the shared economy, the thing that you are doing, it actually has it.
+Speaker 2:  Yes. Yes.
+Speaker 3:  No, yeah, there is nothing new I'm seeing here. Residents voting to charge only people who use the facilities. 
+Speaker 3: ठीक है। It will not work here.
+Speaker 4:  Uh, Deepak, I've read an updated PRD, but उसको बोलना कि review करे इसको।
+Speaker 3:  यार, बहुत time लग जाएगा, bro। Finally, आप लोग थोड़ा rest कर लो अब। क्योंकि उसको वापस करने का मतलब नहीं है, पता है क्यों?
+Speaker 3:  The reason is, उसने दो बार पता है क्या बोला? दो बार it says that the— there is a fundamental gap in data, right?
+Speaker 3:  So data अगर हम generate भी कर लें, वो उसी जगह पर revolve करेगा। It will not give you new insights.
+Speaker 3:  New insight would mean that we need to have at least, uh, primary data of 50-60 people, minimum, right? तो ज्यादा difference नहीं आने वाला।
+Speaker 4:  Okay.
+Speaker 3:  तो हम इसी के साथ आगे जाते हैं। जो अभी हमने करा है ना, shared economy।
+Speaker 4:  Yeah. Uh, Sonam, the points what you mentioned just now, right, on how we came to— came out of this idea, can you ping those? So tomorrow we'll add few more in addition to that.
+Speaker 3:  It only has, right?
+Speaker 4:  It all— Sonam ने एक और mention किया था ना, कुछ तो।
+Speaker 3:  अच्छा, अच्छा, अच्छा, अच्छा। Got it. कुछ नया mention करा गया है। 
+Speaker 3: ठीक, ठीक।
+Speaker 4:  हाँ, हाँ।
+Speaker 2:  Yeah.
+Speaker 4:  तो I think, हाँ, वो एक thinker in a group है, और फिर कल थोड़ा और brainstorm कर लेंगे उसको।
+Speaker 4:  So next steps for after this, Deepak, like, what do we do? We stick on to—
+Speaker 3:  We just have to— yeah, you just have to, uh, clean this discovery doc tomorrow. And tomorrow we'll be focusing on, uh, creating a small presentation from this discovery doc.
+Speaker 2:  Presentation is for how much time, Deepak? Five minutes? No?
+Speaker 3:  Consider it four minutes, यार.
+Speaker 4:  Four minutes. Okay.
+Speaker 3:  हाँ, four minutes ही सोचो।
+Speaker 4:  Okay. What if we create one party room instead of swimming pool and—
+Speaker 3:  Party room.
+Speaker 4:  Pool party, pool party. Like, we have thought of multiple times, like, in our society, like, ज्यादा तो कोई है नहीं, लेकिन काम करते हैं 8 महीने उसको pool party की तरह utilize करते हैं।
+Speaker 3:  Utilization बहुत सही होता है।
+Speaker 4:  हाँ, लेकिन अब उसमें फिर लोगों के concerns भी हैं। पार्टी चल रही है, भाई।
+Speaker 3:  Just give me one more minute, यार। मैं एक last check इसमें कर रहा हूँ।
+Speaker 3:  Okay, why not shared internet?
+Speaker 4:  ये slide?
+Speaker 3:  Hm?
+Speaker 4:  Shared— sorry, Deepak didn't get that.
+Speaker 3:  Like, shared— shared internet, shared— I was looking for things that people use daily. It's cook gas systems.
+Speaker 5:  I had asked this once with the internet provider, like, I have multiple locations, I'll use one ID and you give me the same, like, a better plan. So he was like, that is not possible because of the, uh, some— some data governance issue, something.
+Speaker 3:  Yeah. So you can't have shared internets at societies?
+Speaker 4:  No, no, no. So there is a way, if you know the password to one internet router, you can actually hack people who are using that Wi-Fi. So basically, uh, if you and me are on the same Wi-Fi, then I can actually hack.
+Speaker 4:  So there is a way to do it, uh, from a data governance standpoint.
+Speaker 5:  IP issues will start happening.
+Speaker 3:  Yeah.
+Speaker 4:  Got it. Hmm.
+Speaker 3:  Then, यार, एक चीज बताओ, then how does companies do it?
+Speaker 4:  वो कहते हैं, वो रहती है ना, वो जो police line बहुत of रहती है उनकी।
+Speaker 3:  So why not in a society?
+Speaker 4:  Actually, वो, अभी ना, वो enterprise subscription costly रहेगा ना, अपनी societies को। So Deepak, enterprise subscription is much more costlier than your personal internet.
+Speaker 3:  कितना रहता है enterprise subscription?
+Speaker 4:  My office pays like 10 lakhs, 5 to 10 lakhs per month for internet.
+Speaker 3:  No, 10 lakhs per month. I think, Osho. Then that is for lesser employees, right?
+Speaker 3:  I think it goes in crores.
+Speaker 4:  Sorry?
+Speaker 3:  What's your employee strength?
+Speaker 4:  Around 1200.
+Speaker 3:  For 1200, it's 10 lakhs, approx.
+Speaker 4:  Around 5 to 10 lakhs, somewhere in that range.
+Speaker 3:  Right. So let's take average of 10 lakh rupees per month, ना?
+Speaker 4:  Yes, yes.
+Speaker 3:  So 1.2 CR.
+Speaker 3:  But— 833 per person, उतना ही तो आया। महीने का उतना ही होता है हमारा भी।
+Speaker 4:  833 per person आया ना, but आपके household भी तो है। Household में आपके पास 4 बंदे होंगे ना?
+Speaker 4:  833 में आपके 4 लोग होंगे household में।
+Speaker 3:  ये एक household हो गया ना। अगर मैं मान के चलता हूँ, let's say, if it is coming 833, right, then if I divided by— एक average बताता हूँ, रुको, चलो, मैं— 75, ठीक है।
+Speaker 3:  So this shared internet is not— we are not selling shared ID. We are just giving access to the internet, like how enterprise does, right?
+Speaker 3:  Hmm, मैं वही check कर रहा हूँ। क्योंकि shared internet is never, uh, never based on per user basis, ना?
+Speaker 4:  Yeah, yeah.
+Speaker 3:  तो हम उसको divide नहीं कर सकते फिर। मैं वही देख रहा हूँ कि actual cost क्या है।
+Speaker 4:  नहीं, तो we should divide it with flats, ना?
+Speaker 3:  हाँ, अभी, that's what, we should divide it by flats, but हमें 10 lakh को किसी ना किसी तरीके से flat per flat के cost पे लेके आना पड़ेगा ना?
+Speaker 4:  तो per flat would be 833 only।
+Speaker 3:  833 नहीं होगा ना?
+Speaker 4:  क्यों?
+Speaker 3:  कम होगा उससे।
+Speaker 3:  क्योंकि ये जो 10 lakh रुपये है, ये एक तरीके से आप per employee पे bill नहीं कर सकते हो। Let's say, अगर, uh, there are some employees who are using— there's some engineer who is using 10 hours of, let's say, one data, right?
+Speaker 3:  तो दूसरा बंदा है, वो use कर रहा है, let's say, 4 hours। In a nutshell, अगर आप 1200 लोगों पे जाओगे, वो compensate नहीं हो रहा।
+Speaker 3:  So you will have to divide it by somewhat around 0.8। तो वो बैठेगा आपका 7.5 लाख रुपये के, 8 लाख रुपये के आसपास, है ना?
+Speaker 3:  अब 8 लाख को हम 12 से divide करते हैं, तो ये बैठेगा आपका 600 के आसपास। और अगर मैं इसको household पे डालूँ, एक average उठा के, कि 8 लाख was the highest high end of the price, तो बैठेगा 500 से 550 के बीच में, मोटा-मोटा।
+Speaker 3:  So this is, I think, doable।
+Speaker 3:  And what about the installation? वो per month basis पे।
+Speaker 4:  What about, Deepak, what about, let's say, when I get internet, I get my OTT platform as well, like, I can pay many things free, right?
+Speaker 5:  300, 400 rupees you'll get, uh, Airtel, Fiverr, and then you'll get OTT also.
+Speaker 4:  Yeah, Jio also is the same thing.
+Speaker 5:  Yeah.
+Speaker 3:  Yeah, you will have to search around it. I don't know if this is possible.
+Speaker 4:  Evidence we'll get। Evidence नहीं है ना, we will have to say कि this is based on our own hypothesis.
+Speaker 3:  यार, वो किसी में भी नहीं है अपने पास। Son callouts तो करेगा। तो आपको बस या तो देखो, दो चीजें हैं, या तो कुछ cool idea लेके चले जाओ।
+Speaker 3:  है ना?
+Speaker 4:  Deepak, most of our family is with security guards and, like, workers.
+Speaker 3:  That's what it is. That's what all. Do you know there is one more issue?
+Speaker 4:  हाँ, tell me.
+Speaker 3:  One more issue is that, हाँ, the case study explicitly mentions that you have to look for new behaviors. You can't fix an existing behavior, right? Even our current solution, the idea is shared, you know, ecosystem, shared economy, right?
+Speaker 3:  That's a new behavior. But the problem and solution itself is going towards older behaviors, right?
+Speaker 3:  So वो भी callout होगा। हाँ, yes, yes, Sarin, yes।
+Speaker 4:  Yeah, um, Deepak, like, I think I asked Claude, like, from the interview, what we have done, like, what are the opportunity spaces. So something related to, like, I think most of it was skewed around workers. So it has given, like, five, six options.
+Speaker 4:  So should we pick from there so that it justifies कि by we have done enough research on this?
+Speaker 3:  कर सकते हो, यार। मतलब, you can do it।
+Speaker 4:  हमारा—
+Speaker 3:  हाँ?
+Speaker 4:  Sorry, sorry।
+Speaker 3:  कर सकते। देखो, हाँ, Osho you were saying something, yes, please, please।
+Speaker 4:  हम say thing कि it's like, we take a call कि या तो we submit a subpar work, या तो we take a call कि भाई, आप खुद दोबारा जाओ opportunity space पे, redo it।
+Speaker 3:  नहीं यार, वो तो कर ही नहीं पाओगे आप। वो तो possible— क्योंकि अब तो Saturday हो गया, यार। You will have session till 4 AM, uh, sorry, 4 PM।
+Speaker 4:  4 PM।
+Speaker 3:  Right। और उसके बाद tomorrow we will have to meet early। We will have to meet somewhere around 7, 7:30, right?
+Speaker 3:  Because परसों morning you have presentation। You will have to practice kits at least 7-8 times, minimum।
+Speaker 3:  You will first have to write script। You will— in that script, there has to be your discovery data, your problem statements, your storyline, everything।
+Speaker 3:  And we are doing it for the first time। It will take time।
+Speaker 3:  हाँ, Sonam? Yes?
+Speaker 2:  Uh, because there was a lot of financial pain point that came around all the people who work in societies, etc. We can also build a solution which helps with that piece. Like, I think somebody— Rohit or Osho— one day were mentioning about some services where we can— we can help them save certain amount of money.
+Speaker 2:  Like, a lot of microfinance banks also do run some schemes like that.
+Speaker 3:  कर सकते हो। कर सकते हो।
+Speaker 2:  At least it will come from whatever we have recorded in the interviews.
+Speaker 3:  सोच सकते हो। सोच सकते हो। You have open ideas।
+Speaker 3:  देखो, towards the end, you will have to think about an idea, uh, which is scalable। Let's say, अगर कल को there is some tenet जो वहाँ से जाता है, छोड़ के, right?
+Speaker 3:  You will just have to think about the edge cases। How do— how do they get the money back?
+Speaker 3:  If they are not the part of society, would this still be considered for the, you know, the monthly premiums that they are paying? How do you make sure that bank which has very restricted workflows, or any NBFC which has very, you know, tight workflows, they manage through it?
+Speaker 3:  Because NBFCs won't— बैंक का मुझे नहीं पता। बैंक भी शायद नहीं करेगा।
+Speaker 3:  But DFS में तो हम नहीं करते थे।
+Speaker 2:  No, but because why do we have to, uh, मतलब, why does society have to be one player in this? मतलब, in within society, there were different people who existed. This is one particular user group which is also a collective demand which nobody is maybe recognizing because it doesn't fall into a certain income strata and doesn't feel very, uh, lucrative business opportunity.
+Speaker 2:  But here, if we collect this demand of these existing workers and provide them with a financial instrument or some plan which can help— who was the person who was describing about this story that the maid saved some money and invested in that Tanish Gold scheme and was able to— I mean, one person in the group only was saying. So if we just create something around that—
+Speaker 3:  कर सकते हो। 100% कर सकते हो। I'm just saying, think of edge cases, right?
+Speaker 3:  आप कर सकते हो। कुछ भी ले सकते हो।
+Speaker 3:  उसमें तो कोई दिक्कत ही नहीं है। Idea अच्छा ही है।
+Speaker 3:  Yes।
+Speaker 3:  Right, but ये याद रखना, जब भी— whenever there is some sort of finances involved, the scrutiny is compounded, right?
+Speaker 3:  You just have to think about that. Otherwise, it's very much doable.
+Speaker 3:  Like, it's like, even if you take 30 rupees per house and there are like 50 houses, right, you can collectively divide that into however, uh, workers that, you know, working in a society, and you are providing some sort of education to their kids, some sort of, let's say, insurances to them, है ना? However, whenever there is monthly subscription, right, and you are doing it with some sort of governing body— because यहाँ तो governing body होगी ही।
+Speaker 3:  चाहे वो insurance हो, चाहे वो education हो, कुछ भी हो। Governing body is there, right?
+Speaker 3:  You will have to keep on maintaining that money every month for an X amount of time, right? Let's say, in insurance, you will— the commitment is at least 10 to 15 years, right?
+Speaker 3:  How do you swap houses if somebody is going out, or somebody is changing the homes, right? सिर्फ वो edge cases आएंगे।
+Speaker 3:  Otherwise, of course, good idea.
+Speaker 2:  But how deep do we have to go into the solution, like, right now for Sunday's presentation? Like, what is— what is the expectation?
+Speaker 3:  देखो, from your side, you will have to go enough deep to explain why this makes sense. However, if the solution is— because any sort of financial solution or any sort of system solution is larger than life, right? You are actually going against the system.
+Speaker 3:  That means Shravan will have questions, right? So that is the only, only scenario.
+Speaker 3:  And if his questions are not answered, then he would directly say that, I think, more discovery is needed here.
+Speaker 2:  Understood.
+Speaker 3:  Right. So yes. But of course, you can explore.
+Speaker 3:  I think— देखो, I would say, right now it's already 3 AM. You have— you have a session tomorrow, and कल का दिन भी लंबा होगा, है ना?
+Speaker 3:  I would say— I would suggest आराम से rest करो आज। It is fine, है ना?
+Speaker 3:  We'll see things tomorrow. Don't worry.
+Speaker 3:  हो जाएगा। 
+Speaker 3: ठीक है? So ठीक है, guys. Please, please take some rest.
+Speaker 3:  Please take good care of your health. It is more important.
+Speaker 3:  And कल session है at 12, so आराम से, rest-rest करके आना। 
+Speaker 3: ठीक है?
+Speaker 3:  चलो। And of course, tomorrow we are meeting early.
+Speaker 3:  We'll be meeting at 7 PM? Yes, 7 PM. 7 to 7:15 PM.
+Speaker 3:  उससे late नहीं होगा।
+Speaker 4:  मुझे लगा 7 AM की बात कर रहे हो आप।
+Speaker 3:  आप story— आप story नहीं सुने लगता है दीपक से।
+Speaker 4:  हाँ, मुझे भी लग रहा है।
+Speaker 3:  But अभी ना, 7— 7 or 8 AM you might be meeting on Sunday. Because you have a presentation, right? You will have to, you know, do multiple runs.
+Speaker 3:  But ठीक है, चलो।
+Speaker 4:  Sunday को presentation 7 बजे सुबह?
+Speaker 3:  12 बजे है, लेकिन—
+Speaker 4:  12 बजे है, लेकिन वो हमेशा spillover होता है। वो every time this happens that groups are waking up at 7 or 8 AM, and they are preparing for it.
+Speaker 3:  Take presentations very, very seriously. And I— because there is— there are few things behind it, right? That's why I'm saying, your discovery एक बार तो थोड़ा बहुत ऊपर-नीचे होता है, हम अगले week improve कर सकते हैं।
+Speaker 3:  But not with presentations। It has to happen in 4-4.5 minutes, and it has to be super, super, super awesome।
+Speaker 4:  अच्छा, learn content है क्या कुछ? मतलब कि English में ही रहना है? मतलब mix रहता है English।
+Speaker 3:  Try it. देखो, I would say try to— if you feel comfortable in Hindi more, I would say, uh, 80% English still try करना। It's important because people— you know, people should feel like they are understanding, है ना?
+Speaker 3:  That's there. But ठीक है, चलो।
+Speaker 3:  You folks can drop, and Ananthi is calling me now. I'll speak to her. 
+Speaker 3: ठीक है? कल मिलते हैं। चलो।
+Speaker 3:  Awesome। Good night.
+Speaker 3:  Bye-bye।
+Speaker 4:  Good night।
+Speaker 2:  Bye-bye।
+Speaker 2:  क्या really?
