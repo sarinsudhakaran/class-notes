@@ -1,0 +1,208 @@
+Food Passport — A portable taste identity
+Every individual carries a dynamic food profile that participating restaurants can access with consent.
+Rather than remembering what someone ordered, the system understands why they enjoyed it.
+1. Individual Taste Graph
+Your Food DNA
+Illustrative personal taste profile
+Asian cuisine
+92%
+North Indian
+86%
+Italian
+74%
+Mexican
+65%
+2. Dimensions of the Food Passport
+Graph
+What it understands
+Taste graph
+Flavours, spice, sweetness and richness.
+Texture graph
+Crispy, creamy, crunchy, soft.
+Cuisine graph
+Cultural and cuisine preferences.
+Ingredient graph
+Preferred and disliked ingredients.
+Exploration graph
+Willingness to try unfamiliar food.
+Spending graph
+Comfortable price ranges.
+Restriction graph
+Allergies, dietary and religious requirements.
+Memory graph
+Previously enjoyed and disliked dishes.
+Context graph
+Preferences across moods, occasions and company.
+Social graph
+Food compatibility with friends and family.
+
+3. What happens inside the restaurant?
+Tap your phone at the table
+Authorise access to your food preferences.
+Deepk
+Taste DNA
+Friend A
+Taste DNA
+Friend B
+Taste DNA
+Collective Taste Graph
+Combines individual preferences while respecting dietary constraints.
+Restaurant-generated personalised menu
+Individual recommendations, shared dishes and curated meal combinations.
+4. What does the restaurant gain?
+Understand guests without repeatedly interviewing them.
+Personalise hospitality at scale.
+Recommend relevant dishes instead of generic bestsellers.
+Reduce ordering uncertainty and staff intervention.
+Learn which flavour combinations customers genuinely enjoy.
+Potentially improve customer satisfaction and repeat visits.
+The larger product thesis
+Spotify builds a graph of human music preferences.
+This product builds a graph of human food preferences.
+The restaurant becomes the physical distribution point, while the Food Passport becomes the persistent consumer intelligence layer.
+The long-term competitive advantage isn’t the ordering interface. It’s the accumulated understanding of individual and collective taste across restaurants, with customers retaining control over their data.
+
+Food Passport — End-to-End User Journey
+The fundamental design challenge is that people shouldn’t have to create an elaborate food profile before enjoying their meal.
+The product must deliver immediate value and progressively learn about the individual through natural interactions.
+01. Entering the restaurant
+Guests sit down and discover a small NFC-enabled device on their table.
+They tap their phones to initiate a dining session. A QR code provides an alternative.
+No mandatory app download or registration to browse the menu.
+02. Identifying the customer
+Two possible journeys emerge:
+First-time customer
+Joins as a guest.
+Optionally creates a taste profile.
+Gets recommendations from minimal inputs.
+Returning customer
+Accesses existing Food Passport.
+Approves preference sharing.
+Receives an immediately personalised menu.
+03. Capturing taste preferences
+Don’t ask people to fill out a 20-question survey. Humans often struggle to articulate their own tastes, but they can recognise what appeals to them.
+Discover your taste
+1/4
+Smoky Paneer Tikka
+Smoky · Spicy · Grilled
+Not my taste
+Love it
+This interaction converts preference articulation into preference recognition.
+04. Where does the data come from?
+Data source
+What we learn
+Explicit preferences
+Favourite cuisines, dietary requirements and ingredients.
+Food swipes
+Initial attraction towards dishes and flavour profiles.
+Ordering history
+Actual purchasing behaviour.
+Post-meal feedback
+Whether the customer genuinely enjoyed what they ordered.
+Repeat orders
+Signals of sustained preferences.
+Saved dishes
+Future exploration intent.
+Group sessions
+Preferences in different social contexts.
+Current dining occasion
+What the customer wants today, rather than historically.
+
+An important distinction: liking a photograph, ordering a dish and enjoying a dish are three different behavioural signals.
+The system must not treat them equally.
+Dietary restrictions and allergies must be explicitly confirmed, never inferred from behavioural data.
+05. How does the restaurant’s food data enter the system?
+The customer graph alone is insufficient. Every restaurant also needs a structured dish graph.
+Kimchi Fried Rice
+Illustrative restaurant dish profile
+SpicyFermentedTangyUmami
+Cuisine
+Korean
+Texture
+Soft, crunchy
+Portion
+Individual
+Price
+₹349
+Preparation time
+15–20 min
+Restaurant menu data can be imported from existing menus, structured using AI and verified by chefs or restaurant managers.
+Ingredient and allergen information requires restaurant verification.
+06. Creating the personalised menu
+Human Taste Graph
+What you enjoy
+Restaurant Dish Graph
+What they serve
+Recommendation engine
+Taste compatibility + current intent + availability + budget + dietary restrictions
+Contextual personalised menu
+Instead of showing everyone the same 100 dishes, the restaurant reorganises its menu around the individual while keeping the full menu accessible.
+The system can introduce three discovery categories:
+Familiar favourites.
+New dishes aligned with your taste.
+Exploratory dishes outside your usual preferences.
+This prevents personalisation from becoming a filter bubble.
+07. Collective dining experience
+When friends join the same table, the system creates a temporary collective taste profile.
+Table 12 — Taste Match
+Y
+You
+A
+Aman
+R
+Riya
+R
+Rahul
+Recommended for your table
+Chilli Garlic Paneer
+96% match
+Truffle Mushroom Pizza
+88% match
+Asian Dumpling Platter
+82% match
+Illustrative compatibility scores, not measured predictions.
+The algorithm considers shared preferences, conflicting tastes, group budget, portion sizes and individual restrictions.
+It should maximise collective satisfaction without excluding minority preferences.
+08. Ordering, consumption and learning
+Once customers order and consume their food, they can provide lightweight feedback.
+Would you order this again?
+Too spicy or just right?
+Better or worse than expected?
+The system updates their taste graph with permission.
+Discover
+Express preference
+Receive recommendation
+Order
+Consume
+Provide feedback
+Update Food DNA
+Better next experience
+09. The cross-restaurant growth loop
+The next time the customer visits another participating restaurant, their taste intelligence follows them.
+They don’t start from zero.
+More restaurant visits generate richer preference data.
+Richer data enables better recommendations.
+Better recommendations increase the usefulness of the Food Passport.
+More users create an incentive for restaurants to participate.
+The customer owns their profile, controls what is shared and can revoke access.
+10. What should the MVP actually include?
+Build now
+Build later
+Taste profile creation
+Physical NFC hardware rollout
+Gamified food discovery
+Advanced taste prediction
+Persistent Food Passport
+Cross-restaurant network
+Structured restaurant menu
+POS integrations
+Personalised menu ranking
+Real-time kitchen intelligence
+Group taste matching
+Contextual AI food agents
+Post-meal feedback
+Automated meal orchestration
+
+Start with one restaurant, a QR-based table session and 30–50 structured dishes. Validate whether people make more confident choices and experience less decision fatigue before investing in hardware or a larger restaurant network.
+The larger vision is to build a persistent graph of human taste, with restaurants becoming the physical distribution layer for that intelligence.
+

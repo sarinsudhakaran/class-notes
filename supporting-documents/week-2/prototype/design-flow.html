@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Design flow — Food Passport</title>
+<style>
+  body { margin:0; font:16px/1.6 system-ui, sans-serif; color:var(--text); background:var(--bg); }
+  .wrap { max-width:860px; margin:0 auto; padding:24px 16px 64px; }
+  .hero { color:#fff; padding:24px 26px; }
+  .hero h1 { margin:4px 0 8px; font-size:1.8rem; line-height:1.2; }
+  .hero p { margin:0 0 14px; opacity:.92; }
+  .eyebrow { font-size:.75rem; font-weight:700; letter-spacing:.08em; text-transform:uppercase; opacity:.85; }
+  .btn { display:inline-flex; align-items:center; min-height:44px; padding:8px 16px; border:1px solid rgba(255,255,255,.4); color:#fff; text-decoration:none; font-weight:600; font-size:.88rem; margin-right:8px; }
+  h2 { margin:32px 0 8px; font-size:1.2rem; }
+  .card { background:var(--card); border:1px solid var(--line); box-shadow:var(--shadow); padding:16px 18px; margin-top:12px; }
+  .screen { display:grid; grid-template-columns:240px 1fr; gap:18px; align-items:start; }
+  .screen img { width:100%; border:1px solid var(--line); border-radius:12px; }
+  .screen h3 { margin:0 0 6px; }
+  ul { padding-left:20px; margin:8px 0; }
+  li { margin:4px 0; }
+  code { background:var(--code); padding:1px 6px; border-radius:6px; font-size:.88em; }
+  table { border-collapse:collapse; width:100%; font-size:.92rem; }
+  th, td { text-align:left; padding:8px 10px; border-top:1px solid var(--line); vertical-align:top; }
+  @media (max-width:600px) { .screen { grid-template-columns:1fr; } .screen img { max-width:280px; } }
+</style>
+<link rel="stylesheet" href="../../../theme.css">
+</head>
+<body>
+<div class="wrap">
+  <section class="hero">
+    <div class="eyebrow">Week 2 · Design flow</div>
+    <h1>Food Passport prototype</h1>
+    <p>What was built from the PRD, screen by screen, and what was deliberately left out.</p>
+    <a class="btn" href="/food-passport">Open the prototype</a><a class="btn" href="/supporting?week=2">&larr; Week 2 documents</a>
+  </section>
+
+  <div class="card">
+    <b>Built against:</b> <code>main</code> at <code>feaf659</code><br>
+    <b>Prototype:</b> <code>food-passport.html</code> + <code>food-passport.js</code>, static, mock data, no API calls<br>
+    <b>Check:</b> <code>node dev/test-food-passport.mjs</code><br>
+    <b>Method:</b> Signal's <code>design-flow</code> rules: reuse the project's tokens, mock data, no vendor names on guest screens, every screen captured
+  </div>
+
+  <h2>Screens</h2>
+  <div class="card screen"><a href="screens/1-start.png"><img src="screens/1-start.png" alt="Table session screen" loading="lazy"></a><div><h3>1. Table session</h3><p>The guest scans the table QR and lands here. No app, no sign-up. Four ways in: saved Food Passport (shown only when one exists on the phone), guest, a sample returning guest, or the plain full menu.</p></div></div><div class="card screen"><a href="screens/2-consent.png"><img src="screens/2-consent.png" alt="Consent to share screen" loading="lazy"></a><div><h3>2. Consent to share</h3><p>Returning guests choose what this restaurant reads for this visit: taste profile, spending comfort, dish memory. Restrictions are applied on the phone regardless.</p></div></div><div class="card screen"><a href="screens/3-setup.png"><img src="screens/3-setup.png" alt="Restrictions and today's intent screen" loading="lazy"></a><div><h3>3. Restrictions and today's intent</h3><p>Diet and allergies are confirmed explicitly, never inferred. Mood and price comfort capture what the guest wants today rather than historically.</p></div></div><div class="card screen"><a href="screens/4-swipe.png"><img src="screens/4-swipe.png" alt="Discover your taste screen" loading="lazy"></a><div><h3>4. Discover your taste</h3><p>Six dishes, two buttons. Preference recognition instead of a survey. Dishes the guest cannot eat are never shown. Can be skipped.</p></div></div><div class="card screen"><a href="screens/5-food-dna.png"><img src="screens/5-food-dna.png" alt="Food DNA screen" loading="lazy"></a><div><h3>5. Food DNA</h3><p>Cuisine and flavour/texture bars built from the signals so far. Saving it as a Food Passport is optional; unsaved profiles end with the session.</p></div></div><div class="card screen"><a href="screens/6-menu.png"><img src="screens/6-menu.png" alt="Personalised menu screen" loading="lazy"></a><div><h3>6. Personalised menu</h3><p>Three sections: familiar favourites, new and aligned, explore. Each dish says why it is there. The full menu stays one tap away, with restricted dishes flagged and not orderable.</p></div></div><div class="card screen"><a href="screens/7-table.png"><img src="screens/7-table.png" alt="Table taste match screen" loading="lazy"></a><div><h3>7. Table taste match</h3><p>Friends join the table; shared dishes are ranked for the group and only if everyone can eat them. One individual pick per person. Scores are labelled illustrative.</p></div></div><div class="card screen"><a href="screens/8-feedback.png"><img src="screens/8-feedback.png" alt="Post-meal feedback screen" loading="lazy"></a><div><h3>8. Post-meal feedback</h3><p>After ordering: order again, spice level, versus expectation. The guest decides whether it updates their Food DNA. The result screen shows what moved.</p></div></div><div class="card screen"><a href="screens/9-passport.png"><img src="screens/9-passport.png" alt="My Food Passport screen" loading="lazy"></a><div><h3>9. My Food Passport</h3><p>Everything held about the guest, what is shared with this restaurant, and one button to revoke access and delete the profile.</p></div></div>
+
+  <h2>Flow</h2>
+  <div class="card">
+    <ul>
+      <li><b>First-time guest:</b> table session → restrictions and intent → taste swipes → Food DNA → personalised menu.</li>
+      <li><b>Returning guest:</b> table session → consent to share → personalised menu straight away.</li>
+      <li><b>Just browsing:</b> table session → full menu, unranked. Personalisation is offered, never required.</li>
+      <li><b>At the table:</b> menu ↔ table match ↔ order → place order → feedback → updated Food DNA → menu.</li>
+      <li><b>Empty states:</b> no signals yet (plain menu with an invitation), taste sharing off (plain menu, says why), no one else at the table, nothing ordered.</li>
+    </ul>
+  </div>
+
+  <h2>PRD scope covered</h2>
+  <div class="card"><table>
+    <tr><th>PRD "build now"</th><th>In the prototype</th></tr>
+    <tr><td>Taste profile creation</td><td>Restrictions, mood and budget on one screen</td></tr>
+    <tr><td>Gamified food discovery</td><td>Six-card "love it / not my taste" deck</td></tr>
+    <tr><td>Persistent Food Passport</td><td>Optional save to the phone; consent, revoke and delete</td></tr>
+    <tr><td>Structured restaurant menu</td><td>33 dishes with cuisine, flavour, texture, price, portion, prep time, diet and allergens</td></tr>
+    <tr><td>Personalised menu ranking</td><td>Favourites, new-and-aligned, explore; full menu always available</td></tr>
+    <tr><td>Group taste matching</td><td>Shared dishes ranked on average and lowest score, so one person is not sidelined</td></tr>
+    <tr><td>Post-meal feedback</td><td>Three questions per dish; updates the profile only with permission</td></tr>
+  </table></div>
+
+  <h2>Rules the prototype holds to</h2>
+  <div class="card"><ul>
+    <li>A swipe, an order and enjoying a dish are weighted 1, 2 and 4. They are not equal signals.</li>
+    <li>Restrictions come only from what the guest confirms. They are a hard filter for the guest and for everyone at the table.</li>
+    <li>Match percentages are labelled as illustrative compatibility scores, not measured predictions.</li>
+  </ul></div>
+
+  <h2>Design standard used</h2>
+  <div class="card">
+    <p><code>Design Standards.txt</code> was empty when this was built, so the prototype follows the site's existing standard in <code>theme.css</code>: neutral greys, white cards, one blue accent, system fonts, light and dark. No new colours or fonts were introduced. Touch targets are at least 44px.</p>
+  </div>
+
+  <h2>Assumptions (proposals, not decisions)</h2>
+  <div class="card"><ul>
+    <li>The restaurant name, the 33 dishes, their allergens and prices are invented sample data.</li>
+    <li>The scoring formula and the 1/2/4 signal weights are placeholders to make the flow feel real.</li>
+    <li>"Saved" means saved in this browser. There are no accounts and nothing leaves the phone.</li>
+    <li>Friends at the table are three sample people; real guests would each join from their own phone.</li>
+    <li>The PRD's comparison to a music service is left off guest-facing screens.</li>
+  </ul></div>
+
+  <h2>Not built (PRD "build later")</h2>
+  <div class="card"><ul>
+    <li>NFC table hardware, POS integration, sending an order to a kitchen.</li>
+    <li>Cross-restaurant network, advanced taste prediction, AI food agents, meal orchestration.</li>
+    <li>Menu import and chef verification of dish and allergen data.</li>
+  </ul></div>
+</div>
+</body>
+</html>

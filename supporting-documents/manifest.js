@@ -167,5 +167,69 @@ const SUPPORTING = {
     }
    ]
   }
+ ],
+ "week-2": [
+  {
+   "id": "prd",
+   "label": "PRD",
+   "files": [
+    {
+     "name": "Food Passport PRD.txt",
+     "path": "supporting-documents/week-2/prd/Food Passport PRD.txt",
+     "kb": 8
+    }
+   ]
+  },
+  {
+   "id": "prototype-screens",
+   "label": "Prototype screenshots",
+   "files": [
+    {
+     "name": "1-start.png",
+     "path": "supporting-documents/week-2/prototype/screens/1-start.png",
+     "kb": 56
+    },
+    {
+     "name": "2-consent.png",
+     "path": "supporting-documents/week-2/prototype/screens/2-consent.png",
+     "kb": 31
+    },
+    {
+     "name": "3-setup.png",
+     "path": "supporting-documents/week-2/prototype/screens/3-setup.png",
+     "kb": 40
+    },
+    {
+     "name": "4-swipe.png",
+     "path": "supporting-documents/week-2/prototype/screens/4-swipe.png",
+     "kb": 23
+    },
+    {
+     "name": "5-food-dna.png",
+     "path": "supporting-documents/week-2/prototype/screens/5-food-dna.png",
+     "kb": 34
+    },
+    {
+     "name": "6-menu.png",
+     "path": "supporting-documents/week-2/prototype/screens/6-menu.png",
+     "kb": 108
+    },
+    {
+     "name": "7-table.png",
+     "path": "supporting-documents/week-2/prototype/screens/7-table.png",
+     "kb": 99
+    },
+    {
+     "name": "8-feedback.png",
+     "path": "supporting-documents/week-2/prototype/screens/8-feedback.png",
+     "kb": 48
+    },
+    {
+     "name": "9-passport.png",
+     "path": "supporting-documents/week-2/prototype/screens/9-passport.png",
+     "kb": 54
+    }
+   ]
+  }
  ]
 };

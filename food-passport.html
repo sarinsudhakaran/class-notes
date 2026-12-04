@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Food Passport — prototype</title>
+<style>
+  /* Fallback tokens; theme.css (loaded last) is the design standard and overrides these. */
+  :root { --bg:#f5f5f7; --card:#fff; --text:#1d1d1f; --muted:#6e6e73; --line:#e3e3e8; --soft:#f2f2f7; --accent:#0071e3;
+          --shadow:0 1px 2px rgba(0,0,0,.04), 0 8px 24px -14px rgba(0,0,0,.16); --ok:#248a3d; --warn:#c93400; }
+  * { box-sizing:border-box; }
+  body { margin:0; font:16px/1.5 system-ui, sans-serif; color:var(--text); background:var(--bg); min-height:100vh; }
+  .wrap { max-width:480px; margin:0 auto; padding:16px 14px 96px; }
+  .top { display:flex; align-items:center; gap:8px; font-size:.8rem; color:var(--muted); margin-bottom:12px; }
+  .top a { color:var(--accent); text-decoration:none; }
+  .top .pill { margin-left:auto; }
+  .hero { color:#fff; padding:22px 20px; }
+  .hero .eyebrow { font-size:.75rem; font-weight:700; letter-spacing:.08em; text-transform:uppercase; opacity:.85; }
+  .hero h1 { margin:4px 0 8px; font-size:1.6rem; line-height:1.2; }
+  .hero p { margin:0; opacity:.92; }
+  h2 { font-size:1.05rem; margin:22px 0 4px; }
+  .sub { color:var(--muted); font-size:.88rem; margin:0 0 10px; }
+  .card { background:var(--card); border:1px solid var(--line); box-shadow:var(--shadow); padding:16px; margin-top:12px; }
+  .stack { display:grid; gap:10px; margin-top:14px; }
+  .btn { display:flex; align-items:center; justify-content:center; gap:8px; min-height:48px; padding:10px 16px; border:1px solid var(--line);
+         background:var(--card); color:var(--text); font-weight:600; font-size:.95rem; cursor:pointer; text-align:center; }
+  .btn.primary { background:var(--accent); border-color:var(--accent); color:#fff; }
+  .btn.danger { color:var(--warn); }
+  .btn.small { min-height:44px; padding:6px 14px; font-size:.85rem; flex:none; }
+  .btn[disabled] { opacity:.45; cursor:not-allowed; }
+  .link { background:none; border:0; color:var(--accent); font-size:.9rem; cursor:pointer; padding:12px 4px; min-height:44px; }
+  .chips { display:flex; flex-wrap:wrap; gap:8px; margin:8px 0 4px; }
+  .chip { min-height:44px; padding:8px 14px; border-radius:99px; border:1px solid var(--line); background:var(--card); color:var(--text);
+          font-size:.88rem; cursor:pointer; }
+  .chip[aria-pressed="true"] { background:var(--accent); border-color:var(--accent); color:#fff; font-weight:600; }
+  .pill { display:inline-block; padding:2px 9px; border-radius:99px; font-size:.72rem; font-weight:700; background:var(--soft); color:var(--muted); white-space:nowrap; }
+  .pill.match { background:color-mix(in srgb, var(--accent) 14%, transparent); color:var(--accent); }
+  .pill.warn { background:color-mix(in srgb, var(--warn) 14%, transparent); color:var(--warn); }
+  .dish { display:flex; gap:12px; align-items:flex-start; padding:12px 0; border-top:1px solid var(--line); }
+  .dish:first-child { border-top:0; padding-top:0; }
+  .dish .info { flex:1; min-width:0; }
+  .dish b { display:block; }
+  .dish .tags, .dish .why { color:var(--muted); font-size:.82rem; }
+  .dish .why { color:var(--accent); }
+  .dish .side { display:grid; gap:6px; justify-items:end; flex:none; }
+  .bar { display:grid; grid-template-columns:110px 1fr 40px; align-items:center; gap:10px; font-size:.88rem; margin:8px 0; text-transform:capitalize; }
+  .bar i { display:block; height:8px; border-radius:99px; background:var(--soft); overflow:hidden; }
+  .bar i::after { content:""; display:block; height:100%; width:var(--v); background:var(--accent); border-radius:99px; }
+  .bar b { text-align:right; font-variant-numeric:tabular-nums; }
+  .swipe { text-align:center; padding:26px 16px; }
+  .swipe .art { font-size:4.5rem; line-height:1; }
+  .swipe h3 { margin:12px 0 4px; font-size:1.3rem; }
+  .two { display:grid; grid-template-columns:1fr 1fr; gap:10px; margin-top:14px; }
+  .people { display:flex; flex-wrap:wrap; gap:10px; margin:10px 0; }
+  .person { display:flex; align-items:center; gap:8px; min-height:48px; padding:6px 12px 6px 6px; border-radius:99px; border:1px solid var(--line);
+            background:var(--card); color:var(--text); cursor:pointer; font-size:.88rem; text-align:left; }
+  .person .av { width:34px; height:34px; border-radius:50%; display:grid; place-items:center; background:var(--soft); font-weight:700; }
+  .person[aria-pressed="true"] { border-color:var(--accent); }
+  .person[aria-pressed="true"] .av { background:var(--accent); color:#fff; }
+  .person small { display:block; color:var(--muted); }
+  .row { display:flex; align-items:center; justify-content:space-between; gap:12px; padding:10px 0; border-top:1px solid var(--line); }
+  .row:first-child { border-top:0; }
+  .row small { display:block; color:var(--muted); }
+  .switch { width:52px; height:32px; border-radius:99px; border:0; background:var(--line); position:relative; cursor:pointer; flex:none; }
+  .switch::after { content:""; position:absolute; top:3px; left:3px; width:26px; height:26px; border-radius:50%; background:#fff; transition:left .15s; }
+  .switch[aria-checked="true"] { background:var(--ok); }
+  .switch[aria-checked="true"]::after { left:23px; }
+  .q { margin-top:10px; font-size:.88rem; font-weight:600; }
+  .fine { color:var(--muted); font-size:.78rem; margin-top:10px; }
+  .empty { text-align:center; color:var(--muted); padding:28px 12px; }
+  details.card summary { cursor:pointer; font-weight:700; min-height:28px; }
+  nav.tabs { position:fixed; left:0; right:0; bottom:0; background:var(--card); border-top:1px solid var(--line);
+             padding-bottom:env(safe-area-inset-bottom); }
+  nav.tabs div { max-width:480px; margin:0 auto; display:grid; grid-template-columns:repeat(4,1fr); }
+  nav.tabs button { min-height:56px; background:none; border:0; color:var(--muted); font-size:.75rem; cursor:pointer; }
+  nav.tabs button[aria-current="page"] { color:var(--accent); font-weight:700; }
+  nav.tabs span { display:block; font-size:1.2rem; }
+  @media (prefers-reduced-motion: reduce) { .switch::after { transition:none; } }
+</style>
+<link rel="stylesheet" href="theme.css">
+</head>
+<body>
+<div class="wrap">
+  <div class="top"><a href="/">&larr; Class notes</a><span class="pill">Prototype · mock data</span></div>
+  <main id="app" aria-live="polite"></main>
+</div>
+<nav class="tabs" id="tabs" hidden><div></div></nav>
+<script src="food-passport.js"></script>
+<script>
+  const KEY = "foodPassport.v1", REST = "The Corner Table", TABLE = 12;
+  const ICON = { "North Indian": "🍛", "South Indian": "🥥", Asian: "🥢", Korean: "🍚", Japanese: "🍣", Italian: "🍕", Mexican: "🌮", Mediterranean: "🫓" };
+  const ALLERGENS = ["nuts", "dairy", "gluten", "egg", "soy", "shellfish", "fish", "sesame"];
+  const SWIPE_IDS = ["paneer-tikka", "kimchi-rice", "truffle-pizza", "chicken-tacos", "green-curry", "hummus", "butter-chicken", "burrito-bowl", "churros", "mango-rice", "arrabbiata", "tofu-bao"];
+  const stored = () => { try { return JSON.parse(localStorage.getItem(KEY)); } catch { return null; } };
+
+  let S = { p: newProfile(), screen: "start", saved: false, deck: [], i: 0, order: [], table: [], placed: false, fb: {}, learnOk: true, changed: null };
+  const persist = () => { if (S.saved) localStorage.setItem(KEY, JSON.stringify(S.p)); };
+  const go = screen => { S.screen = screen; render(); window.scrollTo(0, 0); };
+  const rupee = n => "₹" + n;
+  const cap = s => s[0].toUpperCase() + s.slice(1);
+  const tagsOf = d => [...d.taste, ...d.texture].map(cap).join(" · ");
+  const restrictionText = p => [p.diet === "veg" ? "Vegetarian" : p.diet === "vegan" ? "Vegan" : "", ...p.allergens.map(a => "No " + a)].filter(Boolean).join(" · ") || "No restrictions";
+  const chip = (act, val, label, on) => `<button class="chip" data-act="${act}" data-val="${val}" aria-pressed="${on}">${label}</button>`;
+  const toggle = (k, title, sub) => `<div class="row"><div><b>${title}</b><small>${sub}</small></div>
+    <button class="switch" role="switch" aria-checked="${S.p.share[k]}" aria-label="Share ${title}" data-act="share" data-val="${k}"></button></div>`;
+
+  function dishRow(d, score, note) {
+    const blocked = blockers(S.p, d), inOrder = S.order.includes(d.id);
+    return `<div class="dish"><div class="info"><b>${ICON[d.cuisine]} ${d.name}</b>
+        <div class="tags">${d.cuisine} · ${tagsOf(d)} · ${d.prep}</div>
+        ${blocked.length ? `<span class="pill warn">${cap(blocked.join(", "))}</span>` : note ? `<div class="why">${note}</div>` : ""}</div>
+      <div class="side">${score ? `<span class="pill match">${score}% match</span>` : ""}<b>${rupee(d.price)}</b>
+        <button class="btn small" data-act="add" data-val="${d.id}" ${blocked.length || S.placed ? "disabled" : ""}>${inOrder ? "✓ Added" : "Add"}</button></div></div>`;
+  }
+  const bars = list => list.map(x => `<div class="bar"><span>${x.name}</span><i style="--v:${x.pct}%"></i><b>${x.pct}%</b></div>`).join("");
+
+  const SCREENS = {
+    start: () => `
+      <section class="hero"><div class="eyebrow">Table ${TABLE} · QR session</div><h1>Welcome to ${REST}</h1>
+        <p>No app and no sign-up. Browse the menu now, or let it reorganise itself around your taste.</p></section>
+      <div class="stack">
+        ${stored() ? `<button class="btn primary" data-act="returning">Use my Food Passport</button>` : ""}
+        <button class="btn ${stored() ? "" : "primary"}" data-act="guest">Continue as guest</button>
+        <button class="btn" data-act="sample">Try it as a returning guest (sample)</button>
+        <button class="link" data-act="browse">Just show me the full menu</button>
+      </div>
+      <p class="fine">This session started from the QR code on the table. Tap-to-start devices come later.</p>`,
+
+    consent: () => `
+      <h2>${REST} would like to read your Food Passport</h2>
+      <p class="sub">You choose what this restaurant sees, for this visit. You can change it or revoke it at any time.</p>
+      <div class="card">${toggle("taste", "Taste profile", "Flavours, textures and cuisines you enjoy")}
+        ${toggle("spending", "Spending comfort", "Your usual price range per dish")}
+        ${toggle("memory", "Dish memory", "What you enjoyed or didn't before")}</div>
+      <div class="card"><b>Restrictions: ${restrictionText(S.p)}</b>
+        <p class="sub" style="margin:4px 0 0">Always applied on your phone, whatever you share above.</p></div>
+      <div class="stack"><button class="btn primary" data-act="to" data-val="menu">Share and see my menu</button>
+        <button class="link" data-act="to" data-val="setup">Change restrictions or today's mood</button></div>`,
+
+    setup: () => `
+      <h2>Anything you can't eat?</h2>
+      <p class="sub">We only use what you confirm here. Restrictions are never guessed from what you order.</p>
+      <div class="chips">${chip("diet", "", "No restriction", !S.p.diet)}${chip("diet", "veg", "Vegetarian", S.p.diet === "veg")}${chip("diet", "vegan", "Vegan", S.p.diet === "vegan")}</div>
+      <div class="q">Allergies</div>
+      <div class="chips">${ALLERGENS.map(a => chip("allergen", a, cap(a), S.p.allergens.includes(a))).join("")}</div>
+      <h2>What are you in the mood for today?</h2>
+      <div class="chips">${[["any", "No preference"], ["comfort", "Comfort"], ["light", "Something light"], ["adventurous", "Adventurous"]].map(([v, l]) => chip("mood", v, l, S.p.mood === v)).join("")}</div>
+      <div class="q">Comfortable price per dish</div>
+      <div class="chips">${[[0, "Any"], [300, "Up to ₹300"], [400, "Up to ₹400"], [500, "Up to ₹500"]].map(([v, l]) => chip("budget", v, l, S.p.budget === v)).join("")}</div>
+      <div class="stack"><button class="btn primary" data-act="confirm">Confirm and continue</button></div>`,
+
+    swipe: () => {
+      const d = S.deck[S.i];
+      return `<h2>Discover your taste <span class="pill">${S.i + 1}/${S.deck.length}</span></h2>
+        <p class="sub">No survey. Just tell us what looks good.</p>
+        <div class="card swipe"><div class="art" aria-hidden="true">${ICON[d.cuisine]}</div><h3>${d.name}</h3>
+          <div class="sub">${tagsOf(d)}</div><span class="pill">${d.cuisine}</span></div>
+        <div class="two"><button class="btn" data-act="swipe" data-val="0">Not my taste</button>
+          <button class="btn primary" data-act="swipe" data-val="1">Love it</button></div>
+        <button class="link" data-act="to" data-val="menu">Skip to the menu</button>`;
+    },
+
+    dna: () => {
+      const n = signals(S.p), cu = dna(S.p, "c:"), ta = [...dna(S.p, "t:"), ...dna(S.p, "x:")].sort((a, b) => b.pct - a.pct).slice(0, 6);
+      return `<h2>Your Food DNA</h2><p class="sub">An illustrative profile. It sharpens as you order and give feedback.</p>
+        ${S.changed ? `<div class="card"><b>Updated from your feedback</b>${S.changed.map(c => `<div class="row"><span>${cap(c.name)}</span><b>${c.from}% → ${c.to}%</b></div>`).join("")}</div>` : ""}
+        ${n ? `<div class="card"><b>Cuisines</b>${bars(cu)}</div><div class="card"><b>Flavours and textures</b>${bars(ta)}</div>`
+            : `<div class="card empty">Nothing learned yet. Swipe a few dishes or place an order.</div>`}
+        <div class="stack"><button class="btn primary" data-act="to" data-val="menu">See my menu</button>
+          ${S.saved ? `<p class="fine">Saved as your Food Passport on this phone.</p>`
+                    : `<button class="btn" data-act="save">Save as my Food Passport</button><p class="fine">Optional. Without saving, this profile ends with the session.</p>`}</div>`;
+    },
+
+    menu: () => {
+      const m = menu(S.p);
+      const sec = (title, sub, rows) => rows.length ? `<h2>${title}</h2><p class="sub">${sub}</p><div class="card">${rows.map(x => dishRow(x.d, x.score, why(S.p, x.d))).join("")}</div>` : "";
+      const today = [S.p.mood !== "any" ? cap(S.p.mood) : "", S.p.budget ? "Up to " + rupee(S.p.budget) : "", restrictionText(S.p)].filter(Boolean).join(" · ");
+      return `<div class="row" style="border:0"><div><b>${REST} · Table ${TABLE}</b><small>Today: ${today}</small></div>
+          <button class="btn small" data-act="to" data-val="setup">Change</button></div>
+        ${m.plain ? `<div class="card"><b>${S.p.share.taste ? "This is the standard menu" : "Taste sharing is off"}</b>
+            <p class="sub" style="margin:4px 0 10px">${S.p.share.taste ? "Tell us what looks good and we'll put the right dishes first." : "The restaurant sees no taste profile, so nothing is ranked."}</p>
+            <button class="btn primary" data-act="${S.p.share.taste ? "startSwipe" : "to"}" data-val="passport">${S.p.share.taste ? "Discover my taste" : "Review sharing"}</button></div>`
+          : sec("Familiar favourites", "Close to what you already enjoy.", m.fav) + sec("New, and aligned with your taste", "Cuisines you haven't tried here, flavours you like.", m.fresh)
+            + sec("Explore", "Outside your usual, so the menu never becomes a bubble.", m.explore)}
+        <details class="card" ${m.plain ? "open" : ""}><summary>Full menu (${m.all.length} dishes)</summary>
+          <div style="margin-top:12px">${m.all.map(d => dishRow(d, m.plain || !allowed(S.p, d) ? 0 : match(S.p, d))).join("")}</div></details>
+        ${m.plain ? "" : `<p class="fine">Match scores are illustrative compatibility scores, not measured predictions.</p>`}`;
+    },
+
+    table: () => {
+      const members = [{ name: "You", p: S.p }, ...FRIENDS.filter(f => S.table.includes(f.name))];
+      const g = members.length > 1 && groupMenu(members);
+      return `<h2>Table ${TABLE} — Taste Match</h2><p class="sub">When friends join, the table gets a temporary shared taste profile. It ends with the meal.</p>
+        <div class="people"><span class="person" aria-pressed="true"><span class="av">Y</span><span>You<small>${restrictionText(S.p)}</small></span></span>
+          ${FRIENDS.map(f => `<button class="person" data-act="friend" data-val="${f.name}" aria-pressed="${S.table.includes(f.name)}">
+            <span class="av">${f.name[0]}</span><span>${f.name}<small>${S.table.includes(f.name) ? f.note : "Tap to join"}</small></span></button>`).join("")}</div>
+        ${!g ? `<div class="card empty">Add someone to the table to see dishes that work for everyone.</div>` : `
+          <h2>Recommended for your table</h2><p class="sub">Shared dishes everyone can eat, ranked so no one is left with nothing they like.</p>
+          <div class="card">${g.shared.map(r => dishRow(r.d, r.score, members.map((m, i) => `${m.name} ${r.each[i]}%`).join(" · "))).join("")}</div>
+          <h2>One for each of you</h2><div class="card">${g.solo.map(s => dishRow(s.d, s.score, "For " + s.name)).join("")}</div>
+          <p class="fine">${g.leftOut} shared dishes were left out because someone at the table can't eat them.
+            Illustrative compatibility scores, not measured predictions.</p>`}`;
+    },
+
+    order: () => {
+      const items = S.order.map(dish), total = items.reduce((n, d) => n + d.price, 0);
+      if (!items.length) return `<h2>Your order</h2><div class="card empty">Nothing added yet.</div>
+        <div class="stack"><button class="btn primary" data-act="to" data-val="menu">Back to the menu</button></div>`;
+      if (!S.placed) return `<h2>Your order</h2><div class="card">${items.map(d => `<div class="row"><span>${ICON[d.cuisine]} ${d.name}</span>
+          <span><b>${rupee(d.price)}</b> <button class="link" data-act="add" data-val="${d.id}" aria-label="Remove ${d.name}">Remove</button></span></div>`).join("")}
+          <div class="row"><b>Total</b><b>${rupee(total)}</b></div></div>
+        <div class="stack"><button class="btn primary" data-act="place">Place order</button></div>
+        <p class="fine">Prototype: the order is not sent to a kitchen.</p>`;
+      const q = (id, k, opts) => `<div class="chips">${opts.map(([v, l]) => chip("fb", `${id}|${k}|${v}`, l, (S.fb[id] || {})[k] === v)).join("")}</div>`;
+      return `<h2>How was it?</h2><p class="sub">Three taps per dish. This is the strongest signal your Food DNA gets.</p>
+        ${items.map(d => `<div class="card"><b>${ICON[d.cuisine]} ${d.name}</b>
+          <div class="q">Would you order this again?</div>${q(d.id, "again", [[true, "Yes"], [false, "No"]])}
+          ${d.taste.includes("spicy") ? `<div class="q">Spice level</div>${q(d.id, "spice", [["mild", "Too mild"], ["right", "Just right"], ["hot", "Too spicy"]])}` : ""}
+          <div class="q">Compared with what you expected</div>${q(d.id, "expect", [["better", "Better"], ["same", "As expected"], ["worse", "Worse"]])}</div>`).join("")}
+        <div class="card"><div class="row"><div><b>Update my Food DNA with this</b><small>Off: feedback goes to the restaurant only</small></div>
+          <button class="switch" role="switch" aria-checked="${S.learnOk}" aria-label="Update my Food DNA" data-act="learnOk"></button></div></div>
+        <div class="stack"><button class="btn primary" data-act="sendFb" ${items.every(d => S.fb[d.id] && "again" in S.fb[d.id]) ? "" : "disabled"}>Send feedback</button></div>`;
+    },
+
+    passport: () => {
+      const mem = v => Object.keys(S.p.memory).filter(id => S.p.memory[id] === v).map(id => dish(id).name).join(", ") || "None yet";
+      return `<h2>My Food Passport</h2><p class="sub">${S.saved ? "Saved on this phone." : "Guest session — not saved."} You own this profile and control who reads it.</p>
+        <div class="card"><b>Cuisines</b>${bars(dna(S.p, "c:").slice(0, 4)) || `<p class="sub">Nothing learned yet.</p>`}
+          <button class="link" data-act="to" data-val="dna">See full Food DNA</button></div>
+        <div class="card"><div class="row"><div><b>Restrictions</b><small>${restrictionText(S.p)} · ${S.p.confirmed ? "confirmed by you" : "not confirmed yet"}</small></div>
+            <button class="btn small" data-act="to" data-val="setup">Edit</button></div>
+          <div class="row"><div><b>Spending comfort</b><small>${S.p.budget ? "Up to " + rupee(S.p.budget) + " per dish" : "Not set"}</small></div></div>
+          <div class="row"><div><b>Enjoyed</b><small>${mem("enjoyed")}</small></div></div>
+          <div class="row"><div><b>Didn't enjoy</b><small>${mem("disliked")}</small></div></div></div>
+        <h2>Shared with ${REST}</h2>
+        <div class="card">${toggle("taste", "Taste profile", "Used to rank the menu")}${toggle("spending", "Spending comfort", "Used to respect your budget")}${toggle("memory", "Dish memory", "Used to remember what you enjoyed")}</div>
+        <div class="stack">${S.saved ? "" : `<button class="btn" data-act="save">Save as my Food Passport</button>`}
+          <button class="btn danger" data-act="revoke">Revoke access and delete my Food Passport</button>
+          <button class="link" data-act="end">End table session</button></div>`;
+    },
+  };
+
+  const ACT = {
+    to: v => go(v),
+    guest: () => { S.p = newProfile(); S.saved = false; go("setup"); },
+    returning: () => { S.p = Object.assign(newProfile(), stored()); S.saved = true; go("consent"); },
+    sample: () => { S.p = returningGuest(); S.saved = false; go("consent"); },
+    browse: () => { S.p = newProfile(); S.saved = false; go("menu"); },
+    share: k => { S.p.share[k] = !S.p.share[k]; persist(); render(); },
+    diet: v => { S.p.diet = v || null; render(); },
+    allergen: a => { S.p.allergens = S.p.allergens.includes(a) ? S.p.allergens.filter(x => x !== a) : [...S.p.allergens, a]; render(); },
+    mood: v => { S.p.mood = v; render(); },
+    budget: v => { S.p.budget = +v; render(); },
+    confirm: () => { S.p.confirmed = true; S.order = S.order.filter(id => allowed(S.p, dish(id))); persist(); signals(S.p) ? go("menu") : ACT.startSwipe(); },
+    startSwipe: () => { S.deck = SWIPE_IDS.map(dish).filter(d => allowed(S.p, d)).slice(0, 6); S.i = 0; S.deck.length ? go("swipe") : go("menu"); },
+    swipe: v => { learn(S.p, S.deck[S.i], v === "1", W.swipe); persist(); S.changed = null; ++S.i < S.deck.length ? render() : go("dna"); },
+    save: () => { S.saved = true; persist(); render(); },
+    add: id => { S.order = S.order.includes(id) ? S.order.filter(x => x !== id) : [...S.order, id]; render(); },
+    friend: n => { S.table = S.table.includes(n) ? S.table.filter(x => x !== n) : [...S.table, n]; render(); },
+    place: () => { S.order.forEach(id => learn(S.p, dish(id), true, W.order)); S.placed = true; S.fb = {}; persist(); go("order"); },
+    fb: v => { const [id, k, val] = v.split("|"); (S.fb[id] ||= {})[k] = val === "true" ? true : val === "false" ? false : val; render(); },
+    learnOk: () => { S.learnOk = !S.learnOk; render(); },
+    sendFb: () => {
+      if (S.learnOk) {
+        const before = Object.fromEntries(Object.keys(S.p.sig).map(k => [k, pct(S.p, k)]));
+        S.order.forEach(id => feedback(S.p, dish(id), { spice: "right", expect: "same", ...S.fb[id] }));
+        S.changed = Object.keys(S.p.sig).map(k => ({ name: k.slice(2), from: before[k] ?? 50, to: pct(S.p, k) }))
+          .filter(c => c.from !== c.to).sort((a, b) => Math.abs(b.to - b.from) - Math.abs(a.to - a.from)).slice(0, 4);
+        persist();
+      } else S.changed = null;
+      S.order = []; S.placed = false; S.fb = {}; go("dna");
+    },
+    revoke: () => { localStorage.removeItem(KEY); ACT.end(); },
+    end: () => { S = { ...S, p: newProfile(), saved: false, order: [], table: [], placed: false, fb: {}, changed: null }; go("start"); },
+  };
+
+  const TABS = [["menu", "🍽", "Menu"], ["table", "👥", "Table"], ["order", "🧾", "Order"], ["passport", "🪪", "Passport"]];
+  function render() {
+    document.getElementById("app").innerHTML = SCREENS[S.screen]();
+    const tabs = document.getElementById("tabs");
+    tabs.hidden = ["start", "consent", "swipe"].includes(S.screen);
+    tabs.firstElementChild.innerHTML = TABS.map(([s, icon, label]) => `<button data-act="to" data-val="${s}" ${S.screen === s ? 'aria-current="page"' : ""}>
+      <span aria-hidden="true">${icon}</span>${label}${s === "order" && S.order.length ? ` (${S.order.length})` : ""}</button>`).join("");
+  }
+  document.addEventListener("click", e => {
+    const b = e.target.closest("[data-act]");
+    if (b && !b.disabled) ACT[b.dataset.act](b.dataset.val);
+  });
+
+  // ?demo#screen jumps straight to a screen as the sample returning guest (used for the flow doc screenshots).
+  if (new URLSearchParams(location.search).has("demo")) {
+    const screen = location.hash.slice(1) || "menu";
+    S.p = returningGuest(); S.table = ["Aman", "Riya", "Rahul"];
+    if (screen === "swipe") { S.p = newProfile(); S.deck = SWIPE_IDS.map(dish).slice(0, 6); }
+    if (screen === "feedback") { S.order = ["paneer-tikka", "margherita"]; S.placed = true; }
+    S.screen = screen === "feedback" ? "order" : screen;
+  }
+  render();
+</script>
+</body>
+</html>

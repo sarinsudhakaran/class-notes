@@ -1,0 +1,153 @@
+// Food Passport prototype: mock dish graph + taste-graph logic.
+// No DOM in this file, so dev/test-food-passport.mjs can run it under node.
+
+const D = (id, name, cuisine, taste, texture, price, diet, allergens, portion, prep) =>
+  ({ id, name, cuisine, taste, texture, price, diet, allergens, portion, prep });
+
+// Illustrative restaurant dish graph. In the real product this is imported from the
+// menu and verified by the restaurant; allergens always need restaurant sign-off.
+const DISHES = [
+  D("paneer-tikka", "Smoky Paneer Tikka", "North Indian", ["smoky", "spicy", "grilled"], ["soft"], 329, "veg", ["dairy"], "shared", "15–20 min"),
+  D("butter-chicken", "Butter Chicken", "North Indian", ["rich", "tangy"], ["creamy"], 449, "nonveg", ["dairy"], "shared", "20–25 min"),
+  D("dal-makhani", "Dal Makhani", "North Indian", ["rich", "smoky"], ["creamy"], 299, "veg", ["dairy"], "shared", "15–20 min"),
+  D("tandoori-chicken", "Tandoori Chicken", "North Indian", ["smoky", "spicy", "grilled"], ["soft"], 429, "nonveg", ["dairy"], "shared", "20–25 min"),
+  D("chole-kulche", "Chole Kulche", "North Indian", ["spicy", "tangy"], ["soft"], 249, "veg", ["gluten", "dairy"], "individual", "10–15 min"),
+  D("ghee-dosa", "Ghee Roast Dosa", "South Indian", ["rich", "tangy"], ["crispy"], 229, "veg", ["dairy"], "individual", "10–15 min"),
+  D("prawn-curry", "Malabar Prawn Curry", "South Indian", ["spicy", "tangy"], ["creamy"], 499, "nonveg", ["shellfish"], "shared", "20–25 min"),
+  D("chilli-paneer", "Chilli Garlic Paneer", "Asian", ["spicy", "umami"], ["crispy"], 319, "veg", ["dairy", "soy"], "shared", "15–20 min"),
+  D("dumplings", "Asian Dumpling Platter", "Asian", ["umami"], ["soft"], 399, "nonveg", ["gluten", "soy"], "shared", "15–20 min"),
+  D("green-curry", "Thai Green Curry", "Asian", ["spicy", "herby"], ["creamy"], 379, "vegan", [], "individual", "15–20 min"),
+  D("lotus-stem", "Honey Chilli Lotus Stem", "Asian", ["sweet", "spicy"], ["crispy"], 299, "vegan", ["soy"], "shared", "10–15 min"),
+  D("pad-thai", "Prawn Pad Thai", "Asian", ["sweet", "tangy"], ["soft", "crunchy"], 389, "nonveg", ["shellfish", "nuts", "egg"], "individual", "15–20 min"),
+  D("tofu-bao", "Crispy Tofu Bao", "Asian", ["umami", "sweet"], ["soft"], 279, "vegan", ["gluten", "soy"], "individual", "10–15 min"),
+  D("mango-rice", "Sticky Mango Rice", "Asian", ["sweet"], ["creamy", "soft"], 269, "vegan", [], "individual", "5–10 min"),
+  D("kimchi-rice", "Kimchi Fried Rice", "Korean", ["spicy", "fermented", "tangy", "umami"], ["soft", "crunchy"], 349, "veg", ["soy", "egg"], "individual", "15–20 min"),
+  D("korean-chicken", "Korean Fried Chicken", "Korean", ["sweet", "spicy"], ["crispy"], 419, "nonveg", ["gluten", "soy"], "shared", "20–25 min"),
+  D("miso-ramen", "Miso Ramen", "Japanese", ["umami", "rich"], ["soft"], 449, "nonveg", ["gluten", "soy", "egg"], "individual", "15–20 min"),
+  D("salmon-roll", "Salmon Sushi Roll", "Japanese", ["fresh", "umami"], ["soft"], 529, "nonveg", ["fish", "soy"], "shared", "10–15 min"),
+  D("truffle-pizza", "Truffle Mushroom Pizza", "Italian", ["umami", "rich", "earthy"], ["crispy"], 499, "veg", ["gluten", "dairy"], "shared", "15–20 min"),
+  D("margherita", "Margherita Pizza", "Italian", ["tangy", "fresh"], ["crispy"], 399, "veg", ["gluten", "dairy"], "shared", "15–20 min"),
+  D("arrabbiata", "Penne Arrabbiata", "Italian", ["spicy", "tangy"], ["soft"], 349, "vegan", ["gluten"], "individual", "10–15 min"),
+  D("alfredo", "Creamy Alfredo Pasta", "Italian", ["rich"], ["creamy"], 379, "veg", ["gluten", "dairy"], "individual", "10–15 min"),
+  D("burrata-salad", "Pesto Burrata Salad", "Italian", ["fresh", "herby"], ["creamy"], 429, "veg", ["dairy", "nuts"], "shared", "5–10 min"),
+  D("risotto", "Mushroom Risotto", "Italian", ["rich", "earthy", "umami"], ["creamy"], 449, "veg", ["dairy"], "individual", "20–25 min"),
+  D("tiramisu", "Tiramisu", "Italian", ["sweet", "rich"], ["creamy"], 299, "veg", ["dairy", "gluten", "egg"], "individual", "5 min"),
+  D("chicken-tacos", "Chipotle Chicken Tacos", "Mexican", ["smoky", "spicy", "tangy"], ["crunchy"], 369, "nonveg", ["gluten"], "shared", "10–15 min"),
+  D("burrito-bowl", "Black Bean Burrito Bowl", "Mexican", ["tangy", "fresh", "spicy"], ["soft"], 339, "vegan", [], "individual", "10–15 min"),
+  D("nachos", "Loaded Nachos", "Mexican", ["rich", "spicy"], ["crunchy"], 329, "veg", ["dairy"], "shared", "10–15 min"),
+  D("street-corn", "Charred Street Corn", "Mexican", ["smoky", "tangy"], ["creamy"], 229, "veg", ["dairy"], "shared", "10 min"),
+  D("churros", "Churros & Chocolate", "Mexican", ["sweet"], ["crispy"], 249, "veg", ["gluten", "dairy"], "shared", "10 min"),
+  D("hummus", "Hummus & Warm Pita", "Mediterranean", ["earthy", "tangy"], ["creamy"], 279, "vegan", ["gluten", "sesame"], "shared", "5–10 min"),
+  D("falafel-wrap", "Falafel Wrap", "Mediterranean", ["herby", "earthy"], ["crispy"], 299, "vegan", ["gluten", "sesame"], "individual", "10–15 min"),
+  D("grilled-fish", "Lemon Butter Grilled Fish", "Mediterranean", ["fresh", "tangy", "grilled"], ["soft"], 549, "nonveg", ["fish", "dairy"], "individual", "20–25 min"),
+];
+const dish = id => DISHES.find(d => d.id === id);
+
+// Liking a photo, ordering a dish and enjoying a dish are different signals,
+// so they do not move the taste graph by the same amount.
+const W = { swipe: 1, order: 2, feedback: 4 };
+
+const newProfile = () => ({
+  sig: {},                 // "t:spicy" | "x:crispy" | "c:Italian" -> { pos, neg }
+  diet: null,              // null | "veg" | "vegan" — only ever set by the guest
+  allergens: [],           // only ever set by the guest
+  confirmed: false,        // restrictions explicitly confirmed, never inferred
+  budget: 0, mood: "any",
+  memory: {},              // dishId -> "enjoyed" | "disliked"
+  share: { taste: true, spending: true, memory: true },
+});
+
+const keys = d => [...d.taste.map(t => "t:" + t), ...d.texture.map(t => "x:" + t), "c:" + d.cuisine];
+const bump = (p, k, side, w) => { (p.sig[k] ||= { pos: 0, neg: 0 })[side] += w; };
+const learn = (p, d, liked, w) => keys(d).forEach(k => bump(p, k, liked ? "pos" : "neg", w));
+const pref = (p, k) => { const s = p.sig[k]; return s ? (s.pos - s.neg) / (s.pos + s.neg + 2) : 0; };
+const signals = p => Object.values(p.sig).reduce((n, s) => n + s.pos + s.neg, 0);
+
+// Hard filter. Runs on the guest's confirmed restrictions only.
+const allowed = (p, d) =>
+  !(p.diet === "veg" && d.diet === "nonveg") && !(p.diet === "vegan" && d.diet !== "vegan") &&
+  !d.allergens.some(a => p.allergens.includes(a));
+const blockers = (p, d) => [
+  ...(p.diet === "veg" && d.diet === "nonveg" ? ["not vegetarian"] : []),
+  ...(p.diet === "vegan" && d.diet !== "vegan" ? ["not vegan"] : []),
+  ...d.allergens.filter(a => p.allergens.includes(a)).map(a => "contains " + a),
+];
+
+const familiarity = (p, d) => { const ks = keys(d); return ks.filter(k => p.sig[k]?.pos > 0).length / ks.length; };
+
+// Taste compatibility + current intent + budget + memory -> illustrative 1..99 score.
+function match(p, d) {
+  const tags = keys(d).slice(0, -1);
+  const tagAff = tags.reduce((s, k) => s + pref(p, k), 0) / tags.length;
+  let s = 50 + 50 * (0.65 * tagAff + 0.35 * pref(p, "c:" + d.cuisine));
+  if (p.share.spending && p.budget && d.price > p.budget) s -= 15;
+  if (p.share.memory && p.memory[d.id]) s += p.memory[d.id] === "enjoyed" ? 10 : -25;
+  const has = t => d.taste.includes(t) || d.texture.includes(t);
+  if (p.mood === "light") s += (has("fresh") || has("herby") ? 8 : 0) - (has("rich") ? 8 : 0);
+  if (p.mood === "comfort") s += has("rich") || has("creamy") ? 8 : 0;
+  if (p.mood === "adventurous") s += 12 * (1 - familiarity(p, d));
+  return Math.max(1, Math.min(99, Math.round(s)));
+}
+
+function why(p, d) {
+  const liked = keys(d).filter(k => pref(p, k) > 0.15).sort((a, b) => pref(p, b) - pref(p, a)).slice(0, 2).map(k => k.slice(2));
+  if (p.share.memory && p.memory[d.id] === "enjoyed") return "You enjoyed this before";
+  return liked.length ? "Because you like " + liked.join(" and ") : "Outside your usual — a stretch pick";
+}
+
+// Three discovery sections so personalisation does not become a filter bubble.
+function menu(p) {
+  const ok = DISHES.filter(d => allowed(p, d));
+  if (!p.share.taste || !signals(p)) return { plain: true, fav: [], fresh: [], explore: [], all: DISHES };
+  const scored = ok.map(d => ({ d, score: match(p, d), fam: familiarity(p, d) })).sort((a, b) => b.score - a.score);
+  const knownCuisine = x => pref(p, "c:" + x.d.cuisine) > 0;
+  const fav = scored.filter(x => knownCuisine(x) && x.score >= 60).slice(0, 4);
+  const fresh = scored.filter(x => !knownCuisine(x) && x.score >= 55).slice(0, 4);
+  const used = new Set([...fav, ...fresh].map(x => x.d.id));
+  const explore = scored.filter(x => !used.has(x.d.id) && p.memory[x.d.id] !== "disliked" && x.score >= 35)
+    .sort((a, b) => a.fam - b.fam || b.score - a.score).slice(0, 3);
+  return { plain: false, fav, fresh, explore, all: DISHES };
+}
+
+// Temporary collective profile for one table. Nobody's restriction is overridden,
+// and the min term stops a majority favourite from sidelining one person.
+function groupMenu(members) {
+  const rows = DISHES.filter(d => d.portion === "shared").map(d => {
+    const out = members.filter(m => !allowed(m.p, d)).map(m => m.name);
+    const each = members.map(m => match(m.p, d));
+    const score = Math.round(0.6 * each.reduce((a, b) => a + b, 0) / each.length + 0.4 * Math.min(...each));
+    return { d, each, score, out };
+  });
+  const shared = rows.filter(r => !r.out.length).sort((a, b) => b.score - a.score).slice(0, 5);
+  const solo = members.map(m => {
+    const best = DISHES.filter(d => d.portion === "individual" && allowed(m.p, d))
+      .map(d => ({ d, score: match(m.p, d) })).sort((a, b) => b.score - a.score)[0];
+    return { name: m.name, ...best };
+  });
+  return { shared, solo, leftOut: rows.filter(r => r.out.length).length };
+}
+
+function feedback(p, d, { again, spice, expect }) {
+  const enjoyed = again && expect !== "worse";
+  learn(p, d, enjoyed, W.feedback + (expect === "better" ? 1 : 0));
+  if (spice !== "right" && d.taste.includes("spicy")) bump(p, "t:spicy", spice === "mild" ? "pos" : "neg", 2);
+  p.memory[d.id] = enjoyed ? "enjoyed" : "disliked";
+}
+
+const pct = (p, k) => Math.round(50 + 50 * pref(p, k));
+const dna = (p, prefix) => Object.keys(p.sig).filter(k => k.startsWith(prefix))
+  .map(k => ({ name: k.slice(2), pct: pct(p, k) })).sort((a, b) => b.pct - a.pct);
+
+// Sample people for the prototype. Built from the same signals a real guest would generate.
+function sample(likes, dislikes, extra = {}) {
+  const p = Object.assign(newProfile(), { confirmed: true }, extra);
+  likes.forEach(id => { learn(p, dish(id), true, W.order + W.feedback); p.memory[id] = "enjoyed"; });
+  dislikes.forEach(id => { learn(p, dish(id), false, W.feedback); p.memory[id] = "disliked"; });
+  return p;
+}
+const returningGuest = () => sample(["kimchi-rice", "dumplings", "paneer-tikka", "truffle-pizza", "green-curry"], ["tiramisu"], { budget: 500 });
+const FRIENDS = [
+  { name: "Aman", note: "Loves smoky and spicy", p: sample(["tandoori-chicken", "butter-chicken", "chicken-tacos", "korean-chicken", "paneer-tikka"], ["burrata-salad", "salmon-roll"]) },
+  { name: "Riya", note: "Vegetarian", p: sample(["truffle-pizza", "alfredo", "risotto", "chilli-paneer", "tiramisu"], ["kimchi-rice"], { diet: "veg" }) },
+  { name: "Rahul", note: "Nut allergy · prefers mild", p: sample(["dumplings", "miso-ramen", "tofu-bao", "truffle-pizza"], ["arrabbiata", "tandoori-chicken"], { allergens: ["nuts"] }) },
+];

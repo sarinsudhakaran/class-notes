@@ -63,26 +63,42 @@
 <body>
 <div class="wrap">
   <section class="hero">
-    <div class="eyebrow">Week 1 &middot; Apartment ecosystem case study</div>
+    <div class="eyebrow" id="eyebrow"></div>
     <h1>Supporting documents</h1>
-    <p>Everything the week's work rests on: the questionnaire, the assignment and the PRD, plus the research the team gathered.</p>
+    <p id="intro"></p>
     <a class="btn" href="/">&larr; Class notes</a>
   </section>
 
   <h2 style="--hue:#0071e3"><span class="chip">&#9733;</span>Working documents</h2>
-  <div class="tiles">
-    <a class="tile" style="--hue:#0071e3" href="/discovery"><b>&#127908; Discovery questionnaire</b><span>The interview form used in the field</span></a>
-    <a class="tile" style="--hue:#5856d6" href="/assignment"><b>&#128203; 26 Nov assignment</b><span>Shareability demand/supply worksheet</span></a>
-    <a class="tile" style="--hue:#248a3d" href="/prd"><b>&#129517; Discovery PRD</b><span>Worker welfare, on the template</span></a>
-  </div>
+  <div class="tiles" id="tiles"></div>
 
   <h2 style="--hue:#5856d6"><span class="chip">&#128193;</span>Research folders<span class="count" id="total"></span></h2>
   <div id="folders"></div>
-  <p class="note">User interviews are not published here yet &mdash; the raw files name interviewees.</p>
+  <p class="note" id="note"></p>
 </div>
 <script>
   const HUES = ["#0071e3","#5856d6","#8944ab","#d30f45","#c93400","#248a3d","#0e7a8d","#0071a4","#7f6545"];
-  const folders = (typeof SUPPORTING !== "undefined" && SUPPORTING["week-1"]) || [];
+  const WEEKS = {
+    1: { eyebrow: "Week 1 · Apartment ecosystem case study",
+         intro: "Everything the week's work rests on: the questionnaire, the assignment and the PRD, plus the research the team gathered.",
+         note: "User interviews are not published here yet — the raw files name interviewees.",
+         tiles: [["/discovery", "🎤 Discovery questionnaire", "The interview form used in the field"],
+                 ["/assignment", "📋 26 Nov assignment", "Shareability demand/supply worksheet"],
+                 ["/prd", "🧭 Discovery PRD", "Worker welfare, on the template"]] },
+    2: { eyebrow: "Week 2 · Restaurant discovery · Food Passport",
+         intro: "The Food Passport PRD, the clickable prototype built from it, and the design flow that records every screen.",
+         note: "",
+         tiles: [["/food-passport", "🍽 Food Passport prototype", "Clickable MVP on mock data"],
+                 ["/supporting-documents/week-2/prototype/design-flow", "🗺 Design flow", "Screens, flow and what is not built"]] }
+  };
+  const wk = WEEKS[new URLSearchParams(location.search).get("week")] ? new URLSearchParams(location.search).get("week") : "1";
+  const W = WEEKS[wk];
+  document.getElementById("eyebrow").textContent = W.eyebrow;
+  document.getElementById("intro").textContent = W.intro;
+  document.getElementById("note").textContent = W.note;
+  document.getElementById("tiles").innerHTML = W.tiles.map(([href, title, sub], i) =>
+    `<a class="tile" style="--hue:${["#0071e3", "#5856d6", "#248a3d"][i % 3]}" href="${href}"><b>${title}</b><span>${sub}</span></a>`).join("");
+  const folders = (typeof SUPPORTING !== "undefined" && SUPPORTING["week-" + wk]) || [];
   const esc = s => s.replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
   document.getElementById("total").textContent = folders.reduce((n, f) => n + f.files.length, 0) + " files";
   document.getElementById("folders").innerHTML = folders.map((f, i) => `
