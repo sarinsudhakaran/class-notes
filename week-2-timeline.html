@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Week 2 timeline: steps and decisions</title>
+<style>
+  :root { --bg:#f5f5f7; --card:#fff; --text:#1d1d1f; --muted:#6e6e73; --line:#e3e3e8; --soft:#f2f2f7; --accent:#0071e3; --gap:#b25000; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#000; --card:#1c1c1e; --text:#f5f5f7; --muted:#98989d; --line:#2c2c2e; --soft:#2c2c2e; --accent:#0a84ff; --gap:#ff9f0a; } }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font:16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; -webkit-font-smoothing:antialiased; }
+  .wrap { max-width:920px; margin:0 auto; padding:28px 16px 72px; }
+  a { color:var(--accent); }
+  header .eyebrow { font-size:.78rem; font-weight:700; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); }
+  h1 { font-size:clamp(1.6rem, 4.5vw, 2.3rem); line-height:1.15; margin:6px 0 10px; letter-spacing:-.02em; }
+  header p { margin:0 0 6px; color:var(--muted); max-width:68ch; }
+  nav { display:flex; flex-wrap:wrap; gap:8px; margin:18px 0 6px; }
+  nav a { text-decoration:none; font-weight:600; font-size:.85rem; padding:9px 14px; min-height:40px; border-radius:10px; background:var(--card); border:1px solid var(--line); color:var(--text); }
+  h2 { font-size:1.35rem; margin:44px 0 6px; letter-spacing:-.01em; scroll-margin-top:16px; }
+  .sub { color:var(--muted); margin:0 0 18px; max-width:68ch; }
+  .group { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:18px 20px 8px; margin:0 0 14px; }
+  .group h3 { margin:0; font-size:1.05rem; }
+  .when { color:var(--muted); font-size:.82rem; font-weight:600; margin:2px 0 10px; }
+  ol.steps { list-style:none; margin:0; padding:0; }
+  ol.steps li { display:grid; grid-template-columns:38px 1fr; gap:10px; padding:9px 0; border-top:1px solid var(--line); }
+  ol.steps li .n { font-variant-numeric:tabular-nums; font-weight:700; color:var(--accent); font-size:.9rem; padding-top:1px; }
+  ol.steps li .d { display:block; color:var(--muted); font-size:.78rem; }
+  .scroll { overflow-x:auto; -webkit-overflow-scrolling:touch; border:1px solid var(--line); border-radius:16px; background:var(--card); }
+  table { border-collapse:collapse; width:100%; min-width:680px; font-size:.92rem; }
+  th, td { text-align:left; vertical-align:top; padding:11px 14px; border-bottom:1px solid var(--line); }
+  tr:last-child td { border-bottom:0; }
+  th { font-size:.74rem; text-transform:uppercase; letter-spacing:.05em; color:var(--muted); background:var(--soft); position:sticky; top:0; }
+  td:first-child { font-weight:600; width:34%; } td:last-child { white-space:nowrap; color:var(--muted); width:92px; }
+  .nogap { color:var(--gap); font-weight:600; }
+  ul.open { margin:0; padding-left:20px; } ul.open li { margin-bottom:8px; }
+  footer { margin-top:40px; color:var(--muted); font-size:.85rem; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="eyebrow">Week 2 · 30 November to 4 December 2026</div>
+    <h1>The week, step by step</h1>
+    <p>What was worked on, the steps taken, and each decision with its reason. Built only from the five class notes of this week.</p>
+    <p>The notes describe the team's sessions, so steps read as "we". Where the notes name who said or decided something, the name is kept. Where the notes give no reason, the page says so.</p>
+    <nav><a href="/">&larr; Class notes</a><a href="#timeline">Timeline</a><a href="#decisions">Decisions</a><a href="#open">Left open</a></nav>
+  </header>
+
+  <h2 id="timeline">Timeline</h2>
+  <p class="sub" id="tsub"></p>
+  <div id="groups"></div>
+
+  <h2 id="decisions">Decisions</h2>
+  <p class="sub" id="dsub"></p>
+  <div class="scroll"><table><thead><tr><th>Decision</th><th>Reason in the notes</th><th>Date</th></tr></thead><tbody id="dec"></tbody></table></div>
+
+  <h2 id="open">Left open in the notes</h2>
+  <p class="sub">Questions the notes raise and do not settle.</p>
+  <ul class="open" id="openlist"></ul>
+
+  <footer>Source: class notes for 30 November, 1, 2, 3 and 4 December 2026. There is no note for 5 December, so the page stops at the 4th.</footer>
+</div>
+<script>
+  const NONE = "The notes give no reason.";
+  // [title, dates, [[date, step], ...]]
+  const GROUPS = [
+    ["Looking back at week 1 and fixing how the team works", "30 Nov", [
+      ["30 Nov", "Listed what worked in week 1: the presentation drew no negative feedback, and the collaboration stood out."],
+      ["30 Nov", "Listed what to improve: there was no weekly plan, so sessions ran to 2–3 AM and the presentation became a 3–4 AM Friday crunch."],
+      ["30 Nov", "Agreed a start time of 8:30 PM and a hard stop for work at 1:00–1:30 AM."],
+      ["30 Nov", "Sohan took on a Scrum-style plan for each session: timed objectives, voting rounds and a defined outcome."],
+      ["30 Nov", "Proposed rotating roles weekly so everyone covers each one by week 5–6. Not yet fixed."],
+      ["30 Nov", "Agreed to start the presentation on Thursday, not Friday night."]]],
+    ["Reading the case study and setting the scope", "30 Nov – 1 Dec", [
+      ["30 Nov", "Read the case study together on a shared screen and highlighted the terms to unpack."],
+      ["30 Nov", "Noted the pain points the case study names: calling waiters over, OTP login, cluttered PDF or web menus."],
+      ["30 Nov", "Set the fieldwork: each person visits one restaurant and notes the pain points."],
+      ["1 Dec", "Wrote down the mandate: improve the guest experience from entering the restaurant to leaving, for one restaurant category and one guest persona."],
+      ["1 Dec", "Set who is in scope: guests, waiters, kitchen staff and restaurant managers."],
+      ["1 Dec", "Set what is out of scope: restaurant discovery, aggregator flows and home delivery."],
+      ["1 Dec", "Sohan asked whether aggregator and card discounts at payment are in scope; the team kept payment in and aggregator discovery out."]]],
+    ["Defining the keywords and framing the problem", "1 Dec", [
+      ["1 Dec", "Voted to do the keyword exercise together: 20–25 minutes of individual work, then group discussion."],
+      ["1 Dec", "Sohan pre-filled the keyword sheet with Claude, reviewed it by hand and marked the key insights."],
+      ["1 Dec", "Sonam fed the keyword sheet and the brief into Claude to produce one set of definitions, mapped against Deepak's discovery framework."],
+      ["1 Dec", "Rated the framing on three questions: why this (plausible but unproven), why now (strongest), why us (weakest)."],
+      ["1 Dec", "Wrote out today's journey and where it breaks: sit down, find the QR code, WhatsApp, OTP, menu and cart, kitchen, UPI payment, leave."]]],
+    ["Interviewing diners and collating the research", "1 – 2 Dec", [
+      ["1 Dec", "Ran interviews live on the call, with one teammate asking and the rest taking notes. The notes record Sohan's, Osho's and Himanshi's (two diners in Canada)."],
+      ["1 Dec", "Pulled six themes across the interviews: menu complexity, waiter dependence, QR ordering dividing people, group ordering, payment, consistency."],
+      ["1 Dec", "Set next steps: more interviews with family and friends across every category, and answers to Deepak's framework questions in the shared Excel."],
+      ["2 Dec", "Pasted raw transcripts into Anil's shared Google Doc, one tab per person, transcript first and observations below."],
+      ["2 Dec", "Compared who uses QR and who uses paper menus: older diners, new outlets and younger diners, introverts."],
+      ["2 Dec", "Heard Osho's comparison: Haldiram's, with a broken QR code and paper menus, was busier than a Burger King where everything worked."],
+      ["2 Dec", "Heard Sohan's account of group ordering: five people talking over each other, a 15-minute ordering process and a complicated split bill."]]],
+    ["Defining a restaurant and mapping the journey and ecosystem", "2 Dec", [
+      ["2 Dec", "Reached a working definition: a commercial establishment whose primary business is preparing and serving food or drinks to paying customers."],
+      ["2 Dec", "Listed the restaurant categories in the Google Sheet, and left cloud kitchens and drive-throughs out of the dine-in focus."],
+      ["2 Dec", "Went through Deepak's human journey in eleven stages, from attention at the door to payment and review."],
+      ["2 Dec", "Mapped the ecosystem and each actor's north star: customer, owner, waiter, manager, kitchen staff, tech vendor."],
+      ["2 Dec", "Set homework: one proposed solution per person, and opportunity spaces across the restaurant ecosystem."]]],
+    ["Reading the scores and debating whether to bundle", "3 Dec", [
+      ["3 Dec", "Read Anil's document, which scores ten opportunity spaces on evidence, pain, paying market and tailwind."],
+      ["3 Dec", "Sarin asked why the document opens with \"food first\" when the top-scored space is visibility after the order; Anil explained the opening list is not a ranking."],
+      ["3 Dec", "Looked at the ten spaces consolidated into three: hospitality across the journey, menu decision intelligence, collective ordering."],
+      ["3 Dec", "Debated clubbing: Sarin argued for converging on one problem; Deepak and Aprameya explained when bundling is valid."],
+      ["3 Dec", "Deepak ran the rest of the session Sarin's way: category first, then narrowing step by step."]]],
+    ["Choosing the category, the opportunity space and the user problem", "3 Dec", [
+      ["3 Dec", "Fixed the category: casual dining, about ₹500–1,000 a person, alcohol included, about 200 guests and roughly 40 tables."],
+      ["3 Dec", "Listed four opportunity spaces within casual dining and chose decision intelligence."],
+      ["3 Dec", "Wrote the objective: help different users, individuals and groups, make decisions by solving coordination for them."],
+      ["3 Dec", "Listed why people come to casual dining, and noted they come for an experience, not only food."],
+      ["3 Dec", "Listed eight sub-opportunities inside decision intelligence."],
+      ["3 Dec", "Parked the ideas that came up (food passport, swipe, sensors, batch pricing, order status, visit history, near-expiry discounts) as solutions."],
+      ["3 Dec", "Listed six user-level problems and chose one: uncertainty about what I, or my group, will enjoy from this menu."],
+      ["3 Dec", "Traced it from observed behaviour (too many choices) to the human problem to the opportunity: increase decision confidence by reducing cognitive overload."],
+      ["3 Dec", "Set the rules for the next call: one idea each, ten minutes to choose, nothing reopens."]]],
+    ["Mapping the group journey and picking the problem to solve", "4 Dec", [
+      ["4 Dec", "Wrote out every step of a group meal with Aprameya, with no solution in mind: fourteen steps from entering to leaving."],
+      ["4 Dec", "Renamed step 4 \"first order placement\" after Sarin pointed out desserts and drinks are ordered later."],
+      ["4 Dec", "Each person picked one problem and gave a reason."],
+      ["4 Dec", "Chose group decisions."],
+      ["4 Dec", "Marked which steps belong to the problem: seating and menu discovery out; reading and passing the menu, asking for preferences and finalising in."],
+      ["4 Dec", "Sohan noted the prototypes follow two approaches: pick from the menu, or describe what you want."],
+      ["4 Dec", "Deepak stopped the journey exercise and moved the team to solutions."]]],
+    ["Reviewing the solutions and agreeing on the food passport", "4 Dec", [
+      ["4 Dec", "Reviewed Sarin's prototype; Deepak's feedback was to remove the questions, start a table session, build the profile from existing order data and work on the design."],
+      ["4 Dec", "Reviewed Anil's swipe prototype; Deepak's feedback was to combine it with Sarin's."],
+      ["4 Dec", "Reviewed Abhinav's taste graph; Deepak's feedback was too much text, and do not show the guest a graph."],
+      ["4 Dec", "Discussed where the product sits; Deepak said offering it beside the QR menu and the paper menu would be very hard."],
+      ["4 Dec", "Deepak produced the food passport concept from one prompt containing the call's conversation and the four ideas."],
+      ["4 Dec", "Agreed that all four ideas combine into one solution."],
+      ["4 Dec", "Discussed data and privacy: consent, an anonymous profile, and order emails in Gmail as a source."],
+      ["4 Dec", "Sarin built a passport prototype during the call from Deepak's prompt, and took feedback from Deepak, Sohan and Keerthi."]]],
+    ["Setting the design direction and splitting the work", "4 Dec", [
+      ["4 Dec", "Set the design direction: dark theme, modern, Gen Z, a mix of premium and playful, with micro-animations and sound effects."],
+      ["4 Dec", "Split the work: Sohan leads the solution with Osho, Anil and Keerthi; Abhinav leads the PRD; Vikas leads the presentation and skit with Sarin."],
+      ["4 Dec", "Set next steps: build the prototype with fewer steps and no graph shown, write the PRD, prepare the presentation, and answer the adoption question."]]]
+  ];
+
+  // [decision, reason, date]
+  const DECISIONS = [
+    ["Start sessions at 8:30 PM and stop work at 1:00–1:30 AM", "Week 1 had no weekly plan, so sessions ran to 2–3 AM.", "30 Nov"],
+    ["Run each session on a time-boxed plan with voting rounds and a defined outcome (Sohan)", "\"Structure would have saved week 1.\"", "30 Nov"],
+    ["Start the presentation on Thursday", "In week 1 the presentation turned into a 3–4 AM Friday crunch.", "30 Nov"],
+    ["Keep the payment experience in scope and aggregator discovery out", "Sonam: one device could show offers at checkout without widening the scope.", "1 Dec"],
+    ["Do the keyword exercise together: individual work first, then group discussion", "The team voted to do it \"as in week 1\". No further reason is given.", "1 Dec"],
+    ["Define a restaurant by its primary business", "\"Primary business\" is what rules out the paanwala or a chemist selling snacks.", "2 Dec"],
+    ["Leave cloud kitchens out", "They are delivery only, with no dine-in.", "2 Dec"],
+    ["Leave drive-throughs out of the dine-in focus", "The notes call them \"borderline\" and give no further reason.", "2 Dec"],
+    ["Use the transcripts in Anil's Google Doc as the source of truth", NONE, "2 Dec"],
+    ["Narrow step by step, category first, instead of choosing by combined score (Deepak ran the session Sarin's way)", "Sarin's position: converge on one problem that truly hurts; a single problem ships faster and gets feedback sooner; a combined score should not decide.", "3 Dec"],
+    ["Category: casual dining", "It is 49% of the market by size.", "3 Dec"],
+    ["Include alcohol", "Excluding it limits scale (Sonam); resto bars are casual dining with liquor and families go there (Abhinav); the data supports it (Deepak). It is one more workflow, not a different product.", "3 Dec"],
+    ["Target about 200 guests, roughly 40 tables, not 50–75", "A restaurant needs volume before it adopts a tech system.", "3 Dec"],
+    ["Spend of about ₹500–1,000 a person, with Dhaba 1947 as the example", NONE, "3 Dec"],
+    ["Opportunity space: decision intelligence", "The notes record the choice among four spaces but not why this one. They say a space should cover several problems and make sense for business, product and systems.", "3 Dec"],
+    ["Park the ideas raised as solutions", "The team was still in the problem space.", "3 Dec"],
+    ["User problem: uncertainty about what I, or my group, will enjoy from this menu (proposed by Sarin, backed by Deepak and Keerthi)", "It is frequent, the burden is high, it weighs heavily on the purchase, and it is unmet.", "3 Dec"],
+    ["Rules for the next call: one idea each, ten minutes to choose, nothing reopens", NONE, "3 Dec"],
+    ["Problem to solve: group decisions", "The notes list each person's pick and reason (Keerthi: agreeing on the order takes the most time; Vikas: chaotic). They do not state how the final choice was made.", "4 Dec"],
+    ["Do not solve for waiting time", "Aprameya: the wait is by design when a group orders more; cutting it needs kitchen efficiency, which is out of scope.", "4 Dec"],
+    ["Seating is out", "A guest just says \"we are five\"; finding the table is the restaurant's job.", "4 Dec"],
+    ["Menu discovery is out", "Paper or digital is the restaurant's choice, not a group decision.", "4 Dec"],
+    ["Reading and passing the menu is in", "People say \"I'm fine with anything\" when they cannot see the menu (Keerthi).", "4 Dec"],
+    ["Asking for preferences and finalising is in", "Finalising is itself a loop of decisions.", "4 Dec"],
+    ["Go straight to solutions instead of rewriting the journey (Deepak)", "The team had already decided to solve group decisions, and 90% of the discovery was done.", "4 Dec"],
+    ["Combine all four ideas into one solution, the food passport", "The passport and the graph are the data, and the swipe is how a first-time guest's taste is captured.", "4 Dec"],
+    ["Remove the questions from the flow", "Asking for favourite foods makes the guest choose, which is the fatigue being solved.", "4 Dec"],
+    ["Do not show the guest a graph", "Deepak's feedback; Sohan: guests will not understand a graph.", "4 Dec"],
+    ["Take consent and keep the profile anonymous (Deepak's guidance)", "Osho raised the new data protection laws. Deepak: food data carries less risk than fintech or health data.", "4 Dec"],
+    ["Show the big vision in the presentation and the first step in the product", "Roadmaps come in week 7.", "4 Dec"],
+    ["Design direction: dark theme, modern, Gen Z, premium and playful", "The notes give references (CRED, Playful, Duolingo) and no reason.", "4 Dec"],
+    ["Workstreams: Sohan leads the solution, Abhinav the PRD, Vikas the presentation and skit with Sarin", "Sohan is this week's second builder. The notes give no reason for the other two.", "4 Dec"]
+  ];
+
+  const OPEN = [
+    "Rotating roles weekly was proposed on 30 November and not fixed.",
+    "Where the product sits. Two routes are recorded on 4 December (the passport made larger than life, or an app the restaurant provides); the notes do not record a choice.",
+    "Pick from the menu, or describe what you want. Sohan said the team must choose a direction; the notes do not record a choice.",
+    "Whether the result is a fixed order or a filtered menu. Keerthi said a menu to choose from is safer; the notes do not record a decision.",
+    "What makes a guest install or tap the passport. Sarin's open question; Deepak said the team has to answer it.",
+    "Whether each person visited a restaurant, as set on 30 November. The notes do not say."
+  ];
+
+  const esc = s => s.replace(/[&<>]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;" }[c]));
+  let n = 0;
+  document.getElementById("groups").innerHTML = GROUPS.map(([t, when, steps], g) => `
+    <section class="group"><h3>${g + 1}. ${esc(t)}</h3><div class="when">${when}</div>
+      <ol class="steps">${steps.map(([d, s]) => `<li><span class="n">${++n}</span><span>${esc(s)}<span class="d">${d}</span></span></li>`).join("")}</ol></section>`).join("");
+  document.getElementById("tsub").textContent = `${n} steps in ${GROUPS.length} pieces of work, in the order they happened.`;
+  const gaps = DECISIONS.filter(d => /no reason|do not state|not why|no further reason/i.test(d[1])).length;
+  document.getElementById("dsub").textContent = `${DECISIONS.length} decisions. For ${gaps} of them the notes give no reason, or only part of one; those are marked.`;
+  document.getElementById("dec").innerHTML = DECISIONS.map(([d, r, dt]) =>
+    `<tr><td>${esc(d)}</td><td${/no reason|do not state|not why|no further reason/i.test(r) ? ' class="nogap"' : ""}>${esc(r)}</td><td>${dt}</td></tr>`).join("");
+  document.getElementById("openlist").innerHTML = OPEN.map(o => `<li>${esc(o)}</li>`).join("");
+</script>
+</body>
+</html>
