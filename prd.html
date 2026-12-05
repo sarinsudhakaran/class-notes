@@ -100,8 +100,15 @@
 
 <script>
   const slug = s => s.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
-  const W2 = new URLSearchParams(location.search).get("week") === "2", SRC = W2 ? "/supporting-documents/week-2/prd/food-passport-prd.md" : "/prd.md";
-  if (W2) {
+  const Q = new URLSearchParams(location.search), SUM = Q.get("doc") === "summary", W2 = Q.get("week") === "2",
+        SRC = SUM ? "/supporting-documents/week-2/summary/how-we-got-here.md" : W2 ? "/supporting-documents/week-2/prd/food-passport-prd.md" : "/prd.md";
+  if (SUM) {
+    document.title = "How we got here";
+    document.querySelector(".hero .eyebrow").textContent = "Weeks 1 and 2 · Summary";
+    document.querySelector(".hero h1").textContent = "How we got here — every step from two briefs to the Food Passport";
+    document.querySelector(".hero p").textContent = "What the team did, day by day, across both case studies: the activities, what each one produced, and the method that came out of it.";
+    document.querySelector(".actions").innerHTML = '<a class="btn" href="/">&larr; Class notes</a><a class="btn" href="/prd?week=2">Food Passport PRD</a><a class="btn" href="/food-passport">Open the prototype</a><a class="btn" href="' + SRC + '" download="how-we-got-here.md">&darr; Download .md</a>';
+  } else if (W2) {
     document.title = "Food Passport PRD";
     document.querySelector(".hero .eyebrow").textContent = "Week 2 case study · PRD";
     document.querySelector(".hero h1").textContent = "Food Passport PRD — helping a table decide together";

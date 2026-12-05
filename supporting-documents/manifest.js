@@ -300,6 +300,17 @@ const SUPPORTING = {
    ]
   },
   {
+   "id": "summary",
+   "label": "Summary",
+   "files": [
+    {
+     "name": "how-we-got-here.md",
+     "path": "supporting-documents/week-2/summary/how-we-got-here.md",
+     "kb": 14
+    }
+   ]
+  },
+  {
    "id": "working-sheets",
    "label": "Working sheets",
    "files": [
