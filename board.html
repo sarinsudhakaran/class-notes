@@ -24,7 +24,10 @@
   .done .card::before { background:var(--leaf); }
   label { display:grid; gap:4px; font-size:12px; line-height:16px; font-weight:600; letter-spacing:.08em; text-transform:uppercase; color:var(--plum); }
   label:first-child { padding-right:40px; }
-  input { font:400 16px/24px var(--font-sans); color:var(--ink); width:100%; height:48px; padding:0 12px; background:var(--surface); border:2px solid var(--cloud); border-radius:12px; }
+  .card { cursor:grab; }
+  .col.over { outline:3px dashed var(--plum); outline-offset:8px; border-radius:20px; }
+  .col { min-height:160px; }
+  input, select { font:400 16px/24px var(--font-sans); color:var(--ink); width:100%; height:48px; padding:0 12px; background:var(--surface); border:2px solid var(--cloud); border-radius:12px; }
   .remove { justify-self:start; min-height:44px; padding:0; border:0; background:none; color:var(--ink-muted); font:600 14px/20px var(--font-sans); text-decoration:underline; text-underline-offset:4px; cursor:pointer; }
   footer { margin-top:32px; color:var(--ink-muted); font-size:14px; }
   @media (max-width:860px) { .cols { grid-template-columns:1fr; } }
@@ -38,7 +41,7 @@
   <header class="hero">
     <div class="eyebrow">Group 4 · team events</div>
     <h1>Team events board</h1>
-    <p>One card per event. Add who is organising it and the date, and the card moves to Planned. Once the date has passed it moves to Done.</p>
+    <p>One card per event. Add who is organising it and the date, then drag the card to another column, or use “Move to” on the card.</p>
   </header>
   <div class="tools">
     <button type="button" class="btn" id="add">Add a card</button>
@@ -55,12 +58,13 @@
 const KEY = 'team-events-board';
 let cards;
 try { cards = JSON.parse(localStorage.getItem(KEY)); } catch (e) {}
-if (!Array.isArray(cards)) cards = ['Beer day', 'Game day', 'Dinner / food day'].map((title, i) => ({ id: i + 1, title, who: '', date: '' }));
+if (!Array.isArray(cards)) cards = ['Beer day', 'Game day', 'Dinner / food day'].map((title, i) => ({ id: i + 1, title, who: '', date: '', status: 'plan' }));
 const save = () => { try { localStorage.setItem(KEY, JSON.stringify(cards)); } catch (e) {} };
-const today = () => new Date().toLocaleDateString('en-CA'); // local YYYY-MM-DD
-// A card is planned once it has an organiser and a date, and done once that date has passed.
-const status = (c) => (!c.who.trim() || !c.date ? 'plan' : c.date < today() ? 'done' : 'planned');
-const EMPTY = { plan: 'Nothing left to plan.', planned: 'Nothing planned yet. Add a name and a date to a card.', done: 'No events done yet.' };
+const NAMES = { plan: 'To plan', planned: 'Planned', done: 'Done' };
+cards.forEach((c) => { if (!NAMES[c.status]) c.status = 'plan'; });
+const status = (c) => c.status;
+const move = (id, s) => { const c = cards.find((x) => String(x.id) === String(id)); if (c && NAMES[s]) { c.status = s; save(); render(); } };
+const EMPTY = { plan: 'Nothing left to plan.', planned: 'Nothing planned yet. Drag a card here.', done: 'No events done yet.' };
 
 function field(card, key, text, type) {
   const label = document.createElement('label'), input = document.createElement('input');
@@ -68,7 +72,6 @@ function field(card, key, text, type) {
   if (key === 'title') input.placeholder = 'Name the event';
   if (key === 'who') input.placeholder = 'Who is organising?';
   input.addEventListener('input', () => { card[key] = input.value; save(); });
-  input.addEventListener('change', render); // move the card when the field is left, not on every key
   label.append(text, input);
   return label;
 }
@@ -80,7 +83,14 @@ function render() {
       const el = document.createElement('article'); el.className = 'card'; el.dataset.id = c.id;
       const rm = document.createElement('button'); rm.type = 'button'; rm.className = 'remove'; rm.textContent = 'Remove card';
       rm.addEventListener('click', () => { if (confirm(`Remove “${c.title || 'this card'}”?`)) { cards = cards.filter((x) => x !== c); save(); render(); } });
-      el.append(field(c, 'title', 'Event', 'text'), field(c, 'who', 'Organiser', 'text'), field(c, 'date', 'Date', 'date'), rm);
+      // Drag with a mouse, or pick a column from the list (touch and keyboard).
+      el.draggable = true;
+      el.addEventListener('dragstart', (e) => { e.dataTransfer.setData('text/plain', String(c.id)); e.dataTransfer.effectAllowed = 'move'; });
+      const mv = document.createElement('label'), sel = document.createElement('select');
+      for (const k in NAMES) sel.add(new Option(NAMES[k], k, false, k === c.status));
+      sel.addEventListener('change', () => move(c.id, sel.value));
+      mv.append('Move to', sel);
+      el.append(field(c, 'title', 'Event', 'text'), field(c, 'who', 'Organiser', 'text'), field(c, 'date', 'Date', 'date'), mv, rm);
       return el;
     }));
     if (!list.length) { const p = document.createElement('p'); p.className = 'empty'; p.textContent = EMPTY[s]; box.append(p); }
@@ -88,9 +98,15 @@ function render() {
   }
 }
 document.getElementById('add').addEventListener('click', () => {
-  const c = { id: Date.now(), title: '', who: '', date: '' };
+  const c = { id: Date.now(), title: '', who: '', date: '', status: 'plan' };
   cards.push(c); save(); render();
   document.querySelector(`[data-id="${c.id}"] input`).focus();
+});
+document.querySelectorAll('.col').forEach((col) => {
+  const s = col.querySelector('div').id;
+  col.addEventListener('dragover', (e) => { e.preventDefault(); col.classList.add('over'); });
+  col.addEventListener('dragleave', (e) => { if (!col.contains(e.relatedTarget)) col.classList.remove('over'); });
+  col.addEventListener('drop', (e) => { e.preventDefault(); col.classList.remove('over'); move(e.dataTransfer.getData('text/plain'), s); });
 });
 render();
 </script>
