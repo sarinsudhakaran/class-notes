@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Case Study Sprint Map</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@700;800&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* Balance design system. Layout idea: a seven-stop rail is the map; below it one checklist panel per day.
+   One loud thing per view (sun), calm lavender paper everywhere else. Flat: no shadows, no gradients. */
+:root{
+  --ground:#edeef6; --surface:#ffffff; --cloud:#d9d8e8; --cloud-deep:#b9b6d0; --line:#d9d8e8;
+  --ink:#2e0f2c; --ink-muted:#6a4f6c; --plum:#7a2670;
+  --sun:#ffd02b; --tangerine:#ff9636; --blossom:#f07dd2; --leaf:#2dbe66; --sky:#5c9cea; --signal:#e3262b;
+  --on-fill:#2e0f2c; --focus:var(--plum);
+  --space-1:4px; --space-2:8px; --space-3:12px; --space-4:16px; --space-6:24px; --space-8:32px; --space-12:48px; --space-16:64px;
+  --radius-xs:6px; --radius-sm:12px; --radius-md:20px; --radius-lg:28px; --radius-pill:999px;
+  --font-display:"Outfit","Nunito",system-ui,sans-serif; --font-sans:"DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  color-scheme:dark;
+  --ground:#1c1426; --surface:#281d33; --cloud:#3a2e47; --cloud-deep:#5a4c6b; --line:#3a2e47;
+  --ink:#f3eef8; --ink-muted:#c3b5cc; --plum:#e7a6dd;
+  --tangerine:#ffa552; --blossom:#f28fd9; --leaf:#43d47b; --sky:#7ab0f0; --signal:#ff5a5e;
+}}
+:root[data-theme="dark"]{
+  color-scheme:dark;
+  --ground:#1c1426; --surface:#281d33; --cloud:#3a2e47; --cloud-deep:#5a4c6b; --line:#3a2e47;
+  --ink:#f3eef8; --ink-muted:#c3b5cc; --plum:#e7a6dd;
+  --tangerine:#ffa552; --blossom:#f28fd9; --leaf:#43d47b; --sky:#7ab0f0; --signal:#ff5a5e;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:104px}
+body{margin:0;background:var(--ground);color:var(--ink);font:400 16px/24px var(--font-sans);-webkit-font-smoothing:antialiased}
+a{color:var(--plum);text-underline-offset:4px}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 var(--space-6)}
+.eyebrow{font:600 14px/20px var(--font-sans);letter-spacing:.08em;text-transform:uppercase;color:var(--plum)}
+h1,h2,h3{font-family:var(--font-display);margin:0;text-wrap:balance}
+h1{font-weight:800;font-size:clamp(40px,6.4vw,64px);line-height:1;letter-spacing:-.02em}
+h2{font-weight:700;font-size:30px;line-height:36px}
+h3{font-weight:700;font-size:22px;line-height:28px}
+p{margin:0}
+
+/* Buttons and chips */
+.bl-btn{font-size:16px;font-weight:600;height:48px;padding:0 var(--space-6);border-radius:var(--radius-pill);border:2px solid var(--ink);background:transparent;color:var(--ink);display:inline-flex;align-items:center;gap:var(--space-2);text-decoration:none}
+.bl-btn--primary{background:var(--sun);border-color:var(--sun);color:var(--on-fill)}
+.bl-btn:hover{filter:brightness(.96)}
+.bl-chip{display:inline-flex;align-items:center;height:28px;padding:0 var(--space-3);border-radius:var(--radius-pill);background:var(--cloud);color:var(--plum);font-size:14px;line-height:20px;font-weight:600;white-space:nowrap;flex:none}
+.bl-chip--blossom{background:var(--blossom);color:var(--on-fill)}
+.bl-chip--tangerine{background:var(--tangerine);color:var(--on-fill)}
+
+/* Hero */
+header.top{display:grid;grid-template-columns:1.2fr 1fr;align-items:center;gap:var(--space-8);padding:var(--space-12) 0 var(--space-8)}
+header.top .copy{display:grid;gap:var(--space-4);justify-items:start}
+.lede{font-size:18px;line-height:28px;color:var(--ink-muted);max-width:52ch}
+.firsts{display:flex;flex-wrap:wrap;gap:var(--space-2)}
+.actions{display:flex;flex-wrap:wrap;gap:var(--space-4);margin-top:var(--space-2)}
+.art{position:relative;height:260px;width:360px;justify-self:center}
+.art span{position:absolute;display:block}
+
+/* The rail */
+.rail-bar{position:sticky;top:0;z-index:5;background:var(--ground);border-bottom:1px solid var(--line)}
+.rail{display:grid;grid-template-columns:repeat(7,minmax(124px,1fr));overflow-x:auto;scrollbar-width:none;padding:var(--space-3) 0}
+.stop{position:relative;display:grid;gap:2px;padding:0 var(--space-3) 0 0;text-decoration:none;color:var(--ink);min-width:0}
+.stop::before{content:"";position:absolute;left:0;right:0;top:15px;height:4px;border-radius:var(--radius-pill);background:var(--cloud)}
+.stop .dot{position:relative;width:34px;height:34px;border-radius:50%;background:var(--surface);border:2px solid var(--ink-muted);display:grid;place-items:center;font:800 15px var(--font-display);color:var(--ink)}
+.stop.part .dot{border-color:var(--ink)}
+.stop.done .dot{background:var(--leaf);border-color:var(--leaf);color:var(--on-fill)}
+.stop b{font:700 17px/22px var(--font-display);margin-top:var(--space-1)}
+.stop small{font:500 12px/16px var(--font-sans);color:var(--ink-muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.stop .gate{position:absolute;right:var(--space-3);top:8px;width:18px;height:18px;border-radius:5px;background:var(--tangerine);transform:rotate(45deg);outline:4px solid var(--ground)}
+.stop:hover b{text-decoration:underline;text-underline-offset:4px}
+
+.key{display:flex;flex-wrap:wrap;gap:var(--space-4) var(--space-6);align-items:center;padding:var(--space-6) 0 0;color:var(--ink-muted);font-size:14px}
+.key > span{display:inline-flex;align-items:center;gap:var(--space-2)}
+.key .d{width:13px;height:13px;border-radius:4px;background:var(--tangerine);transform:rotate(45deg)}
+.key .c{width:14px;height:14px;border-radius:50%;background:var(--leaf)}
+.key .bl-btn{margin-left:auto;height:40px;font-size:14px;padding:0 var(--space-4)}
+
+/* Day sections */
+.day{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:var(--space-8);padding:var(--space-12) 0;border-top:1px solid var(--line)}
+.day:first-of-type{border-top:0}
+.day .side{display:grid;gap:var(--space-4);align-content:start}
+.num{display:flex;align-items:center;gap:var(--space-3)}
+.num b{width:64px;height:64px;border-radius:50%;background:var(--cloud);display:grid;place-items:center;font:800 32px/1 var(--font-display);color:var(--ink)}
+.out{display:grid;gap:var(--space-1);color:var(--ink-muted)}
+.out .eyebrow{font-size:12px;line-height:16px}
+.gatecard{position:relative;overflow:hidden;background:var(--surface);border-radius:var(--radius-md);padding:var(--space-6);display:grid;gap:var(--space-2)}
+.gatecard::before{content:"";position:absolute;top:-32px;right:-32px;width:96px;height:96px;border-radius:50%;background:var(--tangerine)}
+.gatecard h3{padding-right:56px}
+.gatecard ul{margin:0;padding-left:20px;display:grid;gap:var(--space-1);color:var(--ink-muted)}
+
+/* Checklist */
+.bl-checklist{background:var(--surface);border-radius:var(--radius-lg);padding:var(--space-6)}
+.bl-checklist__head{display:flex;justify-content:space-between;align-items:baseline;gap:var(--space-4)}
+.bl-checklist__count{font:500 12px/16px var(--font-sans);color:var(--ink-muted);font-variant-numeric:tabular-nums}
+.bl-progress{height:10px;border-radius:var(--radius-pill);background:var(--cloud);margin:var(--space-3) 0 var(--space-4);overflow:hidden}
+.bl-progress > span{display:block;height:100%;width:0;border-radius:var(--radius-pill);background:var(--leaf);transition:width .25s ease}
+.bl-checklist ul{list-style:none;margin:0;padding:0}
+.bl-check{display:flex;align-items:center;gap:var(--space-3);min-height:48px;padding:var(--space-3) 0;border-top:1px solid var(--line)}
+.bl-check label{flex:1;cursor:pointer}
+.bl-check input{appearance:none;-webkit-appearance:none;margin:0;flex:none;width:24px;height:24px;border-radius:var(--radius-xs);border:2px solid var(--ink-muted);background:var(--surface);cursor:pointer;display:grid;place-items:center}
+.bl-check input:checked{background:var(--leaf);border-color:var(--leaf)}
+.bl-check input:checked::after{content:"";width:6px;height:11px;border:solid var(--on-fill);border-width:0 2.5px 2.5px 0;transform:translateY(-1px) rotate(45deg)}
+.bl-check input:checked + label{color:var(--ink-muted);text-decoration:line-through}
+
+/* Panel questions, lessons, rules */
+section.block{padding:var(--space-16) 0;border-top:1px solid var(--line);display:grid;gap:var(--space-6)}
+section.block .head{display:grid;gap:var(--space-2)}
+.sub{color:var(--ink-muted);max-width:60ch}
+.qs{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:var(--space-4);counter-reset:q}
+.qs li{counter-increment:q;display:flex;gap:var(--space-4);align-items:flex-start;padding:var(--space-4) var(--space-6);border-radius:var(--radius-md);background:var(--surface)}
+.qs li::before{content:counter(q);flex:none;width:32px;height:32px;border-radius:50%;background:var(--cloud);display:grid;place-items:center;font:800 15px var(--font-display);color:var(--plum)}
+.lessons{background:var(--surface);border-radius:var(--radius-lg);padding:var(--space-2) var(--space-6)}
+.lesson{display:grid;grid-template-columns:72px minmax(0,1fr) 20px minmax(0,1fr);gap:var(--space-3);align-items:center;padding:var(--space-3) 0;border-top:1px solid var(--line)}
+.lesson:first-child{border-top:0}
+.lesson .was{color:var(--ink-muted)}
+.lesson .arrow{color:var(--plum);font-weight:600}
+.lesson .rule{font-weight:600}
+.rules{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:var(--space-4);list-style:none;margin:0;padding:0}
+.rules li{position:relative;overflow:hidden;background:var(--surface);border-radius:var(--radius-md);padding:var(--space-6);color:var(--ink-muted)}
+.rules li::before{content:"";position:absolute;top:-32px;right:-32px;width:80px;height:80px;border-radius:50%;background:var(--cloud)}
+.rules li:nth-child(3n+1)::before{background:var(--sky)}
+.rules li:nth-child(3n+2)::before{background:var(--blossom)}
+.rules b{display:block;font:700 22px/28px var(--font-display);color:var(--ink);margin-bottom:var(--space-2);padding-right:40px}
+/* The game: next action, points, gates */
+.quest{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:var(--space-6);margin-top:var(--space-6);scroll-margin-top:104px}
+.quest > div{background:var(--surface);border-radius:var(--radius-lg);padding:var(--space-6);display:grid;gap:var(--space-3);align-content:start}
+.quest .board{position:relative;overflow:hidden}
+.quest .board::before{content:"";position:absolute;top:-40px;right:-40px;width:120px;height:120px;border-radius:50%;background:var(--sky)}
+.pts{justify-self:start;transform-origin:left;font:800 64px/1 var(--font-display);font-variant-numeric:tabular-nums}
+.pts.pop{animation:pop .35s ease}
+@keyframes pop{40%{transform:scale(1.12)}}
+.gates{display:flex;gap:var(--space-4);padding:var(--space-2) var(--space-1)}
+.gates i{width:22px;height:22px;border-radius:6px;transform:rotate(45deg);background:var(--cloud)}
+.gates i.open{background:var(--tangerine)}
+.muted{color:var(--ink-muted);font-size:14px}
+.gatecard.open::before{background:var(--leaf)}
+footer{margin-top:var(--space-8);background:#2e0f2c;color:#edeef6;font-size:14px}
+footer .wrap{padding-top:var(--space-8);padding-bottom:var(--space-12);display:grid;gap:var(--space-2)}
+
+@media (max-width:860px){
+  header.top{grid-template-columns:1fr;padding-top:var(--space-8)}
+  .art{display:none}
+  .day{grid-template-columns:1fr;gap:var(--space-6);padding:var(--space-8) 0}
+  section.block{padding:var(--space-12) 0}
+  .lesson{grid-template-columns:1fr;gap:var(--space-1)}
+  .lesson .arrow{display:none}
+  .key .bl-btn{margin-left:0}
+  .quest{grid-template-columns:1fr}
+  .bl-check{flex-wrap:wrap}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.bl-progress > span{transition:none}.pts.pop{animation:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div class="copy">
+      <span class="eyebrow">Group 4 · case study playbook</span>
+      <h1>Seven days, four gates, one problem.</h1>
+      <p class="lede">The route for the next case study. Each day ends with one written output. A gate is a set of questions the team answers in writing before the next day starts.</p>
+      <div class="firsts" aria-label="Do these first this time">
+        <span class="bl-chip">Time real behaviour</span><span class="bl-chip">Interview the buyer</span><span class="bl-chip">Log a visit with screenshots</span>
+      </div>
+      <div class="actions"><a class="bl-btn" href="#quest">See the next action</a><a class="bl-btn" href="#panel">See the panel questions</a></div>
+    </div>
+    <div class="art" aria-hidden="true">
+      <span style="left:40px;top:0;width:150px;height:210px;border-radius:var(--radius-lg);background:var(--sky)"></span>
+      <span style="left:110px;top:60px;width:120px;height:120px;border-radius:var(--radius-pill);background:var(--sun)"></span>
+      <span style="left:60px;top:150px;width:110px;height:56px;border-radius:56px 56px 0 0;background:var(--blossom)"></span>
+      <span style="left:210px;top:40px;width:130px;height:44px;border-radius:var(--radius-pill);background:var(--cloud)"></span>
+      <span style="left:250px;top:100px;width:100px;height:44px;border-radius:var(--radius-pill);background:var(--cloud-deep)"></span>
+      <span style="left:0;top:222px;width:360px;height:12px;border-radius:var(--radius-pill);background:var(--ink);transform:rotate(-3deg)"></span>
+    </div>
+  </header>
+</div>
+
+<div class="rail-bar"><div class="wrap"><nav class="rail" id="rail" aria-label="Days"></nav></div></div>
+
+<div class="wrap">
+  <div class="key">
+    <span><i class="c"></i>Day complete</span>
+    <span><i class="d"></i>Gate at the end of the day</span>
+    <span><span class="bl-chip bl-chip--blossom">New</span>Step missing last time</span>
+    <button type="button" class="bl-btn" id="reset">Clear my ticks</button>
+  </div>
+  <section class="quest" id="quest" aria-label="Next action and score">
+    <div>
+      <span class="eyebrow" id="qWhere">Next action</span>
+      <h2 id="qText"></h2>
+      <div class="actions"><button type="button" class="bl-btn bl-btn--primary" id="qDone">Done, next one</button><a class="bl-btn" id="qGo" href="#day-1">Open the day</a></div>
+      <p class="muted">10 points a step, 20 for a step missing last time, 50 for opening a gate.</p>
+    </div>
+    <div class="board" aria-live="polite">
+      <span class="eyebrow">Score</span>
+      <span class="pts" id="pts">0</span>
+      <span><span class="bl-chip" id="level"></span></span>
+      <div class="gates" id="gateRow" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+      <span class="muted" id="gateText"></span>
+    </div>
+  </section>
+  <main id="days"></main>
+
+  <section class="block" id="panel">
+    <div class="head"><span class="eyebrow">Rehearse before day 7</span>
+    <h2>Ten questions a panel will ask</h2>
+    <p class="sub">From the review of the restaurant PRD. Each one found a hole. Answer them out loud as a team before presenting.</p></div>
+    <ol class="qs" id="qs"></ol>
+  </section>
+
+  <section class="block" id="lessons">
+    <div class="head"><span class="eyebrow">Why the route looks like this</span>
+    <h2>What happened, and the rule it left behind</h2></div>
+    <div class="lessons" id="lessonList"></div>
+  </section>
+
+  <section class="block" id="rules">
+    <div class="head"><span class="eyebrow">How we work</span>
+    <h2>Working rules</h2></div>
+    <ul class="rules" id="ruleList"></ul>
+  </section>
+</div>
+<footer><div class="wrap">
+  <span>Built from the restaurant case study brief, its PRD and review, the two-week summary and the class notes. The day plan assumes five evening sessions, a Saturday night deadline and a Sunday presentation.</span>
+  <span>Ticks are saved in this browser only. Each person sees their own.</span>
+</div></footer>
+
+<script>
+// N marks a step that was missing in the earlier case studies.
+const N = '\u0001';
+const DAYS = [
+  { day: 'Mon', focus: 'Read, scope, plan', out: 'Keyword definitions, deliverables checklist, scope in and out, stakeholder list, interview guide, fieldwork assigned.', steps: [
+    'Read the brief aloud together and highlight every term to unpack',
+    'Define each keyword from first principles: 20 minutes alone, then as a group',
+    N + 'Copy the brief’s deliverables into a checklist with an owner beside each line',
+    'Write what is inside and outside the scope, and what the brief rules out',
+    'List the stakeholders and what each one wants. Mark who pays',
+    'Write an open interview guide: stories about the last time, no opinions, no pitching',
+    N + 'Assign fieldwork tonight: one site visit each with photos, buyers as well as users, half the interviewees outside family and friends',
+    N + 'Pick one behaviour to count or time in the field',
+    'Name the two Builders of the Week and agree the session plan' ] },
+  { day: 'Tue', focus: 'Desk research, first fieldwork', out: 'Sourced facts with links, today’s journey map, first visits and interviews done, raw notes in the shared doc.',
+    gate: ['Scope', ['What is in and out?', 'Who is the one primary user?', 'Who pays?', 'Which deliverable has no owner yet?']], steps: [
+    'Split desk research by lens (economic, behavioural, structural) and pitch findings in a minute each',
+    'Keep every source link. Mark vendor and AI-extrapolated numbers as unverified until a second source agrees',
+    'Fact-check the numbers in the brief itself',
+    'Map how things work today by walking the journey stage by stage',
+    'Scan competitors: what they solve, for whom, and the gap',
+    'Paste raw notes word for word into one shared doc, one tab per person',
+    N + 'Start the friction log from the first visits' ] },
+  { day: 'Wed', focus: 'Synthesise, score, choose', out: 'Themes with counts, scored opportunity spaces, one segment, one problem statement with a kill criterion.',
+    gate: ['Evidence', ['How many people is each claim based on?', 'Which claims rest on one source?', 'What did we see people do, not only say?', 'What evidence goes against us?']], steps: [
+    'Cluster what repeated and count each theme with a denominator (“about 9 of 32 rows”)',
+    N + 'Note the evidence against each theme as well as for it',
+    'Compare the field with the desk research and write down where they disagree',
+    'List the opportunity spaces and score them on criteria agreed before scoring',
+    'Pick one segment and one primary user, with the reason written down',
+    N + 'Record why each dropped space was dropped, today',
+    'Write the problem in one sentence: when, who, because, leading to, even though',
+    N + 'Add “we are wrong if” with a number, and “not this problem”' ] },
+  { day: 'Thu', focus: 'Attack it, pick one solution', out: 'Adversarial review done, one solution chosen, prototype and presentation both started.',
+    gate: ['Problem', ['Why this problem and not the top-scored one?', 'How would we know we are wrong?', 'Does the persona match the people our quotes come from?', 'Is this one problem or three?']], steps: [
+    'Run an adversarial review of the evidence with a second model. Cut or downgrade what does not survive',
+    N + 'If the choice goes against the scores, write it as a bet: the scores, the reasons, the result that would reverse it',
+    'Each person brings one solution idea. Ten minutes to choose. Nothing reopens',
+    'Map the new journey against today’s and mark the steps removed',
+    'Rank needs into must have, better than today, and delight',
+    'Split the work: prototype, PRD, presentation',
+    N + 'Start the prototype on the design standard from the first screen' ] },
+  { day: 'Fri', focus: 'Build and write', out: 'Core journey clickable, PRD first full draft, sizing and success measures.', steps: [
+    'Build one small journey end to end in high fidelity, not many screens in low fidelity',
+    N + 'Add what the brief lists by name (last time: three error states and a staff screen)',
+    'Write the PRD on the template, every section, in plain language',
+    N + 'Size the market by what the buyer would pay. Name unknowns, do not multiply guesses',
+    N + 'Choose a north star that measures the problem itself, with a guardrail and a baseline plan',
+    'Set first-version scope by value against effort: now, later, out',
+    'Draft the presentation: few words per slide, numbers that tell the story' ] },
+  { day: 'Sat', focus: 'Review, fix, submit', out: 'Critic review and ruling, consistency pass, PRD and prototype submitted by early evening.',
+    gate: ['Submission', ['Does the main metric measure the problem?', 'Is the market sized by what the buyer pays?', 'Does the product bring back the pain the research found?', 'Is every deliverable present or openly marked missing?']], steps: [
+    'Run three critics on the PRD (product lead, evidence auditor, plain-language editor), then one ruling',
+    'Check every count, quote and date against the raw notes',
+    N + 'Check consistency across PRD, prototype and slides: name, links, metrics, scope',
+    N + 'Tick every line of the day 1 deliverables checklist. State any gap openly',
+    'Remove or relabel interviewee names before anything is published',
+    N + 'Submit by early evening and keep the last hours for rehearsal' ] },
+  { day: 'Sun', focus: 'Present, then look back', out: 'A presentation of about 4 to 4.5 minutes, rehearsed. Three lessons written down.', steps: [
+    'Rehearse the presentation 7 to 8 times and keep it to about 4 to 4.5 minutes',
+    'Answer the ten panel questions out loud as a team',
+    'Hold a 20-minute retro: what worked, what to change, three rules for next week' ] },
+];
+const QUESTIONS = [
+  'Your own scoring ranks this problem low. Why fund it?',
+  'How many people did you actually watch struggle with it?',
+  'Today’s workaround costs time. How much?',
+  'Who pays, how much, and why?',
+  'How many buyers fit your target profile?',
+  'Your top finding was a pain. Why does your product start with the same pain?',
+  'What does a first-time user get in the first 30 seconds?',
+  'How is this different from the thing the brief told you not to build?',
+  'What happens to the person at the edge of your persona?',
+  'If your metric improves but the user is less happy, did you succeed?',
+];
+const LESSONS = [
+  ['WK 1', 'The highest-scored space was dropped with no reason written down', 'Record why a space is dropped on the day it is dropped'],
+  ['WK 1', 'The chosen space could not be traced back to the interviews', 'Before choosing, point to the rows that support the choice'],
+  ['WK 1', 'Sessions ran to 2 or 3 AM and the presentation was made on the last night', 'A time-boxed plan, a hard stop, presentation started on day 4'],
+  ['WK 2', 'The chosen problem scored 62 against our own bar of 70, and the PRD hid the switch', 'If you override the scores, say so and write the bet with a kill criterion'],
+  ['WK 2', 'Nobody timed a group ordering, so the problem rested on stated annoyance', 'Pick one behaviour to count or time on day 1'],
+  ['WK 1–2', 'Most interviewees were family and friends, so counts were not independent', 'At least half of the interviews outside your own circle'],
+  ['WK 2', '7 of 32 research rows were owners or staff, and the owner is the buyer', 'Buyer interviews assigned on day 1'],
+  ['WK 2', 'The brief asked for a friction log with screenshots and there was none', 'Deliverables checklist on day 1, ticked on day 6'],
+  ['WK 2', 'The north star measured speed while the problem was enjoyment', 'The main metric measures the problem. Speed is a guardrail'],
+  ['WK 2', 'The market was sized by diner spend, not by what restaurants would pay', 'Size what the buyer spends'],
+  ['WK 2', 'The persona was groups of 3 to 6, the clearest quotes came from groups of 7 to 20', 'Persona matches the evidence, or is labelled a choice to test'],
+  ['WK 2', 'The problem statement bundled three problems and could not be proved wrong', 'One problem, with “we are wrong if”'],
+  ['WK 2', 'The first prototype was judged too much text with weak visuals, and was rebuilt', 'Design standard from the first screen'],
+  ['WK 2', 'Name, links, metric and scope differed between PRD, design and prototype', 'One decisions log and a consistency pass on day 6'],
+  ['WK 2', 'Counts and quotes drifted between drafts', 'Keep raw notes word for word and audit every number against them'],
+];
+const RULES = [
+  ['8:30 PM, hard stop', 'Social talk after the stop is optional.'],
+  ['25-minute sprints', 'Each sprint inside a session has a stated outcome.'],
+  ['Alone, then together', 'Think on your own first, then as a group.'],
+  ['One idea each', 'Ten minutes to choose. Nothing reopens.'],
+  ['One sentence first', 'Converge on one sentence before going deep.'],
+  ['Return, impact, effort', 'Judge any option on all three together.'],
+  ['Problem before solution', 'Park early ideas in a list until the problem is fixed.'],
+  ['AI challenges, people interview', 'Keep interviews human and the notes raw.'],
+  ['Speak up in the session', 'Say when you are confused. Participation is tracked.'],
+];
+
+const KEY = 'case-study-sprint-ticks';
+let ticks = {};
+try { ticks = JSON.parse(localStorage.getItem(KEY) || '{}'); } catch (e) { ticks = {}; }
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(ticks)); } catch (e) {} };
+const el = (tag, cls, text) => { const n = document.createElement(tag); if (cls) n.className = cls; if (text != null) n.textContent = text; return n; };
+
+const rail = document.getElementById('rail'), days = document.getElementById('days');
+const stops = [], meters = [], gatecards = [];
+const LEVELS = ['Scouts', 'Field team', 'Problem finders', 'Builders', 'Panel ready'];
+const $ = (id) => document.getElementById(id);
+let nextId = '', lastPts = -1;
+DAYS.forEach((d, i) => {
+  const stop = el('a', 'stop'); stop.href = `#day-${i + 1}`;
+  stop.append(el('span', 'dot', String(i + 1)), el('b', '', d.focus.split(',')[0]), el('small', '', `${d.day} · ${d.steps.length} steps`));
+  if (d.gate) { const g = el('span', 'gate'); g.title = `Gate: ${d.gate[0]}`; stop.append(g); }
+  rail.append(stop); stops.push(stop);
+
+  const sec = el('section', 'day'); sec.id = `day-${i + 1}`;
+  const side = el('div', 'side');
+  const num = el('div', 'num'); num.append(el('b', '', String(i + 1)), el('span', 'eyebrow', `Day ${i + 1} · ${d.day}`));
+  const out = el('div', 'out'); out.append(el('span', 'eyebrow', 'By the end of the session'), el('p', '', d.out));
+  side.append(num, el('h2', '', d.focus), out);
+  if (d.gate) {
+    const g = el('div', 'gatecard');
+    g.append(el('span', 'eyebrow', `Gate ${DAYS.slice(0, i + 1).filter((x) => x.gate).length} · answer in writing`), el('h3', '', d.gate[0]));
+    const ul = el('ul'); d.gate[1].forEach((q) => ul.append(el('li', '', q))); g.append(ul); side.append(g); gatecards[i] = g;
+  }
+  const panel = el('section', 'bl-checklist'), head = el('div', 'bl-checklist__head'), count = el('span', 'bl-checklist__count');
+  const title = el('h3', '', 'Steps'); title.id = `steps-${i + 1}`; panel.setAttribute('aria-labelledby', title.id);
+  head.append(title, count);
+  const bar = el('div', 'bl-progress'), fill = el('span'); bar.setAttribute('role', 'progressbar'); bar.setAttribute('aria-valuemin', '0'); bar.setAttribute('aria-valuemax', String(d.steps.length)); bar.append(fill);
+  meters.push([fill, count, bar]);
+  const list = el('ul');
+  d.steps.forEach((s, j) => {
+    const fresh = s.startsWith(N), id = `d${i + 1}s${j + 1}`;
+    const li = el('li', 'bl-check'), box = el('input'), label = el('label', '', fresh ? s.slice(1) : s);
+    box.type = 'checkbox'; box.id = id; label.htmlFor = id; box.checked = !!ticks[id];
+    box.addEventListener('change', () => { if (box.checked) ticks[id] = 1; else delete ticks[id]; save(); refresh(); });
+    li.append(box, label);
+    if (fresh) li.append(el('span', 'bl-chip bl-chip--blossom', 'New'));
+    list.append(li);
+  });
+  panel.append(head, bar, list); sec.append(side, panel); days.append(sec);
+});
+function refresh() {
+  DAYS.forEach((d, i) => {
+    const done = d.steps.filter((_, j) => ticks[`d${i + 1}s${j + 1}`]).length;
+    meters[i][0].style.width = `${(done / d.steps.length) * 100}%`;
+    meters[i][1].textContent = `${done} of ${d.steps.length} done`;
+    meters[i][2].setAttribute('aria-valuenow', String(done));
+    stops[i].classList.toggle('done', done === d.steps.length);
+    stops[i].classList.toggle('part', done > 0 && done < d.steps.length);
+  });
+  // Score, gates opened and the first step still to do.
+  let pts = 0, gates = 0, next = null;
+  DAYS.forEach((d, i) => {
+    let all = true;
+    d.steps.forEach((s, j) => {
+      if (ticks[`d${i + 1}s${j + 1}`]) pts += s.startsWith(N) ? 20 : 10;
+      else { all = false; if (!next) next = [i, j]; }
+    });
+    if (d.gate) { gatecards[i].classList.toggle('open', all); if (all) { gates++; pts += 50; } }
+  });
+  $('pts').textContent = pts;
+  if (lastPts >= 0 && pts > lastPts) { $('pts').classList.remove('pop'); void $('pts').offsetWidth; $('pts').classList.add('pop'); }
+  lastPts = pts;
+  $('level').textContent = `Level ${gates + 1} · ${LEVELS[gates]}`;
+  [...$('gateRow').children].forEach((g, k) => g.classList.toggle('open', k < gates));
+  $('gateText').textContent = `${gates} of 4 gates opened`;
+  nextId = next ? `d${next[0] + 1}s${next[1] + 1}` : '';
+  $('qDone').hidden = $('qGo').hidden = !next;
+  if (next) {
+    const d = DAYS[next[0]], s = d.steps[next[1]];
+    $('qWhere').textContent = `Next action · day ${next[0] + 1}, ${d.day} · step ${next[1] + 1} of ${d.steps.length}`;
+    $('qText').textContent = s.startsWith(N) ? s.slice(1) : s;
+    $('qGo').href = `#day-${next[0] + 1}`;
+  } else { $('qWhere').textContent = 'All seven days done'; $('qText').textContent = 'Every step is ticked. Go present.'; }
+}
+$('qDone').addEventListener('click', () => { const b = $(nextId); if (b) { b.checked = true; b.dispatchEvent(new Event('change')); } });
+refresh();
+document.getElementById('reset').addEventListener('click', () => {
+  ticks = {}; save();
+  document.querySelectorAll('.bl-check input').forEach((b) => { b.checked = false; });
+  refresh();
+});
+QUESTIONS.forEach((q) => document.getElementById('qs').append(el('li', '', q)));
+LESSONS.forEach(([wk, was, rule]) => {
+  const row = el('div', 'lesson'), chip = el('span', 'bl-chip', wk.replace('WK', 'Week'));
+  const tag = el('span'); tag.append(chip);
+  row.append(tag, el('span', 'was', was), el('span', 'arrow', '→'), el('span', 'rule', rule));
+  document.getElementById('lessonList').append(row);
+});
+RULES.forEach(([name, text]) => { const li = el('li'); li.append(el('b', '', name), document.createTextNode(text)); document.getElementById('ruleList').append(li); });
+</script>
+</body>
+</html>

@@ -2,6 +2,7 @@
   "cleanUrls": true,
   "redirects": [
     { "source": "/food-passport", "destination": "https://food-passport-theta.vercel.app/", "permanent": false },
+    { "source": "/playbook", "destination": "/supporting-documents/playbook/", "permanent": false },
     { "source": "/summary", "destination": "/prd?doc=summary", "permanent": false }
   ]
 }
