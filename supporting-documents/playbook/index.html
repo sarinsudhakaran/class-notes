@@ -145,13 +145,18 @@ section.block .head{display:grid;gap:var(--space-2)}
 .sorter .opts{display:flex;flex-wrap:wrap;gap:var(--space-2)}
 .sorter .opts .bl-btn{height:44px;font-size:14px;padding:0 var(--space-4)}
 .sorter .fb{min-height:24px;font-weight:600}
-.pm{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:var(--space-4)}
-.pm article{background:var(--surface);border-radius:var(--radius-md);padding:var(--space-6);display:grid;gap:var(--space-3);align-content:start}
-.pm .num b{width:44px;height:44px;font-size:20px}
-.pm .aim{color:var(--ink-muted)}
-.pm h4{margin:0;font:600 12px/16px var(--font-sans);letter-spacing:.08em;text-transform:uppercase;color:var(--plum)}
-.pm ul{margin:0;padding-left:20px;display:grid;gap:var(--space-1)}
-.pm .first{grid-column:1/-1;background:var(--cloud)}
+.col{display:grid;gap:var(--space-4);align-content:start;min-width:0}
+.pmcard{background:var(--surface);border-radius:var(--radius-md);padding:var(--space-4) var(--space-6)}
+.pmcard summary{cursor:pointer;min-height:48px;display:flex;align-items:center;gap:var(--space-3);list-style:none}
+.pmcard summary::-webkit-details-marker{display:none}
+.pmcard summary::after{content:"+";margin-left:auto;font:700 22px/1 var(--font-display);color:var(--plum)}
+.pmcard[open] summary::after{content:"–"}
+.pmcard summary b{font:700 18px/24px var(--font-display)}
+.pmcard .body{display:grid;gap:var(--space-3);padding:var(--space-2) 0 var(--space-3)}
+.pmcard .aim{color:var(--ink-muted)}
+.pmcard h4{margin:0;font:600 12px/16px var(--font-sans);letter-spacing:.08em;text-transform:uppercase;color:var(--plum)}
+.pmcard ul{margin:0;padding-left:20px;display:grid;gap:var(--space-1)}
+.pmcard.first{background:var(--cloud)}
 footer{margin-top:var(--space-8);background:#2e0f2c;color:#edeef6;font-size:14px}
 footer .wrap{padding-top:var(--space-8);padding-bottom:var(--space-12);display:grid;gap:var(--space-2)}
 
@@ -223,14 +228,13 @@ footer .wrap{padding-top:var(--space-8);padding-bottom:var(--space-12);display:g
   <section class="block" id="discovery">
     <div class="head"><span class="eyebrow">Product discovery, step by step</span>
     <h2>Which question goes where</h2>
-    <p class="sub">Six steps from the mandate to the pain point, then the problem statement and the solutions. Play a round, then use the map below while you work.</p></div>
+    <p class="sub">Each discovery step and its questions now sit inside the day they belong to. Play a round to check the team knows which goes where.</p></div>
     <div class="sorter">
       <span class="eyebrow" id="sCount"></span>
       <h3 id="sItem"></h3>
       <div class="opts" id="sOpts"></div>
       <span class="fb" id="sFb" aria-live="polite"></span>
     </div>
-    <div class="pm" id="pmMap"></div>
   </section>
 
   <section class="block" id="panel">
@@ -364,27 +368,27 @@ const RULES = [
 // The discovery framework from the team's sheet. A group marked true is used in the sorting round.
 const PM_FIRST = ['Come onto a common page to understand all the keywords', 'Understand the keywords themselves from first principles', 'Dissect towards WHY'];
 const PM = [
-  { name: 'Problem framing', aim: 'Understand the mandate and set clear research boundaries.', groups: [
+  { day: 0, name: 'Problem framing', aim: 'Understand the mandate and set clear research boundaries.', groups: [
     ['Pillars', ['Mandate', 'Strategic alignment', 'Opportunity cost']],
     ['Questions', ['How do you know where to look?', 'What are you really trying to solve?', 'Why does the problem statement even exist?', 'What has fundamentally changed this ecosystem?', 'What user and business outcomes are we trying to achieve or solve?', 'What assumptions are embedded here?', 'Which geo, which market, which segment, overall context?', 'What are we deliberately excluding and why?'], true],
     ['Where to look', ['Market reports', 'Industry trends', 'Academic research', 'Business context: the three questions']],
     ['Our case', ['From order to payment is the boundary', 'Sliced down to one problem: a customer enters a restaurant, orders food, gets the food, makes a payment and leaves']] ] },
-  { name: 'Ecosystem discovery', aim: 'How the ecosystem works before you have even identified the problems.', groups: [
+  { day: 1, name: 'Ecosystem discovery', aim: 'How the ecosystem works before you have even identified the problems.', groups: [
     ['Questions to ask', ['Who are the direct and indirect stakeholders, including unconventional ones?', 'What motivates them?', 'What activities and behaviours are evident?', 'Who creates value, captures it and distributes it?', 'Are the incentives aligned or misaligned?'], true],
     ['How to think', ['Zoom in, zoom out', 'Systems thinking', 'Microeconomics, human behaviour', 'Game theory', 'Incentives']],
     ['How to find out', ['Primary research', 'Secondary research', 'Workflows: the user journey', 'Field observations']] ] },
-  { name: 'Research', aim: '', groups: [
+  { day: 1, name: 'Research', aim: '', groups: [
     ['What it gives', ['Challenged assumptions turned into evidence', 'Meaningful behaviour patterns'], true] ] },
-  { name: 'Opportunity space', aim: 'Opportunities come from the gaps found in the three questions.', groups: [
+  { day: 2, name: 'Opportunity space', aim: 'Opportunities come from the gaps found in the three questions.', groups: [
     ['Decision intelligence', ['Second order effect', 'Lateral thinking', 'Information asymmetry', 'Economies of scale'], true],
     ['Where to look', ['International markets', 'Unconventional markets'], true],
     ['Our case', ['Payment splitting', 'Staff intelligence', 'Experience', 'Information loss', 'Coordination']] ] },
-  { name: 'Personas and user segmentation', aim: 'Decide whom to solve for and what to solve for.', groups: [
+  { day: 2, name: 'Personas and user segmentation', aim: 'Decide whom to solve for and what to solve for.', groups: [
     ['Prioritise by', ['ROI: economic potential', 'Effort from our side to build it', 'Unmet needs: how often the problem repeats in interviews or secondary research', 'Adoption friction'], true] ] },
-  { name: 'Pain point discovery', aim: '', groups: [
+  { day: 2, name: 'Pain point discovery', aim: '', groups: [
     ['Prioritise by', ['Frequency', 'Severity', 'Reach', 'Urgency', 'Economic and emotional impact', 'Inadequacy of existing solutions'], true] ] },
-  { name: 'Final problem articulation', label: 'End', aim: 'When (context), (target persona) struggles to (desired outcome) because of (underlying factors or constraint), resulting in (consequences), despite having (existing alternatives).', groups: [] },
-  { name: 'Solutions', label: 'Then', aim: 'How do you think for this?', groups: [
+  { day: 2, name: 'Final problem articulation', label: 'End', aim: 'When (context), (target persona) struggles to (desired outcome) because of (underlying factors or constraint), resulting in (consequences), despite having (existing alternatives).', groups: [] },
+  { day: 3, name: 'Solutions', label: 'Then', aim: 'How do you think for this?', groups: [
     ['Divergent thinking', ['Competitor analysis: existing market, global, adjacent industries, existing workarounds', 'Inversion', 'Incentive design: the 7 sins'], true] ] },
 ];
 
@@ -430,7 +434,19 @@ DAYS.forEach((d, i) => {
     if (fresh) li.append(el('span', 'bl-chip bl-chip--blossom', 'New'));
     list.append(li);
   });
-  panel.append(head, bar, list); sec.append(side, panel); days.append(sec);
+  panel.append(head, bar, list);
+  // The discovery steps and questions that belong to this day.
+  const col = el('div', 'col'); col.append(panel);
+  const card = (title, aim, groups, cls) => {
+    const d = el('details', 'pmcard' + (cls || '')), sum = el('summary'), body = el('div', 'body');
+    sum.append(el('b', '', title)); d.append(sum, body);
+    if (aim) body.append(el('p', 'aim', aim));
+    groups.forEach(([label, items]) => { const ul = el('ul'); items.forEach((t) => ul.append(el('li', '', t))); body.append(el('h4', '', label), ul); });
+    return d;
+  };
+  if (i === 0) col.append(card('Before you start', '', [['Get on one page', PM_FIRST]], ' first'));
+  PM.forEach((st, k) => { if (st.day === i) col.append(card(st.label ? st.name : `Discovery step ${k + 1} · ${st.name}`, st.aim, st.groups)); });
+  sec.append(side, col); days.append(sec);
 });
 function refresh() {
   DAYS.forEach((d, i) => {
@@ -473,19 +489,6 @@ document.getElementById('reset').addEventListener('click', () => {
   document.querySelectorAll('.bl-check input').forEach((b) => { b.checked = false; });
   refresh();
 });
-// Map of the discovery steps.
-{
-  const first = el('article', 'first'), ul = el('ul'); PM_FIRST.forEach((t) => ul.append(el('li', '', t)));
-  first.append(el('h4', '', 'Before step 1'), ul); $('pmMap').append(first);
-  PM.forEach((st, i) => {
-    const a = el('article'), num = el('div', 'num');
-    num.append(el('b', '', st.label ? '★' : String(i + 1)), el('span', 'eyebrow', st.label || `Step ${i + 1}`));
-    a.append(num, el('h3', '', st.name));
-    if (st.aim) a.append(el('p', 'aim', st.aim));
-    st.groups.forEach(([label, items]) => { const ul = el('ul'); items.forEach((t) => ul.append(el('li', '', t))); a.append(el('h4', '', label), ul); });
-    $('pmMap').append(a);
-  });
-}
 // Sorting round: pick the step each item belongs to.
 {
   const pool = PM.flatMap((st, i) => st.groups.filter((g) => g[2]).flatMap((g) => g[1].map((t) => [t, i])));
