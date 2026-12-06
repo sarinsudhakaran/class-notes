@@ -1,44 +1,94 @@
-/* Shared calm theme, loaded last on every page.
-   Neutral greys, white cards, one blue accent, system fonts.
+@import url("https://fonts.googleapis.com/css2?family=Outfit:wght@700;800&family=DM+Sans:wght@400;500;600&display=swap");
+
+/* Shared theme, loaded last on every page: the Balance design system.
+   Lavender paper, white panels, plum accents, one sun-yellow button per view. Flat: no shadows, no gradients.
    Change the tokens here to restyle the whole site. */
 :root:root:root {
-  --bg:#f5f5f7; --panel:#ffffffd9; --card:#ffffff; --text:#1d1d1f; --muted:#6e6e73; --line:#e3e3e8;
-  --soft:#f2f2f7; --code:#f2f2f7; --accent:#0071e3;
-  --shadow:0 1px 2px rgba(0,0,0,.04), 0 8px 24px -14px rgba(0,0,0,.16);
-  --grad:linear-gradient(135deg,#2b8cff 0%,#0071e3 100%);
+  /* Balance tokens */
+  --ground:#edeef6; --surface:#ffffff; --cloud:#d9d8e8; --cloud-deep:#b9b6d0;
+  --ink:#2e0f2c; --ink-muted:#6a4f6c; --plum:#7a2670;
+  --sun:#ffd02b; --tangerine:#ff9636; --blossom:#f07dd2; --leaf:#2dbe66; --sky:#5c9cea; --signal:#e3262b;
+  --on-fill:#2e0f2c;
+  --font-display:"Outfit","Nunito",system-ui,sans-serif;
+  --font-sans:"DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  /* The names the pages already use, pointed at Balance */
+  --bg:var(--ground); --panel:var(--surface); --card:var(--surface); --text:var(--ink); --muted:var(--ink-muted);
+  --line:var(--cloud); --soft:var(--ground); --code:var(--ground); --accent:var(--plum);
+  --shadow:none; --grad:var(--sun);
 }
 @media (prefers-color-scheme: dark) {
-  :root:root:root {
-    --bg:#000000; --panel:#1c1c1ed9; --card:#1c1c1e; --text:#f5f5f7; --muted:#98989d; --line:#2c2c2e;
-    --soft:#2c2c2e; --code:#2c2c2e; --accent:#0a84ff;
-    --shadow:0 1px 2px rgba(0,0,0,.5), 0 8px 24px -14px rgba(0,0,0,.8);
-    --grad:linear-gradient(135deg,#3a9bff 0%,#0a84ff 100%);
+  :root:root:root:not([data-theme="light"]) {
+    color-scheme:dark;
+    --ground:#1c1426; --surface:#281d33; --cloud:#3a2e47; --cloud-deep:#5a4c6b;
+    --ink:#f3eef8; --ink-muted:#c3b5cc; --plum:#e7a6dd;
+    --tangerine:#ffa552; --blossom:#f28fd9; --leaf:#43d47b; --sky:#7ab0f0; --signal:#ff5a5e;
   }
+}
+:root:root:root[data-theme="dark"] {
+  color-scheme:dark;
+  --ground:#1c1426; --surface:#281d33; --cloud:#3a2e47; --cloud-deep:#5a4c6b;
+  --ink:#f3eef8; --ink-muted:#c3b5cc; --plum:#e7a6dd;
+  --tangerine:#ffa552; --blossom:#f28fd9; --leaf:#43d47b; --sky:#7ab0f0; --signal:#ff5a5e;
 }
 
 body {
-  background-image:none !important;
-  font-family:-apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif !important;
-  -webkit-font-smoothing:antialiased; letter-spacing:-.003em;
+  background:var(--ground) !important; background-image:none !important;
+  font-family:var(--font-sans) !important; -webkit-font-smoothing:antialiased;
 }
-button, input, textarea, select, .btn { font-family:inherit !important; }
+button, input, textarea, select, .btn { font-family:var(--font-sans) !important; }
+h1, h2, h3, .brand { font-family:var(--font-display) !important; letter-spacing:-.01em; }
+a { text-underline-offset:4px; }
+.note a, .doc a, .card a:not(.btn) { color:var(--plum); }
 
-/* one calm colour per surface instead of a three-colour sweep */
-.hero {
-  background:linear-gradient(135deg, color-mix(in srgb, var(--hue, var(--accent)) 82%, #ffffff), var(--hue, var(--accent))) !important;
-  border-radius:18px; box-shadow:var(--shadow);
-}
-.hero::after { display:none; }
-.card, aside, details, .tile { border-radius:16px; }
-.btn { border-radius:10px; box-shadow:none !important; }
-.btn:hover { transform:none !important; filter:brightness(1.05); }
-.hero .btn { backdrop-filter:none; }
-.brand { color:var(--text) !important; background:none !important; -webkit-text-fill-color:currentColor; }
+/* Flat panels: colour separates things, never a shadow or a blur */
+.card, aside, .tile, details, .hero { box-shadow:none !important; backdrop-filter:none !important; border-color:transparent !important; }
+.card, aside { border-radius:28px; }
+.tile, details { border-radius:20px; }
+aside { background:var(--surface) !important; }
+.tile { border-left:0 !important; }
+.tile:hover { transform:none !important; background:var(--cloud); }
 
-/* quotes and callouts follow the accent */
-blockquote, .read {
-  background:color-mix(in srgb, var(--accent) 8%, transparent) !important;
-  border-left-color:var(--accent) !important;
+/* Hero: a white panel with one sun disc bleeding off the corner */
+.hero { background:var(--surface) !important; color:var(--ink) !important; border-radius:28px; }
+.hero::after { content:"" !important; display:block !important; position:absolute; right:-56px; top:-56px; width:168px; height:168px; border-radius:50%; background:var(--sun) !important; }
+.hero { position:relative; overflow:hidden; }
+.hero .eyebrow, .eyebrow { color:var(--plum) !important; opacity:1 !important; font-weight:600; letter-spacing:.08em; }
+.hero h1, .hero h2 { color:var(--ink); font-weight:800 !important; padding-right:96px; }
+.hero p { color:var(--ink-muted); opacity:1 !important; }
+
+/* Buttons are pills. Sun is the primary; inside a hero they are ink outlines so the disc stays the one loud thing */
+.btn {
+  border-radius:999px !important; box-shadow:none !important; backdrop-filter:none !important; min-height:44px; font-weight:600 !important;
+  background:var(--sun) !important; color:var(--on-fill) !important; border:2px solid var(--sun) !important;
 }
-.note a, .doc a { color:var(--accent); }
-:focus-visible { outline:3px solid color-mix(in srgb, var(--accent) 55%, transparent); outline-offset:2px; }
+.btn:hover { transform:none !important; filter:brightness(.96); }
+.btn.ghost, .hero .btn { background:transparent !important; color:var(--ink) !important; border:2px solid var(--ink) !important; }
+.btn:disabled, .btn[disabled] { opacity:.5; }
+
+/* Brand is the name set in Outfit 800, in ink */
+.brand { color:var(--ink) !important; background:none !important; -webkit-text-fill-color:currentColor; font-weight:800 !important; }
+
+/* Section headings lose their gradient bar */
+h2::before { display:none !important; }
+
+/* Progress: cloud track, leaf fill */
+.bar { background:var(--cloud) !important; height:10px !important; }
+.bar div { background:var(--leaf) !important; }
+
+/* Week and day lists: cloud chips with plum text in place of per-week colours */
+summary { background:transparent !important; }
+details > summary:hover { background:var(--ground) !important; }
+.chip, summary .chip, h2 .chip { background:var(--cloud) !important; color:var(--plum) !important; border-radius:999px !important; font-weight:600; }
+.day:hover { background:var(--ground) !important; }
+.day.active { background:var(--cloud) !important; color:var(--ink) !important; }
+.day.active .dot { background:var(--plum) !important; border-color:var(--plum) !important; }
+.day:not(.empty) .dot { background:var(--leaf) !important; border-color:var(--leaf) !important; }
+.tag { background:var(--blossom) !important; color:var(--on-fill) !important; }
+
+/* Quotes, callouts, code, tables, inputs */
+blockquote, .read { background:var(--ground) !important; border-left:0 !important; border-radius:20px !important; }
+pre, code { background:var(--ground) !important; }
+th { color:var(--ink-muted); }
+textarea, input[type="text"], input:not([type]) { background:var(--surface) !important; border:2px solid var(--cloud) !important; border-radius:12px !important; }
+textarea:focus, input:focus { outline:3px solid var(--plum) !important; outline-offset:3px !important; }
+:focus-visible { outline:3px solid var(--plum) !important; outline-offset:3px; }
