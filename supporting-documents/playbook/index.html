@@ -140,6 +140,18 @@ section.block .head{display:grid;gap:var(--space-2)}
 .gates i.open{background:var(--tangerine)}
 .muted{color:var(--ink-muted);font-size:14px}
 .gatecard.open::before{background:var(--leaf)}
+/* Discovery steps: which question goes where */
+.sorter{background:var(--surface);border-radius:var(--radius-lg);padding:var(--space-6);display:grid;gap:var(--space-4)}
+.sorter .opts{display:flex;flex-wrap:wrap;gap:var(--space-2)}
+.sorter .opts .bl-btn{height:44px;font-size:14px;padding:0 var(--space-4)}
+.sorter .fb{min-height:24px;font-weight:600}
+.pm{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:var(--space-4)}
+.pm article{background:var(--surface);border-radius:var(--radius-md);padding:var(--space-6);display:grid;gap:var(--space-3);align-content:start}
+.pm .num b{width:44px;height:44px;font-size:20px}
+.pm .aim{color:var(--ink-muted)}
+.pm h4{margin:0;font:600 12px/16px var(--font-sans);letter-spacing:.08em;text-transform:uppercase;color:var(--plum)}
+.pm ul{margin:0;padding-left:20px;display:grid;gap:var(--space-1)}
+.pm .first{grid-column:1/-1;background:var(--cloud)}
 footer{margin-top:var(--space-8);background:#2e0f2c;color:#edeef6;font-size:14px}
 footer .wrap{padding-top:var(--space-8);padding-bottom:var(--space-12);display:grid;gap:var(--space-2)}
 
@@ -169,7 +181,7 @@ footer .wrap{padding-top:var(--space-8);padding-bottom:var(--space-12);display:g
       <div class="firsts" aria-label="Do these first this time">
         <span class="bl-chip">Time real behaviour</span><span class="bl-chip">Interview the buyer</span><span class="bl-chip">Log a visit with screenshots</span>
       </div>
-      <div class="actions"><a class="bl-btn" href="#quest">See the next action</a><a class="bl-btn" href="#panel">See the panel questions</a></div>
+      <div class="actions"><a class="bl-btn" href="#quest">See the next action</a><a class="bl-btn" href="#discovery">Which question goes where</a><a class="bl-btn" href="#panel">See the panel questions</a></div>
     </div>
     <div class="art" aria-hidden="true">
       <span style="left:40px;top:0;width:150px;height:210px;border-radius:var(--radius-lg);background:var(--sky)"></span>
@@ -207,6 +219,19 @@ footer .wrap{padding-top:var(--space-8);padding-bottom:var(--space-12);display:g
     </div>
   </section>
   <main id="days"></main>
+
+  <section class="block" id="discovery">
+    <div class="head"><span class="eyebrow">Product discovery, step by step</span>
+    <h2>Which question goes where</h2>
+    <p class="sub">Six steps from the mandate to the pain point, then the problem statement and the solutions. Play a round, then use the map below while you work.</p></div>
+    <div class="sorter">
+      <span class="eyebrow" id="sCount"></span>
+      <h3 id="sItem"></h3>
+      <div class="opts" id="sOpts"></div>
+      <span class="fb" id="sFb" aria-live="polite"></span>
+    </div>
+    <div class="pm" id="pmMap"></div>
+  </section>
 
   <section class="block" id="panel">
     <div class="head"><span class="eyebrow">Rehearse before day 7</span>
@@ -336,6 +361,33 @@ const RULES = [
   ['Speak up in the session', 'Say when you are confused. Participation is tracked.'],
 ];
 
+// The discovery framework from the team's sheet. A group marked true is used in the sorting round.
+const PM_FIRST = ['Come onto a common page to understand all the keywords', 'Understand the keywords themselves from first principles', 'Dissect towards WHY'];
+const PM = [
+  { name: 'Problem framing', aim: 'Understand the mandate and set clear research boundaries.', groups: [
+    ['Pillars', ['Mandate', 'Strategic alignment', 'Opportunity cost']],
+    ['Questions', ['How do you know where to look?', 'What are you really trying to solve?', 'Why does the problem statement even exist?', 'What has fundamentally changed this ecosystem?', 'What user and business outcomes are we trying to achieve or solve?', 'What assumptions are embedded here?', 'Which geo, which market, which segment, overall context?', 'What are we deliberately excluding and why?'], true],
+    ['Where to look', ['Market reports', 'Industry trends', 'Academic research', 'Business context: the three questions']],
+    ['Our case', ['From order to payment is the boundary', 'Sliced down to one problem: a customer enters a restaurant, orders food, gets the food, makes a payment and leaves']] ] },
+  { name: 'Ecosystem discovery', aim: 'How the ecosystem works before you have even identified the problems.', groups: [
+    ['Questions to ask', ['Who are the direct and indirect stakeholders, including unconventional ones?', 'What motivates them?', 'What activities and behaviours are evident?', 'Who creates value, captures it and distributes it?', 'Are the incentives aligned or misaligned?'], true],
+    ['How to think', ['Zoom in, zoom out', 'Systems thinking', 'Microeconomics, human behaviour', 'Game theory', 'Incentives']],
+    ['How to find out', ['Primary research', 'Secondary research', 'Workflows: the user journey', 'Field observations']] ] },
+  { name: 'Research', aim: '', groups: [
+    ['What it gives', ['Challenged assumptions turned into evidence', 'Meaningful behaviour patterns'], true] ] },
+  { name: 'Opportunity space', aim: 'Opportunities come from the gaps found in the three questions.', groups: [
+    ['Decision intelligence', ['Second order effect', 'Lateral thinking', 'Information asymmetry', 'Economies of scale'], true],
+    ['Where to look', ['International markets', 'Unconventional markets'], true],
+    ['Our case', ['Payment splitting', 'Staff intelligence', 'Experience', 'Information loss', 'Coordination']] ] },
+  { name: 'Personas and user segmentation', aim: 'Decide whom to solve for and what to solve for.', groups: [
+    ['Prioritise by', ['ROI: economic potential', 'Effort from our side to build it', 'Unmet needs: how often the problem repeats in interviews or secondary research', 'Adoption friction'], true] ] },
+  { name: 'Pain point discovery', aim: '', groups: [
+    ['Prioritise by', ['Frequency', 'Severity', 'Reach', 'Urgency', 'Economic and emotional impact', 'Inadequacy of existing solutions'], true] ] },
+  { name: 'Final problem articulation', label: 'End', aim: 'When (context), (target persona) struggles to (desired outcome) because of (underlying factors or constraint), resulting in (consequences), despite having (existing alternatives).', groups: [] },
+  { name: 'Solutions', label: 'Then', aim: 'How do you think for this?', groups: [
+    ['Divergent thinking', ['Competitor analysis: existing market, global, adjacent industries, existing workarounds', 'Inversion', 'Incentive design: the 7 sins'], true] ] },
+];
+
 const KEY = 'case-study-sprint-ticks';
 let ticks = {};
 try { ticks = JSON.parse(localStorage.getItem(KEY) || '{}'); } catch (e) { ticks = {}; }
@@ -421,6 +473,41 @@ document.getElementById('reset').addEventListener('click', () => {
   document.querySelectorAll('.bl-check input').forEach((b) => { b.checked = false; });
   refresh();
 });
+// Map of the discovery steps.
+{
+  const first = el('article', 'first'), ul = el('ul'); PM_FIRST.forEach((t) => ul.append(el('li', '', t)));
+  first.append(el('h4', '', 'Before step 1'), ul); $('pmMap').append(first);
+  PM.forEach((st, i) => {
+    const a = el('article'), num = el('div', 'num');
+    num.append(el('b', '', st.label ? '★' : String(i + 1)), el('span', 'eyebrow', st.label || `Step ${i + 1}`));
+    a.append(num, el('h3', '', st.name));
+    if (st.aim) a.append(el('p', 'aim', st.aim));
+    st.groups.forEach(([label, items]) => { const ul = el('ul'); items.forEach((t) => ul.append(el('li', '', t))); a.append(el('h4', '', label), ul); });
+    $('pmMap').append(a);
+  });
+}
+// Sorting round: pick the step each item belongs to.
+{
+  const pool = PM.flatMap((st, i) => st.groups.filter((g) => g[2]).flatMap((g) => g[1].map((t) => [t, i])));
+  const steps = PM.map((st, i) => i).filter((i) => pool.some((x) => x[1] === i));
+  let order = [], at = 0, right = 0;
+  const show = () => {
+    if (at === order.length) { $('sCount').textContent = 'Round over'; $('sItem').textContent = `${right} of ${order.length} right`; $('sOpts').replaceChildren(again); return; }
+    $('sCount').textContent = `Where does this go? · ${at + 1} of ${order.length}`; $('sItem').textContent = order[at][0];
+  };
+  const start = () => {
+    order = pool.map((x) => [Math.random(), x]).sort((a, b) => a[0] - b[0]).map((x) => x[1]); at = 0; right = 0; $('sFb').textContent = '';
+    $('sOpts').replaceChildren(...steps.map((i) => { const b = el('button', 'bl-btn', PM[i].name); b.type = 'button'; b.addEventListener('click', () => pick(i)); return b; }));
+    show();
+  };
+  const pick = (i) => {
+    const [text, ans] = order[at], ok = i === ans; if (ok) right++;
+    $('sFb').textContent = `${ok ? 'Right' : 'Not quite'}: “${text}” belongs to ${PM[ans].name}.`;
+    at++; show();
+  };
+  const again = el('button', 'bl-btn bl-btn--primary', 'Play again'); again.type = 'button'; again.addEventListener('click', start);
+  start();
+}
 QUESTIONS.forEach((q) => document.getElementById('qs').append(el('li', '', q)));
 LESSONS.forEach(([wk, was, rule]) => {
   const row = el('div', 'lesson'), chip = el('span', 'bl-chip', wk.replace('WK', 'Week'));
