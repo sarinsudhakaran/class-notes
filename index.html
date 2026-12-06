@@ -166,6 +166,7 @@
       <div class="progress">${done} of ${keys.length} days have notes</div>
       <div class="bar"><div style="width:${(done / keys.length) * 100}%"></div></div>
       <a class="btn full ghost" href="/playbook" style="margin-bottom:8px;text-decoration:none">Playbook</a>
+      <a class="btn full ghost" href="/board" style="margin-bottom:8px;text-decoration:none">Team events board</a>
       ${done ? `<button class="btn full" onclick="downloadAll()">⬇ Download all notes</button>` : ""}
       ${weeks.map((days, w) => {
         const wk = days.map(key);

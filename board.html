@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Team events board</title>
+<style>
+  * { box-sizing:border-box; }
+  body { margin:0; color:var(--ink); font-size:16px; line-height:24px; }
+  .wrap { max-width:1120px; margin:0 auto; padding:24px 24px 64px; }
+  .hero { padding:32px; margin-bottom:24px; }
+  .hero h1 { margin:4px 0 8px; font-size:clamp(32px,5vw,44px); line-height:1.1; }
+  .hero p { margin:0; max-width:56ch; }
+  .eyebrow { font-size:14px; line-height:20px; text-transform:uppercase; }
+  .tools { display:flex; flex-wrap:wrap; gap:12px; margin-bottom:24px; }
+  .btn { display:inline-flex; align-items:center; height:48px; padding:0 24px; font-size:16px; cursor:pointer; text-decoration:none; }
+  .cols { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:24px; align-items:start; }
+  .col h2 { margin:0 0 12px; font-size:22px; line-height:28px; display:flex; align-items:center; gap:8px; }
+  .n { font:600 14px/28px var(--font-sans); min-width:28px; padding:0 8px; text-align:center; border-radius:999px; background:var(--cloud); color:var(--plum); }
+  .empty { color:var(--ink-muted); margin:0; }
+  .card { position:relative; overflow:hidden; background:var(--surface); padding:24px; margin-bottom:16px; display:grid; gap:12px; }
+  .card::before { content:""; position:absolute; top:-32px; right:-32px; width:80px; height:80px; border-radius:50%; background:var(--cloud); }
+  .planned .card::before { background:var(--sky); }
+  .done .card::before { background:var(--leaf); }
+  label { display:grid; gap:4px; font-size:12px; line-height:16px; font-weight:600; letter-spacing:.08em; text-transform:uppercase; color:var(--plum); }
+  label:first-child { padding-right:40px; }
+  input { font:400 16px/24px var(--font-sans); color:var(--ink); width:100%; height:48px; padding:0 12px; background:var(--surface); border:2px solid var(--cloud); border-radius:12px; }
+  .remove { justify-self:start; min-height:44px; padding:0; border:0; background:none; color:var(--ink-muted); font:600 14px/20px var(--font-sans); text-decoration:underline; text-underline-offset:4px; cursor:pointer; }
+  footer { margin-top:32px; color:var(--ink-muted); font-size:14px; }
+  @media (max-width:860px) { .cols { grid-template-columns:1fr; } }
+</style>
+<link rel="stylesheet" href="theme.css">
+<script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
+<script defer src="/_vercel/insights/script.js"></script>
+</head>
+<body>
+<div class="wrap">
+  <header class="hero">
+    <div class="eyebrow">Group 4 · team events</div>
+    <h1>Team events board</h1>
+    <p>One card per event. Add who is organising it and the date, and the card moves to Planned. Once the date has passed it moves to Done.</p>
+  </header>
+  <div class="tools">
+    <button type="button" class="btn" id="add">Add a card</button>
+    <a class="btn ghost" href="/">← Class notes</a>
+  </div>
+  <main class="cols">
+    <section class="col plan"><h2>To plan <span class="n" id="n-plan"></span></h2><div id="plan"></div></section>
+    <section class="col planned"><h2>Planned <span class="n" id="n-planned"></span></h2><div id="planned"></div></section>
+    <section class="col done"><h2>Done <span class="n" id="n-done"></span></h2><div id="done"></div></section>
+  </main>
+  <footer>Cards are saved in this browser only. Each person sees their own board.</footer>
+</div>
+<script>
+const KEY = 'team-events-board';
+let cards;
+try { cards = JSON.parse(localStorage.getItem(KEY)); } catch (e) {}
+if (!Array.isArray(cards)) cards = ['Beer day', 'Game day', 'Dinner / food day'].map((title, i) => ({ id: i + 1, title, who: '', date: '' }));
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(cards)); } catch (e) {} };
+const today = () => new Date().toLocaleDateString('en-CA'); // local YYYY-MM-DD
+// A card is planned once it has an organiser and a date, and done once that date has passed.
+const status = (c) => (!c.who.trim() || !c.date ? 'plan' : c.date < today() ? 'done' : 'planned');
+const EMPTY = { plan: 'Nothing left to plan.', planned: 'Nothing planned yet. Add a name and a date to a card.', done: 'No events done yet.' };
+
+function field(card, key, text, type) {
+  const label = document.createElement('label'), input = document.createElement('input');
+  input.type = type; input.value = card[key];
+  if (key === 'title') input.placeholder = 'Name the event';
+  if (key === 'who') input.placeholder = 'Who is organising?';
+  input.addEventListener('input', () => { card[key] = input.value; save(); });
+  input.addEventListener('change', render); // move the card when the field is left, not on every key
+  label.append(text, input);
+  return label;
+}
+function render() {
+  for (const s of ['plan', 'planned', 'done']) {
+    const list = cards.filter((c) => status(c) === s).sort((a, b) => a.date.localeCompare(b.date));
+    const box = document.getElementById(s);
+    box.replaceChildren(...list.map((c) => {
+      const el = document.createElement('article'); el.className = 'card'; el.dataset.id = c.id;
+      const rm = document.createElement('button'); rm.type = 'button'; rm.className = 'remove'; rm.textContent = 'Remove card';
+      rm.addEventListener('click', () => { if (confirm(`Remove “${c.title || 'this card'}”?`)) { cards = cards.filter((x) => x !== c); save(); render(); } });
+      el.append(field(c, 'title', 'Event', 'text'), field(c, 'who', 'Organiser', 'text'), field(c, 'date', 'Date', 'date'), rm);
+      return el;
+    }));
+    if (!list.length) { const p = document.createElement('p'); p.className = 'empty'; p.textContent = EMPTY[s]; box.append(p); }
+    document.getElementById('n-' + s).textContent = list.length;
+  }
+}
+document.getElementById('add').addEventListener('click', () => {
+  const c = { id: Date.now(), title: '', who: '', date: '' };
+  cards.push(c); save(); render();
+  document.querySelector(`[data-id="${c.id}"] input`).focus();
+});
+render();
+</script>
+</body>
+</html>
