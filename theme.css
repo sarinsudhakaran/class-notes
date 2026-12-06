@@ -54,7 +54,7 @@ aside { background:var(--surface) !important; }
 .hero { position:relative; overflow:hidden; }
 .hero .eyebrow, .eyebrow { color:var(--plum) !important; opacity:1 !important; font-weight:600; letter-spacing:.08em; }
 .hero h1, .hero h2 { color:var(--ink); font-weight:800 !important; padding-right:96px; }
-.hero p { color:var(--ink-muted); opacity:1 !important; }
+.hero p { color:var(--ink-muted); opacity:1 !important; padding-right:96px; }
 
 /* Buttons are pills. Sun is the primary; inside a hero they are ink outlines so the disc stays the one loud thing */
 .btn {
@@ -92,3 +92,8 @@ th { color:var(--ink-muted); }
 textarea, input[type="text"], input:not([type]) { background:var(--surface) !important; border:2px solid var(--cloud) !important; border-radius:12px !important; }
 textarea:focus, input:focus { outline:3px solid var(--plum) !important; outline-offset:3px !important; }
 :focus-visible { outline:3px solid var(--plum) !important; outline-offset:3px; }
+
+/* Timeline page */
+:root:root:root { --gap:var(--signal); }
+.group, .scroll { border-color:transparent !important; border-radius:20px !important; }
+header nav a { border-radius:999px !important; background:transparent !important; border:2px solid var(--ink) !important; min-height:44px !important; display:inline-flex; align-items:center; }
