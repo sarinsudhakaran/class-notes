@@ -1,0 +1,1360 @@
+Deepk: Directionless. If you are feeling directionless, wait.
+Deepk:  Come and question. Right.
+Deepk: Otherwise we are not going to tell you that you are going right or you are going wrong this week, next week, and uske baad wala week. Figure it out.
+Deepk: Kyunki chalo, let me— before wasting more of your time, just last 30 seconds, right. Ek aur cheez.
+Deepk:  Very soon you are going to start your individual projects. 
+Deepk: Theek hai, I hope you are— you are aware of this, that you— okay, you are not. Okay. For the first 2 weeks, which is 4 to 5 weeks— of course this is the fourth week ek tareeqe se, haan, it's— it's actually a fourth week, right.
+Deepk:  You have this week, and you might have next week, and "might" I'm not very sure. Right, which is a group week.
+Deepk:  Right, and then it's an individual week. Individually you will have to actually solve case studies.
+Deepk:  Of course. You will come on the calls, on the same calls, for the first individual week, just to speak about what you are solving as individuals, and you will help each other on understanding and coming to the same point.
+Deepk: Uske baad wala week, it's fully individual. And uske baad wala week, group— group will change.
+Deepk: Right? Haan, Anil, yes.
+Anil Vignesh:  So will each of us have different, different case studies, or same case studies?
+Deepk:  Same case studies. And similarly, like, how we arrive on different problem statements when we are doing persona mapping, right. You will also arrive on different problem statements, and you will be solving or building for different, different stuff.
+Deepk: So till your discovery, you are actually going to be staying together, right, in a way, because apna-apna aap log karoge, but when it comes to solution, you are alone. And that is where your camaraderie will come in.
+Deepk:  That is where if you come on the call and you ask Anil, "How did you build it?" 
+Deepk: right, "How do you use terminal?" "How do you deploy?" 
+Deepk: right. Or if you come and ask Sohan that, you know, "How do you create distribution?" "How do you create container around it?" 
+Deepk: right. Aur if you ask Keerthi or Himanshi or Sonam or Vikas or Rohit ki discovery kaise karein, "How do you speak to users?" 
+Deepk: right. Every one of you are good at at least one or two things in this, in product management, whatever you are learning, right. That is where it is going to help.
+Deepk:  Otherwise, in that week, mentors are not helping. Or nobody is going to help.
+Deepk: This is the only thing which will help you. Haan, Anil, yes.
+Anil Vignesh:  And Sundays will be present also.
+Deepk: Nahi, Sundays what will happen that, as a group, we will have to select only one.
+Anil Vignesh:  Oh.
+Deepk: And but you will have to send all those case studies to me, to Ajay, and we will evaluate, and then we will send every case study to Shravan. So individually toh you will help, and of course, second thing, how many people you spoke to, I have still not received the transcript of yours, the individual's transcript on the email.
+Deepk:  It has marks, sir, madams. We spoke about this, that how many people you are speaking to, create a transcript, or a list, or whatever you have spoken to, right.
+Deepk: Uska ek sheet banao, send that sheet to us on email.
+Deepk: Aur ek aur, ek aur cheez, sorry, taking one more minute. Teen cheezein are super critical for you as a PM, right, even in agentic era.
+Deepk:  First is, how well you speak to a user. Second is, how well you can rally somebody, or in a nutshell, in a team. 
+Deepk: Theek hai. Third is, how quickly can you actually discern what's really worth solving, and how quickly can you build for it. These three things, if you do it properly, you are a agentic PM.
+Deepk:  No need for technical understanding, no need for, you know, specific understanding of systems. That is secondary.
+Deepk:  This is primary. 
+Deepk: Theek hai, am I clear? What do you have to achieve in the next 25 minutes? Loud and clear, any questions?
+Deepk:  Yes or no. Everything else, dude.
+Deepk:  Engage.
+Anil Vignesh:  No questions. And that will give it a stab.
+Deepk:  Yeah.
+Anil Vignesh:  But this— so there are few people— you can hear me, right?
+Deepk:  Yeah, yeah, absolutely, absolutely, yes.
+Anil Vignesh:  So there are few people on the— in the group, in the larger group, they have been reaching out to me to set up some calls with them on the LinkedIn, on how, like, how do I decide on posts and on—
+Deepk:  Very nice.
+Anil Vignesh:  So that's okay, right?
+Deepk:  Are, very nice. See?
+Anil Vignesh:  I'm trying to understand how this—
+Deepk:  Hmm.
+Anil Vignesh:  Sorry, again my net went off, yeah.
+Deepk:  No, no, I'm able to, I'm able to listen.
+Anil Vignesh:  Yeah, you understood my point.
+Deepk:  I understood your point.
+Anil Vignesh: So it's okay to just collaborate and, you know, whether it should not come across ki, you know, I'm giving gas. So that's why I'm asking ki—
+Deepk:  No, no, bro.
+Anil Vignesh:  This is okay.
+Deepk:  100%. Please speak to— dekho, this is the thing which people are appreciating. It's very evident that you are writing posts, and your posts are working.
+Deepk:  Now everybody from the larger group, they are seeing it. It's not like ki koi bata raha hai unko jaakar.
+Deepk:  No, they are seeing it. It's evident.
+Deepk:  And that is where you are creating credibility for yourself. People are coming to you, understand, and you are in the same batch.
+Deepk:  It's not like they are going to Shravan or they are going to any mentor, or they are coming to me or somebody else. They are directly coming.
+Deepk:  This means that they are seeing that you are taking action, and it is working, and hence they also want to learn from you, right. Please speak to them.
+Deepk:  Please speak to as many people as you can. Please build those relationships.
+Deepk:  But yes, of course, those relationships— do cheezein hoti hain kisi bhi relationship mein. Ek hota hai friendship, camaraderie, right.
+Deepk:  I respect you as a human. I am with you as a human.
+Deepk:  I am speaking to you. I am enjoying with you.
+Deepk:  Whatever it is, as a human. But second is, which is extremely important, and I would say equally important, that I also respect your work.
+Deepk:  I respect the operator you are, not just a person you are. Right.
+Deepk:  Aapke saath second wala ho raha hai, hai na? Make sure first wala bhi ho.
+Deepk:  And I know, I know you can do it. You are a very— you are a very nice person, right.
+Deepk:  Please speak to them. Speak to as many people as you can.
+Anil Vignesh:  Sure, sure. I just wanted to understand, that's why I asked nothing.
+Deepk:  No, please, yeah, please. Go ahead with this. This is very nice. 
+Deepk: Theek hai, chalo yaar, chalo. I will drop, and we will join by 11-ish. 
+Deepk: Theek hai, usse pehle poora kar lo bas. Okay, awesome, awesome. Yaar, pehle fa bolo yaar, ruko.
+Deepk:  I don't want to leave this call this way. Please.
+Anil Vignesh:  Fa.
+Deepk:  Kya baat hai. It's a single fa.
+Anil Vignesh:  Yes.
+Deepk:  Very nice.
+Anil Vignesh:  On the count na. Three.
+Deepk:  Yeah.
+Anil Vignesh:  Three, two, one. Fa.
+Deepk:  Fa.
+Anil Vignesh:  Fa.
+Deepk:  Kya baat hai.
+Anil Vignesh:  It should be like a helicopter, guys. It should be like a helicopter, man.
+Deepk:  It should be like a helicopter, man.
+Anil Vignesh:  Fa, fa, fa, fa, fa.
+Deepk:  Fa.
+Anil Vignesh: ye kya naya cheez laya hai?
+Deepk:  My wife's laughing.
+Anil Vignesh:  I didn't even like, I was—
+Deepk:  Again he started with his fa.
+Anil Vignesh: Sorry, sorry, sorry.
+Deepk:  This begans up, you're saying something.
+Anil Vignesh:  Anil was like, "Really find one fa," difficult, okay? Now you have fa, fa, fa. It's a job.
+Anil Vignesh:  It's a task.
+Deepk:  No, no. Anil is my best friend.
+Anil Vignesh:  Oh, you already know.
+sohan naik: You know why? Because Deepak said you have to build products on your own. So Anil has become my best— Anil, yaar, too good, man.
+sohan naik:  Remember these days.
+sohan naik:  Now it depends what you want. How much you help me, that will— it's a directly proportional thing.
+sohan naik:  See, that's how you build relationships, right. Very nice.
+sohan naik: chalo theek hai, ek kaam karo, you start, theek hai?
+Anil Vignesh:  Yeah.
+Deepk:  And let's, let's see you by 11:05.
+Anil Vignesh:  Deepak and Ajay have sent you something. I'll just check it out.
+Deepk:  Yeah.
+Anil Vignesh:  Mm-hmm. It's in, it's in b
+Deepk: eta but yeah. Got it. 
+Deepk: theek hai bro, let me check it out and haan, we'll speak to you on this. Sure. Okay.
+Anil Vignesh:  Tools.
+Speaker 4:  What did I just walk into?
+Anil Vignesh:  Welcome.
+Deepk:  Welcome to Dr. Doom's— Dr. Doom's vanity.
+Speaker 4:  Yes, it's not dead
+Anil Vignesh:  enough.
+Speaker 4: school mein bhi nahi lagta tha roz, teacher aati thi, ek naya bomb drop karti thi, ab kya hone wala hai?
+Anil Vignesh:  Guys, I think by 11 o'clock we need to have that thing down. Basically, last two weeks, how did we do the discovery and solutioning? We need to just, uh, tell them the process we did, and then they'll give feedback on that.
+Anil Vignesh:  I think last week we were—
+Deepk:  There was a— there was a deck, right, what Deepak had created.
+Anil Vignesh:  Sorry?
+Deepk:  Sorry, sorry. Go ahead, Sonam.
+Speaker 4:  I'm asking, we just have to map down the process.
+Anil Vignesh:  Yeah. Sort of a retro, like what we did, what maybe—
+Speaker 4:  We have it. I have most of it written, and plus Deepak also made that document now.
+Keerthisagar:  As in, in some more detail, as in not the bullet items maybe, but yeah, what exactly we did. Because I think last week we were little, you know, going around in circles, right, so.
+Speaker 4:  Did he give any feedback on our last week's submission, presentations?
+Deepk:  He gave a general feedback, and I think main part was participation. He mentioned it's 50-50. I'm not very sure, but he's saying only 50% of people are active.
+Speaker 4:  Which 50% are we in?
+Anil Vignesh:  That he didn't say.
+Deepk:  That he didn't say.
+Speaker 4:  You keep guessing.
+Anil Vignesh:  He mentioned 50-50.
+Speaker 4:  We have 20 minutes, so.
+Deepk:  Yeah, yeah.
+Keerthisagar:  Maybe you want to share what you have, Sonam, and then we will all review it and then add points. Because you have something ready, right?
+Speaker 4:  Yeah, I had written it down till, uh, I don't know. Should I send this as a image on the WhatsApp?
+Deepk:  You can just, I mean, you can just read also. You can just—
+Anil Vignesh:  I can just read, we'll note it down.
+Speaker 4:  I think first was understand the mandate and set clear boundaries.
+Anil Vignesh:  One second, let me note it down.
+Deepk:  But we do, first of all, we do the terms, right? We read and—
+Anil Vignesh:  This was part of that definition process only, I think.
+Deepk:  Which one? That long sheet, Deepak shared, that one?
+Anil Vignesh:  That Excel, I guess, that key, you know, to key, what was it, problem statement on Excel was there, no?
+Deepk:  Uh-huh, understood. Yeah, yeah. I think even before that, we always do this keywords definition and relevant keywords something, right?
+Speaker 4:  Last time we did document problem discovery to solution. This is the one which, uh, this guy created.
+Speaker 4:  Should I share?
+Deepk:  Yeah.
+Anil Vignesh:  Yeah, Sonam. Why people are reducing, man? We were just like 9 people, right?
+Speaker 4:  Who's reducing, Asim?
+Anil Vignesh:  Count, right, you're saying? Or—
+Deepk:  Yeah, yeah, the count, yeah.
+Keerthisagar:  So I think first thing that we do is always, I think last week what we did is go through the problem case study document together, highlight the keywords.
+Speaker 4:  Where am I typing?
+Anil Vignesh:  Go through the case study.
+sohan naik:  So Keerthi, Anil, since you guys joined, when Deepak was saying, so this is a very high level what Sonam has shared. But we also need to put a summary against each of the questions on what activities we did. What's the expectation?
+Anil Vignesh:  Actually, he's saying that, see, Ajay has one process, Deepak has one process. We need to find out what our process is. That's all he's saying.
+Deepk:  So we can figure out what we did and then we can refine that process. Not exactly, I don't think we followed this. He just explained this way.
+Anil Vignesh:  We didn't follow much.
+Deepk:  We didn't follow this way.
+Keerthisagar:  I think we need to do a retro of what we did. Maybe see if it works, if it is working for us, or if we need to change anything in our approach then. Because this week we have to work alone, right?
+Deepk:  Yeah.
+Anil Vignesh:  So if it's not working for us, no use of doing it again.
+Deepk:  So guys, uh, first, I think the first point we all agree, right? We read the case study and find the keywords.
+Anil Vignesh:  Highlight the keywords and what our process is.
+Deepk:  That's always the first one, right? I think that's the one I'm pretty sure of.
+Keerthisagar:  I think last week what we did is we divided ourselves into groups, listed down our understanding of the keywords, and then merged it, right?
+Deepk:  Yeah, yeah, yeah.
+Anil Vignesh:  Divided.
+Speaker 4:  First step is our definition, right? Starting with the definition of the key, all the keywords in the case study.
+Deepk:  Yep, yep, yep.
+Speaker 4:  And from there we reach to a common understanding.
+Deepk:  Right, right, right.
+Anil Vignesh:  Ourselves, then combined all the results and arrived at a common consensus. Yeah. The one point is, I think we should always look from a first, first principle perspective, right?
+Anil Vignesh:  Each of the terms, what they actually mean, why they're there, so those things. I think that is something that is then, then what do we do?
+Speaker 4:  Then I have it written as strategic alignment. What are we trying to solve? Why problem statement exists?
+Speaker 4:  What has fundamentally changed? I think, uh, whatever he has written from column C8 onwards, nah, strategic alignment, which answers all of these questions in your, uh.
+Keerthisagar:  So after this keywords thing, no, like, say we combined all the keywords, then what did we do last week? As in the exact step I'm trying to recollect. Like we put it together.
+Anil Vignesh:  Trying to elaborate those keywords. Yeah, first week I remember, I think we, uh, went out, we, I think, wrote down the different stakeholders, right?
+Speaker 4:  That's much later. You map the ecosystem at a later stage. So very first step is identifying the keywords in the case study, then defining the keywords.
+Speaker 4:  With that definition, we come to a common understanding of what the problem statement is about. So understanding the mandate.
+Speaker 4:  That piece.
+Anil Vignesh:  How did we do that exactly last week? As in, what I mean to say is, uh.
+Speaker 4:  Using the first principle, I guess?
+Anil Vignesh:  Sorry, Himanshi?
+Deepk:  I don't know.
+Anil Vignesh:  Using the first principles? Or we were setting boundaries and understanding the mandate? Hmm.
+Anil Vignesh:  I think we set boundaries also last time, right? As in, our last narrative.
+Deepk:  Like our last week and previous week, both.
+sohan naik:  Just a second, sorry, guys. Guys, if you see me with my phone taking photos here and there, it's just my work I'm doing. Nothing on the screens.
+sohan naik:  Just to highlight. But yeah, continue.
+Deepk:  Okay. So yeah, last week and previous week, both the weeks were different approaches, right?
+Anil Vignesh:  Hmm. So I think we need to list down the difference also. Maybe, I mean, how.
+Rohitdwivedi:  So in the second week, like, last week, case study, we were given the journey. In the previous case, like, case study, there were no journey. Like, it was just a high-level problem statement, what I believe was mentioned.
+Rohitdwivedi:  We didn't know what journey we were going to solve. But in the next week case study, we were given the customer journey.
+Rohitdwivedi:  And like, if you remember, like, we set a mandate. Like, Ajay was telling us, okay, our mandate is that whatever we are going to discuss, within this journey only.
+Rohitdwivedi:  So like, it was like a boundary which was set. So like, diner came and diner going out, that was something which was, I remember, we were discussing.
+Rohitdwivedi:  So second week, like, the second case study was very much limited to, or very focused, as compared to the previous case study. That I felt we was, somehow, also helpful for us because we were all thinking in the same line.
+Anil Vignesh:  Hmm. So first week, how did we approach then? I think we.
+Anil Vignesh:  No, I think, it's okay, I might be wrong, but this is what I remember. We, uh, found the terms, we understood, I mean, something what Deepak was asking was, like, what, why the apartments came into being, right?
+Anil Vignesh:  That was one main question he was asking us, right? Why people came into cities, why case study came.
+Anil Vignesh:  So we were asked to actually go to the first principle and understand. Yeah, Sonam?
+Anil Vignesh:  No, no, you continue. I'll put my point after you.
+Anil Vignesh:  Yeah, yeah. So he was asked to really understand what a gated society is, right?
+Anil Vignesh:  To go really deep into that. And, and maybe, but then we did actually.
+Anil Vignesh:  Go down to the first principles. Yes, correct.
+Anil Vignesh:  Yeah. And then we were, like, figuring out the stakeholders, right?
+Anil Vignesh:  That's what I remember. Then, and once we figured out the stakeholders, the different journeys, then we did the primary research.
+Anil Vignesh:  This is what in my mind, but I might be missing some things here.
+Keerthisagar:  Question of the problem. Map out the, I have written steps like clarification of the problem statement. Ask the vaguest question here, why all those.
+Keerthisagar:  Then it is written, map out the ecosystem.
+Anil Vignesh:  Hmm, yeah, yeah. So I, that's what I also remember. The stakeholders ecosystem we mapped out, and then we went for the primary research.
+Anil Vignesh:  And these will be the people we will do the primary research on. That, that the different interviews and all.
+Keerthisagar:  Hmm. Okay. On 24th, what was 24th?
+Keerthisagar:  24th was Tuesday. Okay.
+Keerthisagar:  Hmm, I think 24th we split into that three teams. One team was analyzing what has fundamentally changed those things, right?
+Keerthisagar:  That was on 24th.
+Deepk:  What was the three things? Keerthi, what has fundamentally changed? Then what?
+Anil Vignesh:  Why does this change matter? Why is this ecosystem worth investigating?
+Deepk:  What has fundamentally changed? Why it happened?
+Keerthisagar:  Uh, why, sorry, what was I saying? Why does this change matter?
+Keerthisagar:  Why is this ecosystem worth investigating?
+Keerthisagar:  That was on Tuesday.
+Deepk:  Yeah.
+Anil Vignesh:  Sohan, you have something? Please go ahead.
+sohan naik:  Yeah, yeah. So see, I think, guys, the initial three, four points are very, uh, similar what we did in the last two weeks, right?
+Anil Vignesh:  Hmm.
+Deepk:  So first and primary point is, we understood the case, right?
+Anil Vignesh:  Hmm, hmm.
+Deepk:  And while we understood the case, we were jotting down some important definitions or the words.
+Anil Vignesh:  Hmm.
+sohan naik:  Now, the reason we did that is so that we can ask the inceptional questions. Now, what is inceptional questions? Which was in the second step.
+sohan naik:  Which is, why apartments are growing? What is the meaning of restaurant?
+sohan naik:  Right? Why, what is casual dining?
+sohan naik:  What is, uh, the other set of dining? And what kind of people are moving in apartments?
+sohan naik:  So those are basically inception. So do we agree on first two points?
+sohan naik:  Like, this step would remain same for the next case?
+Anil Vignesh:  Hmm.
+sohan naik:  Let's, let's agree on initial, like, two, three points and then take it out to, uh, the next few points.
+Anil Vignesh:  Hmm, I agree on that.
+Deepk:  Yeah.
+Anil Vignesh:  Yeah?
+Deepk:  Who's sharing the screen, uh, guys?
+Speaker 4:  I'm sharing the screen, but I think if Keerthi is creating the document, then she should share. Or else I'll start writing the document and share my screen.
+Deepk:  Hmm, any, any which ways, I mean, what is?
+Anil Vignesh:  I'm actually just noting it down in my, I mean, plain words as in what comes to my mind, but yeah, let's see.
+Deepk:  Ah, okay. Just put it in your prompt, nah. We'll create a document then.
+Deepk:  We'll just.
+Speaker 4:  Wait a second, I'll, I'll share something.
+Anil Vignesh:  You're sharing, okay. I'll maybe put what I added till now here so that you can take it.
+Deepk:  Sure.
+Speaker 4:  You guys can see this notepad, right?
+Deepk:  Yep.
+Speaker 4:  I'm writing it down here.
+Speaker 4:  First is identity, identify the keywords, then definition.
+Deepk:  Define, yeah.
+Anil Vignesh:  Few things I have put in the chat, Sonam. Maybe it's, it's pretty similar, so maybe you can just paste that.
+Speaker 4:  What is the agenda? Agenda is only to finalize, right, that what is our framework for this week?
+Anil Vignesh:  Hmm, this week and, yeah, the other, I mean, the coming weeks as well as a team we should align on.
+Speaker 4:  Okay. Highlight the keywords, divide into group, and understand or define whatever.
+Speaker 4:  Divide into groups with keywords by themselves, first principle, combine all. Mtlb, do, does any of this need to be, like, I say one, two, three steps?
+Speaker 4:  Because this is more or less saying the same thing, right? When we are just finding out the keywords and defining it to, to a common understanding.
+Anil Vignesh:  Yeah, just listing down, like, exact, you know, how we did that.
+Speaker 4:  Understand the problem statement in more detail based on answers. We didn't have a generation one.
+Anil Vignesh:  So basically.
+Speaker 4:  Now, after this understanding of the problem statement, in the first week I have something written down, like, a spy layer analysis that we did.
+Deepk:  That's why I closed that one. Uh, what was that?
+Speaker 4:  No, observation, event, patterns, behavioral psychology, human psychology, consciousness.
+Deepk:  Did we do that? Did Deepak just explain?
+Speaker 4:  Basically, he, uh, yeah, Sohan say.
+sohan naik:  So, um, so when we did this inception analysis, then did we, uh, check the dimension or ecosystem or five layer?
+sohan naik:  I'm getting confused there. Because I think five layer is a subset of ecosystem, right?
+Speaker 4:  Ecosystem comes later in the picture. That I remember for sure.
+Deepk:  Okay.
+Speaker 4:  Because even if you refer, uh, this document by, like, which Deepak created, ecosystem comes later in step two. Once you do the strategic alignment of problem framing, right? And this strategic alignment was the one where you do the, like, problem inception or what has fundamentally changed.
+Anil Vignesh:  Hmm.
+Speaker 4:  All of those things.
+Anil Vignesh:  I think these were the questions we did first week also, right? The ones I have noted down there. It's pretty similar, right?
+Anil Vignesh:  What has fundamentally changed? Why.
+Deepk:  But here we are mentioning which year, which market, okay. Okay, that also we need to decide. So we are looking for, okay.
+Anil Vignesh:  Yeah, so I think, Anil, this is the divergence. And in, in the end we are converging it somewhere, right?
+Deepk:  Uh.
+Anil Vignesh:  Is that what it means?
+Speaker 4:  Yes. Hmm.
+Anil Vignesh:  So here I think, why is this ecosystem?
+Speaker 4:  Is it, is it correct till point number four?
+Anil Vignesh:  Hmm. That is correct. That is correct.
+Deepk:  I said either all of the ecosystem analysis fundamentally changed by, uh.
+Deepk:  In which phase we were trying to find the actors. We were also discussing, right, who can be actors.
+Deepk:  That was later, or, like, during the definition only we were discussing.
+Speaker 4:  Sorry. I could not understand what you re.
+Deepk:  That added, so that the same thing, uh, Sonam, ecosystem and actors.
+Speaker 4:  Ha, then this comes after this. Ecosystem and actor comes here in the fifth step.
+Deepk:  Okay.
+Anil Vignesh:  Yeah, we did it on 25th. First week we did it on 25th Wednesday. So before that we did one more research on which city has more apartments, which apartment, how many apartment society does exist.
+Anil Vignesh:  Such questions also we did.
+Speaker 4:  So that's secondary research, right?
+Anil Vignesh:  This is all secondary.
+Deepk:  No, no, I think, no, so I think before secondary research, which one to target basically? Which geo, which market? So last year we, we came to that casual dining and everything, right?
+Anil Vignesh:  Correct, correct, correct, correct.
+Speaker 4:  And I think after, uh, analyzing and finding stakeholders and actors, we went for our user interviews in the primary.
+Deepk:  Yeah, yeah, yeah.
+Anil Vignesh:  Okay, primary search. And then, uh, we simultaneously also researched the data from Google and everything, like the secondary research.
+Deepk:  Yeah, yeah, yeah.
+Anil Vignesh:  So number six and number seven could be that. And then we, I guess, uh, we already kinda used that diamond approach, uh, where we first diverged and then converged and then diverged.
+Deepk:  Mm-hmm.
+Anil Vignesh:  Because we again came back to the problem and then we again tried to find out, uh, that, uh, how are we setting the boundaries. Because we, uh, did a lot of back and forth in the first week.
+Speaker 4:  Hmm.
+Anil Vignesh:  So I think these sort of analysis, right, like, these questions we understood, I think next one, like, market segmentation we can call, right? I don't know what is the correct word. But these sort of analysis where we finalized, we will check that, uh, medium-sized apartments.
+Anil Vignesh:  Same thing I think last time also we did, right? And we arrived at casual dining, something like that.
+Speaker 4:  Yeah, at least, uh, you know, after that, uh, that kind of analysis and once we figured out that what we are trying to resolve, then we went to the next steps.
+Anil Vignesh:  Hmm. So I think that is the converging. Then from user interviews, we understood pain points, secondary research, and we converged to one problem.
+Speaker 4:  Then remember we also ranked, uh, you know, among our group members, uh, that, uh, what are we going to resolve? What has the highest frequency? What is the, you know, maximum pain points or whatever.
+Anil Vignesh:  Hmm. I think that is, like, converging and then we finalized one. Unrealized collective something, some word was there, right?
+Anil Vignesh:  So.
+Speaker 4:  So we kind of.
+Anil Vignesh:  Yeah.
+Speaker 4:  Approach. Double diamond, I think.
+Anil Vignesh:  Hmm, sort of. Someone had raised the hand.
+Deepk:  Yeah. Um, so guys, I just have, I just have a question.
+Anil Vignesh:  Hmm.
+Deepk:  What is the difference between dimension and ecosystem? I'm getting a bit dizzy there. What, what about.
+Deepk:  Deepak spoke, spoke about dimensions and ecosystems. So what is the difference there?
+Deepk:  That's what I'm trying to understand.
+Anil Vignesh:  Dimensions, what I have written is demand, infra, consumption, labor, trust, information, identity, resources. I think these are different things that are, again, the word dimension only is coming to my mind.
+Speaker 4:  Where is dimension?
+Deepk: No, it was in the first week, Sonam. Second week mein dimension we did not discuss.
+Speaker 4: ye bol rahe ho kya, step five mein prioritize dimension?
+Anil Vignesh:  This is what I have written in my diary.
+Deepk:  This is, yeah.
+Anil Vignesh:  This list.
+Deepk:  Because in my head I'm thinking ecosystem and dimension is same.
+Speaker 4:  Hmm.
+Deepk:  So I don't know, I'm not sure on this.
+Speaker 4:  Ecosystem and dimension would not be same. Ecosystem would be everything, uh, like, stakeholders and how interaction between different stakeholders work, like, the relationships between different stakeholders, the procedures and processes that exist. All of that would be part of ecosystem.
+Anil Vignesh:  Hmm.
+Speaker 4:  And then the dimensions of the market as well will go under ecosystem. But dimensions would be, I think, the way we are looking at it, the perspectives, the different angles.
+Anil Vignesh:  Correct, correct, correct. That's what I was about to say. Maybe the lines or the line of thinking that we are having, like.
+Speaker 4:  Or, uh, dimension could also be related to, like, the economic dimension, operational dimension. Like, in that particular ecosystem, what are you, which dimension are you trying to solve? Are you trying to solve for the economics of it?
+Speaker 4:  Are you trying to solve for the.
+Anil Vignesh:  Ecosystem is the bigger umbrella and dimension is just a little part of that.
+Deepk:  Hmm.
+Speaker 4:  Okay.
+Anil Vignesh:  I think first we did market. No, first we did.
+Speaker 4:  Acha on the, on the fifth, so till fourth we all were aligned.
+Anil Vignesh:  Hmm.
+Speaker 4:  On the fifth, fifth step, which is the ecosystem and, uh, stakeholder mapping. This is what I have written down. Now, what all, what else is missing from this?
+Speaker 4:  Like, secondary research.
+Anil Vignesh:  Primary resource, Sonam?
+Speaker 4:  Primary research, again, I.
+Anil Vignesh:  We did add that.
+Speaker 4:  Yeah, primary research. Now, there are two things. I think in the last week we did primary research after secondary research and after, uh, narrowing down on the problem statement.
+Speaker 4:  And in the first week we did primary research first and then we narrowed down on the problem statement.
+Deepk:  Yeah, yeah, I think last week what happened is AJ told us, "Don't go to a single, you talk to everyone, all residents, then we'll find it out." But before that, I think.
+Anil Vignesh:  And then do it again, right?
+Deepk:  Yeah, I think.
+Speaker 4:  We do primary research here as part of ecosystem and stakeholder mapping.
+Anil Vignesh:  No, these are our.
+Speaker 4:  Acha?
+Anil Vignesh:  Yeah, go on, go on.
+Speaker 4:  Keerthi, it's okay, please go ahead.
+Anil Vignesh:  No, no, no, go ahead, Himanshi.
+Speaker 4:  Okay. So Deepak was, uh, giving a spec. He was also trying to understand the what we did wrong and what we are going to do now.
+Speaker 4:  So in this case, I think, uh, we can also, uh, you know, how even Sravan explained that we first do the primary research and then secondary research. And then when we narrow it down, we again do the primary research.
+Speaker 4:  And now we have, like, a more idea about what we are trying to solve. And our questions go around that.
+Speaker 4:  So, uh, I think, uh, we can kinda create a table, like, what we did in the first week, what we did in the second week, uh, when we are doing the comparison. And now we can, uh, try to also write that what is going to be our current approach for this week.
+Speaker 4:  We can kinda present it that way. And, uh, in first week we can write, like, we did, uh, primary research after secondary.
+Speaker 4:  And in the second week we did, uh, we did opposite. And this time we are gonna, of course, do the primary research first and then, uh, do secondary research.
+Speaker 4:  And when we have narrowed down the problem, narrowed down the stakeholders and everything, we are going to get into the primary research once again with, uh, more relevant questions.
+Deepk:  Makes sense, but time is my only concern.
+Anil Vignesh:  Hmm. I think Wednesday we are.
+Speaker 4:  Then in my understanding, primary research would happen as the next step of this. Because after we do the, anyways, if you have to talk to different people, you need to do the stakeholder mapping, right? Then you need to.
+Deepk:  Yeah, ecosystem.
+Speaker 4:  You need to talk to.
+Deepk:  Yeah, yeah, yeah, I agree, I agree. That's, that would be the.
+Anil Vignesh:  Yeah, agreed, agreed with, uh, Sonam on this one. Primary research and then we might have, then again we are trying to diverge. There will be various problems.
+Anil Vignesh:  Sorry, converge and then, sorry, diverge and then converge again.
+Anil Vignesh:  It's a long, long day, man.
+Deepk:  The basic idea is we understand.
+Anil Vignesh:  He needs a coffee now.
+Deepk:  Based on that.
+Anil Vignesh:  Sorry, sir.
+Deepk:  Someone was supposed to send the coffee. I don't know what's happening.
+Anil Vignesh:  Yeah, exactly. Now he needs a coffee.
+Speaker 4:  Guys, it's already 11 o'clock.
+Deepk:  Yeah, guys, it'll be here. So let's, let's, I think let's go with this, right? So we do the primary research.
+Deepk:  We find out the ecosystem, we understand the actors, their, the journeys they have, and then we do the primary research. We combine it with the secondary research.
+Deepk:  And then what?
+Anil Vignesh:  Secondary research and then converge to one pain point.
+Deepk:  We list out the different pain points, right?
+Anil Vignesh:  Correct. We found patterns. We found patterns from the primary research, found secondary research evidence for all those, I guess, right?
+Anil Vignesh:  From whatever, like, reviews or whatever.
+Deepk:  So list out the pain points on the depth and frequency, right? Then we prioritize that on the depth and frequency.
+Anil Vignesh:  Ha, frequency, yeah. Depth and.
+Speaker 4:  Impact.
+Anil Vignesh:  Impact.
+Speaker 4:  ROI, impact, frequency.
+Deepk:  How will we understand ROI and impact?
+Anil Vignesh:  I think that time we did.
+Speaker 4:  We just used our common sense that time, that what we feel like. We used our opinions. Uh, you know, uh, how we use that quarter system.
+Speaker 4:  We put everything in quadrant, uh, quadrants and we see what, what has higher impact, what has higher, uh, ROI and, uh, what, uh, needs less or, uh, more effort. So in that case we, uh, we all the team members, we gave our votes, we gave our ranking, and we brought, uh, an average and that's how we decided that.
+Speaker 4:  Because we didn't have any numbers at that time.
+Deepk:  Where does opportunity space come in?
+Speaker 4:  Later.
+Anil Vignesh:  After this.
+Speaker 4:  After this.
+Anil Vignesh:  After this.
+Speaker 4:  So after primary research, what would be triangulating the data between primary and secondary research to identify patterns?
+Anil Vignesh:  Ha, I have written it in the chat what I had noted. Find patterns across all interview, find the unmet needs. Find the unmet needs.
+Anil Vignesh:  Yeah, then we found pattern, then we, I think, complemented it with secondary research as well.
+Deepk:  Yeah, yeah, yeah.
+Anil Vignesh:  To, like, the pain points, whether they are proper and things like that. Yeah, this ROI and all impact all comes from the secondary research, right? Based on how big the market is.
+Anil Vignesh:  I think that, that sort of gives us those signals. Unmet needs.
+Anil Vignesh:  Okay.
+Deepk:  Okay, and from here.
+Anil Vignesh:  Because in secondary we are also talking about terms and so on.
+Speaker 4:  And patterns.
+Anil Vignesh:  Yeah, yeah, yeah.
+Speaker 4:  Interviews.
+Deepk:  And now what? So now we have all these.
+Speaker 4:  Needs. After unmet needs, we would be doing what?
+Anil Vignesh:  Then I think, yeah. Was someone else speaking or was it.
+Speaker 4:  No, no, no, you go ahead, Keerthi.
+Anil Vignesh:  Okay. Then I was thinking, did we move to that opportunity space after this?
+Speaker 4:  Hmm.
+Anil Vignesh:  Research, research to identify that.
+Deepk:  I think pain points will sort of lead to.
+Anil Vignesh:  Hmm.
+Speaker 4:  I think next step would be listing down the opportunity space.
+Anil Vignesh:  Did we mention about this frequency thing anywhere?
+Deepk:  Yeah, depth and frequency, right?
+Anil Vignesh:  Ha, depth and frequency. Correct, that is the.
+Speaker 4:  That would be depth and frequency would come when you do the opportunity space ranking.
+Anil Vignesh:  Opportunity space. Ha, correct, correct, correct, correct. Makes sense.
+Anil Vignesh:  Effort, impact, and ROI. Yes, those are the three words I put again in chat.
+Anil Vignesh:  Sorry.
+Deepk:  So guys, last time do you remember how that happened? So we found out the pain points and how did we. I think every time the opportunity space, Deepak hijacks, right?
+Deepk:  I don't think we figured out the opportunity space, right?
+Anil Vignesh:  Last time.
+Deepk:  Yeah, yeah, yeah.
+Anil Vignesh:  Yeah, I am only checking first week notes.
+Deepk:  It's like a, it's like a genie coming to us and, you know, telling us what to do next. Yeah, it's right there. Why can't you see it?
+Deepk:  It's right there.
+Speaker 4:  Effort, impact, and ROI.
+Anil Vignesh:  ROI.
+Deepk:  I think, I think Rohit has a question.
+Speaker 4:  And frequency as well.
+Deepk:  I just want to check when, at what point Osho was using different LLMs to fight with the data.
+Speaker 4:  That was like.
+Deepk:  That was for PRD.
+Speaker 4:  Last day. Last day, yeah.
+Deepk:  Okay, after opportunity space, right? Not before.
+Anil Vignesh:  No, no, no. So when we uploaded the PRD, it was just talking to two different agents and try and understand. They were questioning each other if the PRD is making sense.
+Anil Vignesh:  And that was section by section.
+Deepk:  Okay.
+Anil Vignesh:  Yeah. Depth and opportunity space.
+Anil Vignesh:  Think from five angles.
+Deepk:  Oh.
+Anil Vignesh:  Ha, last time we had this five, think from five angles.
+Deepk:  What was that?
+Anil Vignesh:  Human behavior, economics, problem discovery, product design, MVP. No, I think it's case study specific as in what all we have to do that week, I guess.
+Speaker 4:  First we list down the opportunity space. Then where does the persona and segmentation come in picture?
+Anil Vignesh:  First, when we were trying to map the stakeholders, right, when we were trying to find the actors, we decided it then only, no?
+Speaker 4:  No, to, to, till the very end we did not decide what to do.
+Anil Vignesh:  It was different.
+Speaker 4:  That last week, right, you are saying.
+Deepk:  Yeah.
+Anil Vignesh:  I mean, uh, we could.
+Speaker 4:  Even before that, we were always.
+Anil Vignesh:  Parallel step.
+Speaker 4:  Sorry?
+Anil Vignesh:  It could be, it could be a parallel step, right?
+Speaker 4:  Opportunity rank based on.
+Deepk:  What was the term they used, power user? Who is the power user? What was that?
+Anil Vignesh:  Ha, main user is power user.
+Deepk:  Okay.
+Anil Vignesh:  Power user is who are we.
+Speaker 4:  Focusing.
+Anil Vignesh:  Helping this app with or focusing.
+Deepk:  Yeah, yeah, yeah.
+Anil Vignesh:  He's not the, he's not the user who will pay for it. Pay, pay. The person who pays is different.
+Speaker 4:  Uh, I think it should come after opportunity space because even in Sravan's, uh, class, right, it's after problem identification, opportunity space, and then comes the market sizing and segmentation where you do the segmentation, persona building.
+Anil Vignesh:  I don't have all those notes.
+Deepk:  Okay.
+Anil Vignesh:  I think last week we did some quick approach, something he was saying, right? A different approach.
+Deepk:  But, uh, Sonam, I have a question here. So if we don't have basic idea on who could be the actors, then our primary research and secondary would fail, right?
+Speaker 4:  No, that, that what, that's what we have done, right? First we have understood the problem statement, then whatever is the fundamental, uh, I mean, fundamental reason for that problem statement to exist. Then we did ecosystem and stakeholder mapping.
+Speaker 4:  Who are the people? Why do I, why do they exist?
+Speaker 4:  What is the relationship between them? What is their motivation, etc., etc.
+Speaker 4:  We did our prime, uh, we also identified that who creates value, what is the market size and geography in this market. This is all part of your ecosystem and stakeholder mapping.
+Speaker 4:  Then you do the primary research. Okay?
+Speaker 4:  After this primary research, you triangulate both the data from secondary research and primary research to find what are the unmet needs. Now you list down unmet needs, which is your opportunity space, and try to rank each of them.
+Speaker 4:  Now, basis this only, you will build your persona, no?
+Anil Vignesh:  Hmm. Maybe once we have listed down all this, we can validate it with that Saran's playbook as well.
+Deepk:  Yeah, yeah.
+Anil Vignesh:  So that we are aligned, maybe. Because here also I can see some similar things.
+Deepk:  Cool, I think it just makes sense. I'm just reading it.
+Speaker 4:  Now your, uh, wish, what do we do? What do we do?
+Anil Vignesh:  List down the opportunity space and rank based on frequency, efforts, impact, ROI.
+Speaker 4:  Frequency.
+Anil Vignesh:  Hmm. I think then we picked up one opportunity space right after that.
+Deepk:  So what, what is the other thing? I misheard. Collective, what was that?
+Deepk:  Uh.
+Anil Vignesh:  Unrealized collective, that, that word, no?
+Deepk:  Yeah, yeah, yeah.
+Anil Vignesh:  Unrealized collective opportunity, no?
+Speaker 4:  Value?
+Anil Vignesh:  Ha, value, correct.
+Deepk:  Value.
+Anil Vignesh:  Value, yes. Sorry, my memory is not so good.
+Speaker 4:  Mine as well, but yeah. We are, we are getting old now.
+Anil Vignesh:  You should not say that.
+Deepk:  Don't worry, Keerthi. When once you get married, your memory would be strong. I was sad, dude.
+Speaker 4:  Yeah, you need to literally brush up your memories because I'll have, like, a lot of marriages, like, multiple so you're going to remember everything, every date, every country.
+Anil Vignesh:  I have had that experience once, guys, so it's fine. I am, I am divorced, so I mean, all experiences I have had.
+Deepk:  Okay.
+Anil Vignesh:  Sorry, Anil?
+Deepk:  No, no. Sort of unexpected. I just.
+Anil Vignesh:  Converge on the opportunity space and persona based on frequency, severity. Comfort from unmet needs.
+Speaker 4:  Okay.
+Anil Vignesh:  Ha, decide whom to solve for and what to solve for.
+Speaker 4:  Okay.
+Anil Vignesh:  Sorry.
+Speaker 4:  Then I think comes the final problem articulation, right?
+Anil Vignesh:  No, final.
+Deepk:  Okay.
+Speaker 4:  Which is also your hypothesis building.
+Anil Vignesh:  That we did so, I mean, at this stage or earlier. At this stage only.
+Anil Vignesh:  But that isn't it too late to build the hypothesis? Sorry, hypothesis.
+Speaker 4:  No, no, no. Based on your hypothesis, you will start working on the solution. Now, what are you going to do?
+Anil Vignesh:  Hmm, correct.
+Speaker 4:  And even in this, right, you did your opportunity space, persona and user segmentation, then pain point discovery.
+Anil Vignesh:  Hmm.
+Speaker 4:  Then you went to final problem articulation, and then you went to divergent thinking to build the solutions.
+Anil Vignesh:  Did we do this competitor analysis at any point?
+Speaker 4:  That comes in the solution when we are, I guess.
+Anil Vignesh:  We'll do it while building solutions, no?
+Speaker 4:  Yes.
+Anil Vignesh:  Okay.
+Speaker 4:  Actually, we did talk about competitors in between as well when we are trying to figure out that, uh, is there something existing for this problem and, uh, why are people still having this problem? And we try to understand that why. So that, uh, that will come, come in part of your ecosystem mapping.
+Speaker 4:  I mean, ecosystem and stakeholder mapping. But at that point of time, you will not directly say competitor because you don't know what are you going to, like.
+Anil Vignesh:  Build for.
+Speaker 4:  What are you going to build for, yes? Because your competitor would be somebody against that only.
+Anil Vignesh:  Yeah, I think we can just, uh, take that part of competitor analysis, uh, later on when we are trying to, uh, get into the solution space. And we should not be even writing that depth of the steps here. We can just literally have an overview that what we did in first and second week and what we are trying to, uh, what, what approach we are trying to use in third week.
+Anil Vignesh:  What time are we going to submit this?
+Deepk:  Well, Deepak and AJ have already heard, so. Oh.
+Anil Vignesh:  Hi, Deepak. Hi, AJ.
+Deepk:  Hello.
+Anil Vignesh:  Hello. Hi, AJ.
+Speaker 4:  Hello.
+Anil Vignesh:  Welcome back.
+Deepk:  Hello. Thanks for the warm welcome, guys. You're so nice.
+Speaker 4:  Hi.
+Deepk: It feels like I'm coming after so long. sabhi aur baat mil rahe hain bro, haan. sab.
+Anil Vignesh:  No, this was because you'll be gone for a long time after this, right?
+Deepk:  Yeah, yeah, absolutely. Absolutely, yeah. And, and you know this music, uh, behind me, it's going totally with the vibe.
+Anil Vignesh:  I'm not able to hear it.
+Deepk:  Oh, is it?
+Anil Vignesh:  No, no, no.
+Deepk:  You have voice clearing.
+Anil Vignesh:  It's volume.
+Deepk:  Can you hear it now?
+Speaker 4:  No.
+Deepk:  Wait. Hey Google, increase volume. I can hear my music in my room.
+Deepk: teri galiyan is chal raha hai.
+Deepk:  Can you hear it now?
+Speaker 4:  Like, there is little, little sound, but we can just hear the music part, nothing else.
+Deepk:  Hi, it's only music. It's playing something random.
+Anil Vignesh:  I can't hear that also.
+Deepk:  I mean, I can't hear anything.
+Anil Vignesh:  Even I'm not able to hear anything.
+Deepk:  I think Himanshi heard my music.
+Anil Vignesh:  Oh.
+Deepk:  Hey Google.
+Speaker 4:  But other shit hearing that too, no?
+Deepk:  Yeah.
+Speaker 4:  Or is it just my ears?
+Anil Vignesh:  That also I can't hear.
+Speaker 4:  A lot of food?
+Deepk:  It's playing in the other room.
+Deepk:  Hmm, yeah. So show us what you have done.
+Deepk:  And it's just going to be so, from now on, we are going to time limit everything. 
+Deepk: theek hai? So you get only two minutes to explain your thought process for the last two weeks and what you have learned, what do you want to improve, and again, some of the things that you feel like they are unnecessarily a part of this process. Yes.
+Anil Vignesh:  Okay.
+Deepk:  Anyone? Anyone, yeah? Anyone I need to do anything?
+Anil Vignesh:  Go. I'll go for it. I mean, if anybody is.
+Deepk:  Sure, bro.
+Anil Vignesh:  Yeah. Okay, so the first step is obviously to go through the case studies and understanding what the case study entails. Now, how do we understand is by following some of the keywords or marking some of the keywords.
+Anil Vignesh:  Now, why keyword marking is very important? Because that really maps out when we build the ecosystem, when we try and understand the inception of the problem.
+Anil Vignesh:  To give you an example, Deepak, there, uh, one is while we were doing the restaurant case study, we understood what is a restaurant, right? And while doing the apartment case study, we understood what apartments exist in Tier 1, Tier 2 cities, how the ecosystem has been changing over the last 20 years, because I think there was a mention of 20 years.
+Anil Vignesh:  So these are some, uh, grilling exercises what we do in the initial piece, right? And once we have understood the problem statement, we try and understand that what could be the potential ecosystem.
+Anil Vignesh:  Now, when I say ecosystem, this is a divergence piece where we are trying to understand each and every bit. So if I talk about apartments, under apartment, what could be the different ecosystems?
+Anil Vignesh:  So clubbing it with the dimension part of it, because dimensions also will come in play in the near future once we understand the ecosystem. We also try and understand what could be the variable stakeholders.
+Anil Vignesh:  Now, we are not very specific when we are trying to understand the stakeholders, why this is necessary or needed to do a primary research, right? Because that would be the followed, following step where we do a primary research.
+Anil Vignesh:  And guys, you can just, um, um, let me know or pitch in whenever needed, right? Uh, if I am skipping any steps.
+Anil Vignesh:  So that is one. So once you understand that, you get to the users.
+Anil Vignesh:  While you are speaking to the users, you'll have a variety of pain points or users, uh, the way they behave. So with this, you understand how the actual user behaved and where are the pain points.
+Anil Vignesh:  So let's say on a scale of 1 to 10, you see that the sixth or seventh step a user takes, that's a real pain point. So that is something we potentially club it with a secondary research.
+Anil Vignesh:  And if there are any opportunity spaces, what we can try and solve over here, right? Once we do that and we, uh, have, like, a list of opportunity spaces or list, listed down, we can do a competitor analysis.
+Anil Vignesh:  We can talk about what the actual friction is, what could be the reach, uh, basically the impact, and the value addition plus the ROIs to it, right? With this exercise, we potentially get a TAM, you know, of the opportunity space.
+Anil Vignesh:  Followed by that, uh, you know, the final problem articulation, and then, uh, we look into the design piece or, you know, finalizing the MVP. I mean, I have explained it in a very shorter format, but, uh, guys, if you want to add something to it, yeah.
+Deepk: Okay. theek hai, make sense, make sense. to, uh, tell me three things which are extremely critical.
+Anil Vignesh:  Hmm.
+Deepk:  Like understanding the needs.
+Anil Vignesh:  Three things, uh, I think it would be why this change.
+Speaker 4:  Next.
+Deepk:  First is understanding the problem. That is first thing. Okay, okay.
+Deepk:  Just raise hands. Just raise hands first.
+Deepk:  Raise hands, raise hands. Hi, Vikasz, yes.
+Deepk:  First thing is that we have to really understand what the exact problem is. 
+Deepk: theek hai, make sense. Second thing is that we have to talk to a lot of users on why. Makes sense.
+Vikas B:  What is happening. And third thing is align the whole team with whatever our problems and what we have spoken to the users and converge it.
+Deepk:  Makes sense. Then, uh, come into an opportunity space and solve it. Makes sense. 
+Deepk: theek hai. Sonam, whats your thought?
+Speaker 4:  No, I think I agree with what the Vika, what Vikasz said, because these are the three most critical points.
+Deepk: Got it. theek hai. Sohan, yes?
+Sonam Khandelwal:  So while we discuss these, uh, three things, these three things are maybe the top most important, but an overarching layer could also be.
+Deepk:  Sure.
+Sonam Khandelwal:  Why the change matters. While we are, you know, discovering or while we are, uh, understanding the concept. And also, I think this comes from your three questions.
+Sonam Khandelwal:  One is, why is the ecosystem worth investigating?
+Deepk:  Correct.
+Anil Vignesh:  Because without understanding these two aspects, uh, the next steps would not be very fruitful.
+Deepk:  Sure, yes.
+Speaker 4:  Just saying that that would be part of the pro understanding problem statement itself.
+Deepk:  Hmm.
+Speaker 4:  Yeah, asking why.
+Anil Vignesh:  Yes. Yeah, so just to, uh, so I don't, I'm not saying it's really different from what Vikas told, but again, uh, understand that fundamental thing, right? So if it's a, uh, in the initial case study, when it was the gated society, like, go to the first principle, understand why it came into, why that it came into being, what exactly are gated societies.
+Anil Vignesh:  In the second term, what exactly are the rest. So when we go in, in that deep to the first principle, we might be able to find that unmet needs and then figure out those, uh.
+Anil Vignesh:  Yeah. Makes sense.
+Anil Vignesh: Haan, Kirti?
+Speaker 4:  On similar lines, Deepak, I agreed to all those. And I think last week, I think something we did was, you know, deciding the boundaries as well, right? Because.
+Deepk:  Correct.
+Speaker 4:  We were going with so many things, like booking the restaurants, finding the restaurants. So I think we agreed on, like, a boundary as well on what we should be looking into. I think that is also important.
+Speaker 4:  Otherwise, we'll just go away, right? I mean, without a focus, we'll be just wandering, I guess.
+Deepk:  Makes sense, yes. Rohit, what do you think?
+Rohitdwivedi:  So, um, like, both the, uh, case studies, uh, we first tried to understand the problem statement. Obviously, we did, uh, like, keyword analysis, we did our own discussions, and trying to, uh, get on a common ground of definition and then to understand the problem. Uh, then, like, uh, we tried to diverge and then converge to basically understand the unmet needs and the specific opportunity space that we can find out or extract, and what we can do as part of our opportunity space, which can give us a,
+Rohitdwivedi:  uh, a solution. Like, before solution, like, we did all those things and, uh, uh, in order to find a, based on our common understanding. Once we had our opportunity space, like, we then started thinking about, uh, uh, moving, started moving towards the, uh, solution part, like, what we can do in order to improve.
+Deepk:  Hmm. All those steps. Makes sense.
+Rohitdwivedi:  In the, in the second week, like, uh, the case study was focused. Like, uh, like, I remember the very first thing that AJ helped us, that to set a mandate, because we were given the customer journey, like.
+Deepk:  Yeah.
+Rohitdwivedi:  But in the first week, uh, like, case study was quite open. Like, it was talking about apartment ecosystem, but what exactly we need to solve, we had to identify from our steps.
+Deepk:  Yes. But in the second week of case study, we knew what exactly is, uh, like, a specific problem was given. Yeah.
+Deepk:  So we needed to dig deeper within that boundary. Correct.
+Deepk:  Correct, correct. Very nice.
+Deepk:  Yes. So I won't say that, uh, uh, in both the week, uh, for case studies, our, uh, uh, flow to move towards the solution, from problem to solution was same.
+Deepk:  Right. But it, like, but the overall, uh, process or an approach was actually same the way I see it to understand.
+Deepk:  Correct, correct. Very nice.
+Deepk:  And then to move from problem towards the solution, just generally. Absolutely.
+Deepk:  Very nice. Very nice, bro.
+Deepk:  Yes. Hi, Himanshi.
+Deepk:  Yes.
+Speaker 4:  Yeah, so I would align with, uh, what, uh, other people are saying. I mean, the process is same. If I have to describe, like, uh, three, uh, critical steps, I would be like, first is understanding the ecosystem and asking the right questions, like, why this problem exists as it was.
+Deepk:  Hmm, correct.
+Speaker 4:  And then second, I would go for, like, primary and secondary research where I'm trying to understand and go deeper into the problem, and I have already mapped my stakeholders. And, uh, lastly, I think it would be, uh, backing all of these things with the evidence and then again, uh, you know, look into the solution space.
+Deepk:  Makes sense. Very nice. Yes.
+Deepk:  Absolutely. 
+Deepk: Theek hai. Kisi aur ko kuch add karna hai isme?
+Deepk: Theek hai. Make sense. Chalo.
+Deepk:  All of you mentioned absolutely right, right things. And, uh, taking Rohit's point here, he's very right.
+Deepk:  It's, it's a very right observation. That both the weeks, you would find that case study is asking about something else, right?
+Deepk:  And that is why your approach towards case study changes, right? But your fundamental principles, they never change.
+Deepk:  Fundamental principles are only three. Whenever you are doing any sort of case study, always look for these three things.
+Deepk:  Please write it down somewhere. The first is a problem selection. 
+Deepk: Theek hai. Second is the discipline of the overall scope. I will explain kya hota hai, but abhi ke liye likh lo.
+Deepk:  And the third and the most important thing is behavioral proof.
+Deepk:  Uh, Devik, the discipline of? Scope.
+Deepk:  Scope discipline, we can say. 
+Deepk: Theek hai. Ab, ab now, every time you are doing this, and remember, like last week, what we did, we actually changed how we are going to solve the case study, right? We didn't follow the same process that we followed in week one.
+Deepk:  And that is why in, even in this week, you will have to create some behavioral proof, basically. You have to create some sort of a process which helps you boil down to the same playbook.
+Deepk:  You don't have to follow all these step-by-step process, right? But moving from one step to next step, you should know what is the objective of step number one.
+Deepk:  It's like matrix. Your leading matrix becomes your lagging matrix, right?
+Deepk:  So this also happens that whatever you take from the previous, let's say, step, which is, that's a problem discovery, right? Next is ecosystem mapping, right?
+Deepk:  There has to be some sort of objective to problem discovery that you take to ecosystem mapping, and there has to be some sort of objective to ecosystem mapping that you take to persona mapping or persona discovery, right? Your approach could be any.
+Deepk:  It is totally up to you. And that is why the most important, uh, mental model we use here is common sense, right?
+Deepk:  So there are three specific questions, right? We will go one by one.
+Deepk:  Has one? Yes.
+Anil Vignesh:  So, uh, I didn't understand, uh, you mentioned that leading metric becomes a lagging metric.
+Deepk:  Yeah.
+Anil Vignesh:  Was it for different case studies you're saying, or in one case study?
+Deepk: It's, it's always same. It's always same. It's like, uh, let's say if you want to lift 50 kgs of bench press, right, and you are starting gym for the first day, hai na, you can't just go and lift 50 kgs.
+Deepk: Of course, considering your weight is 70 kgs, let's say, right? Or let's say, chalo, 70 kgs of your weight and 70 kgs your deadlift, or 70 kgs of bench press.
+Deepk:  You can't do your body weight on the day one, right? You will have to do slope progressions.
+Deepk: So that is why there is a small funneling, hai na. You will start with 10 kgs, then you will come to 20 kgs.
+Deepk: But those 10 kgs, it's leading to some sort of repetitions, hai na. If you, if you are not able to do, let's say, two sets of, or let's say, two reps of 10 kgs, then your trainer is not going to recommend you to do, let's say, move towards 20 kgs, hai na.
+Deepk: Chalo, ek more relevant example let me give you. If you are starting to do daily walks and you have taken a challenge for 20k steps a day.
+Deepk:  Now, day one, you might, might be able to do. Maybe day two as well you can do.
+Deepk:  Maybe day three as well. But once it hits your day four, day five, day six, you will actually make a difference.
+Deepk:  And the reason for that is because your body is not well equipped for walking this much. That is why the first thing you do is you first actually understands, understand whether walking works for you or not.
+Deepk: And that is why you will try to do some sort of steps. You will equip your body in a way that, let's say, your first milestone is 5k steps, hai na.
+Deepk:  You take away something from 5k and you figure out, oh, walking 5k in a go doesn't work for me. What works for me is if I walk for five times a day for 1k steps each, right?
+Deepk:  Now, that's your learning, and that will, that you use same for going 10k, right? Once you reach 10k, you will understand, and maybe walking is not a problem for you.
+Deepk:  Maybe shoes is a problem for you, right? Then you solve for that problem.
+Deepk:  So every milestone, you will have some sort of objective to achieve. And that objective is going to be usable for the next milestone.
+Deepk:  For example, if you are not, if your legs are not used, uh, used to walking 5k steps, there is no chance you can, you can do 10k every day, right? So it has one objective.
+Deepk:  Similarly, once you are solving a problem statement, you first need to have some sort of objective in problem discovery. Your first objective is to figure out and come to a common consensus of meaning.
+Deepk:  If I ask you, what is a society? You should be, everyone of you should be on the same page.
+Deepk:  So the first activity that you do, it has an objective. The objective itself is coming on the same page.
+Deepk:  A common understanding, right? Similarly, if you are speaking to users, there has to be some objective.
+Deepk:  And number approach के नहीं, उसके नहीं, approच के नहीं, approach you can have your, your own, right? Your job as a builder or as a PM is to first set right objectives.
+Deepk:  It's like same mentality so that we were talking. Have one outcome metric.
+Deepk:  Without having one outcome metric, how would you understand your input metric?
+Anil Vignesh:  Yes, yes. Understood.
+Deepk: Right? Makes sense. Koi question yahan par, and then I'll give you three basic questions.
+Deepk:  You always ask these three questions to yourself. And then this week, figure out your own process.
+Deepk: Makes sense? So first thing is, sabse pehle, please become user-focused.
+Deepk:  You are a PM. You are a builder.
+Deepk:  You are not some salesperson or marketier or a BA or a project manager. No.
+Deepk:  The first duty of a PM is to become user-focused, understand who has this problem badly enough to already be doing something about it. What I mean by that is, figure out the existing effort.
+Deepk:  Effort could be time, it could be money, it could be a workaround, right? And you should be able to gather strongest proof that the pain is real.
+Deepk:  Not what users say. No.
+Deepk:  User is, sorry for using this word, but dumb. They will say anything.
+Deepk:  They don't know what they want. But you will have to understand.
+Deepk: For example, jaise ek chhota sa example deta hoon. Uh, if somebody tells you that, yeah, I'm not comfortable sharing my phone number once I am registering for, uh, or once I'm going to a restaurant, right?
+Deepk:  I feel like they will correct to me, hai na. It's not phone number.
+Deepk:  Will they be able to share their email IDs? No.
+Deepk:  The problem is privacy. You have to go towards underlying problems.
+Deepk:  Not sharing phone number, not sharing bank details, not sharing, there is underlying fear, right? And the fear is that my data can be leaked.
+Deepk:  It can be used against me. Or more fear is towards money, right?
+Deepk:  Or time. Or botheredness.
+Deepk:  That is why privacy concerns come in. And the problem is privacy here.
+Deepk:  So always look for underlying factors. 
+Deepk: Theek hai. Next is, what is that one moment? Okay.
+Deepk:  Achcha. What is that one moment?
+Deepk:  They, you know, they feel the value, and how fast can we take them there?
+Deepk:  What I mean by that is, your product, it should be an outcome. It should not be a list of features, right?
+Deepk:  Your product should be an outcome. When they use it, they should be able to achieve something.
+Deepk:  It should not be features. User will never return, right?
+Deepk:  So always think from, and this is always thought in discovery. That is why you solve for the most frequent issue.
+Deepk:  And the, then the next, then the last one is, why would a user switch from what they are currently doing to your product?
+Deepk:  What I mean by that is, I'm not just talking about an existing product. It's like, if Netflix, do you know who is the, uh, largest competitor to Netflix?
+Deepk:  Can someone tell me?
+Deepk:  TV, mobile TV,
+Anil Vignesh:  Other apps, all our other user activity.
+Deepk:  Makes sense. All user activity. All apps.
+Deepk:  What else? Other TV.
+Deepk:  Cable. Hmm, hmm.
+Speaker 4:  Sports activities.
+Deepk:  Cable or what? What, Sonam?
+Speaker 4:  Sports activities.
+Deepk:  Sports activities, correct. Yes.
+Deepk:  It's basically your sleep.
+Speaker 4:  Yeah.
+Deepk:  It's your sleep. As a PM, you should be able to understand that what is their current habit, which is free and familiar to them, right? And how and why they should come to your product.
+Deepk:  And that is, and all these three things, this is where your first principle sit. 
+Deepk: Theek hai. This is where your second order effect sit. This is where Chesterton's friends sit, right?
+Deepk:  Today I'm going to give you one more, uh, important metric, right? And it's, it's a mental model.
+Deepk:  It's called Eisenhower's matrix. Kisi ne naam suna hai pehle?
+Speaker 4:  Yes.
+Deepk:  Yes. Can, can you explain what's an Eisenhower? Of course, Eisenhower suna hi hoga.
+Deepk:  Devik, can you spell it? I, what is it?
+Speaker 4:  Can you repeat it? I was about to say it.
+Deepk:  It's Eisen.
+Speaker 4:  Eisen.
+Deepk:  I'm not, uh, I'm not sure about the spelling, but I, I think E-I.
+Speaker 4:  E-I-S-E-N.
+Deepk:  E-I-S-E-N. However, H-O-V-O-W-E-R, maybe, right? Matrix.
+Speaker 4:  Matrix.
+Speaker 4:  So it's basically.
+Deepk:  Can anyone explain me?
+Deepk:  Haan, Sonam, yes.
+Speaker 4:  It is around, uh, like, it's a two-dimensional matrix with effort and impact, or you can also put impact and urgency. So what are the things which are impactful and also urgent? You should do it now.
+Speaker 4:  Things which are less impactful and non-urgent, those can be put to a later use, maybe. And yeah, there are two more.
+Deepk:  No, you're right. You're right. You're absolutely right.
+Speaker 4:  Yeah, I partially remember it. So it's like do, delay, or, and something else. Yeah.
+Deepk:  Makes sense. You, you are right. Has one?
+Deepk:  Yes.
+Anil Vignesh:  Is this, is this same like the RICE framework for product management?
+Deepk:  No, no, no. Different type. Different type.
+Anil Vignesh:  Actually.
+Deepk:  RICE is a very shitty framework.
+Deepk:  See, any framework which is not usable across domains, don't use it. Drop it.
+Deepk:  Right. So the whole point of Eisenhower is that there are two things.
+Deepk:  First is important and second is urgent, right? So now imagine a quadrant. 
+Deepk: Theek hai. Sabse pehle, to aise imagine karo, two rows and two columns. Row number one is important, row number two is not important.
+Deepk:  Column number one is urgent, column number two is not urgent. Now, whatever is important and urgent, you have to do it now, and it's a hundred percent human job. 
+Deepk: Theek hai. Which is doing user interviews, theek hai. Observing behaviors, theek hai.
+Deepk:  Uh, picking an actual persona based on it. Prioritizing pain points, right.
+Deepk:  Uh, next could be defining a value moment for the user, right? What should be killed in your product.
+Deepk:  All these things, they are urgent, they are important. As a human, you should do it now.
+Deepk:  There should never be an AI into this, right? Next is important and not urgent, which you can schedule, right?
+Deepk:  Now, the purpose of scheduling is, as a human, you have to protect your time. But it doesn't mean that you should not use AI.
+Deepk:  Always use persistent agents, like Instinct or Hermes, right? Or Dots in ChatGPT nowadays, right?
+Deepk:  You can schedule your work. What I mean by that is, let's say, uh, you can review some AI output against some raw evidence.
+Deepk:  You can't do it right now. You can just schedule it.
+Deepk:  That you can tell your AI that, once I have this whole data in this, just review this. Or just test this.
+Deepk:  Hai na. Just give me a rough reason to switch analysis sense.
+Deepk:  Or could be anything. But you will have to schedule it.
+Deepk:  And yahan par AI will execute for you. You will review.
+Deepk:  Please write it down. Third is, which can be not important but it is urgent.
+Deepk:  What do you do? When there is something which is urgent but not important, what do you do?
+Speaker 4:  Delegate.
+Deepk:  Absolutely. You delegate your work. And you delegate your work to AI here, right?
+Deepk:  Which is, uh, let's say transcript. Let's say clustering from transcript.
+Deepk:  Let's say interview guides. Hai na.
+Deepk:  Let's say doing secondary research. Competitor scans.
+Deepk:  Hai na. Everything.
+Deepk:  It, it is even prototype. Your copy, of course, copy should be, let me remove this from here, copy is very important, right?
+Deepk:  But some edge cases, some test scripts, right? Some test cases that your product will test your, let's say, one model will test on your product.
+Deepk:  Every of this thing is urgent, but it is not important for you as a human. So you will always delegate. 
+Deepk: Theek hai. And the next and the last one is, which is not important and not urgent. What do you do with this?
+Speaker 4:  Not urgent, not important.
+Deepk:  Yes. What do you do? Again, again.
+Speaker 4:  Neglect.
+Deepk:  Kya, kya bola?
+Speaker 4:  Neglect.
+Deepk:  Neglect. Yes. Absolutely.
+Deepk:  Yes. You delete it, right?
+Deepk:  You neglect it, right? Now, what is the part of this?
+Deepk:  Very simple. Doing, thinking on extra features.
+Deepk:  Thinking on extra solutions. Thinking on extra personas.
+Deepk:  Doing full segmentation in MVPs. You don't need it.
+Deepk:  Doing scoring everything, which is like eight-dimensional scoring. Not needed.
+Deepk:  Visually polishing, adding extra features. Not needed.
+Deepk:  Always delete this thing, right? Yes, Sohan.
+Deepk:  Yes.
+Anil Vignesh:  So I was reading through a concept called product sustainance. And what it said is, when specifically in B2B space, uh, let's say, uh, if your product needs to, to have a, needs to have a sustainable growth over the years, you should have features which are not currently used by anybody, but it could bring a future potential market.
+Deepk:  Correct. Correct.
+Anil Vignesh:  And those are not important and not urgent. So in that case, what could be the, uh, scope?
+Deepk:  Delete it. You don't need it right now. See, there are features, for example, there are, there is VUI, voice user interface, which is not important, not urgent right now for labs.
+Deepk:  Hence they are not pushing for it. But it can bring an, it's kind of future.
+Deepk:  Your GUI, graphical user interface, it will die very, very soon, right? But it's not important.
+Deepk:  It's not urgent. Because what would you do if you are early?
+Deepk:  Nothing will happen, right? That is why you save it for later.
+Deepk: Hence, delete ka matlab hai, I think neglect is a right word. You don't do it right now.
+Anil Vignesh:  Basically, it's a backlog for us.
+Deepk: Kind of. But it's not even scheduled. Dekho, backlog is scheduling.
+Deepk: Theek hai. It's more like, you don't touch it unless and until it becomes super important for your business.
+Deepk: Theek hai. Makes sense?
+Speaker 4:  Yes.
+Deepk:  Now, now do one thing. Based on your, uh, whole list of step-by-step of what we have done in the last two weeks, since you are going to figure out a new workflow this time, right? What are the processes you think you can do using AI?
+Deepk:  Give me a moment, I will come.
+Anil Vignesh:  What's up, what's up? What's happening? How was the fragrance, Sonam?
+Speaker 4:  Not my fragrance.
+Anil Vignesh:  Oh, my colleague.
+Speaker 4:  It was a, it was a colleague. Actually, we had to do it last week, but, uh, we all were occupied. So yeah, we did it yesterday.
+Speaker 4:  It was good, but I left early.
+Speaker 4:  I wish it was my fragrance.
+Anil Vignesh:  Yeah, I wish you would do it too once.
+Speaker 4:  Hopefully.
+Anil Vignesh:  Can also say something.
+Speaker 4:  Yeah, I was saying, I can now speak and hear properly. This is what one week of rethink systems has done to me. Many more to come.
+sohan naik:  It is good. Actually, Himanshi, last week I met a friend who had come from Canada. And he's just talking.
+sohan naik:  He's asking me to come over, but let's see. He's in Montreal.
+Speaker 4:  Montreal is close, by like five-hour drive from here. Please come.
+Anil Vignesh:  Yeah.
+Speaker 4:  And, uh, it is really, uh, yeah, it is a touristy place for, uh, Christmas, winters. It's really nice. I haven't been there yet.
+Speaker 4:  I'm planning this year. Let's see.
+Anil Vignesh:  Oh, nice. Send us photos.
+Speaker 4:  For sure. If I go, I'll definitely. But this time it's crazy.
+Speaker 4:  I mean, it's 7th of December and it didn't snow yet. And people are going crazy.
+Speaker 4:  Probably El Niño effect, so whatever.
+Anil Vignesh:  Yeah, I mean.
+Speaker 4:  How's it in Mumbai, Soham? You're in Mumbai right now, right?
+Anil Vignesh:  Yeah, yeah.
+Speaker 4:  Let's see how Mumbai and the city is going to go.
+Anil Vignesh:  Weather-wise, you're asking me?
+Speaker 4:  Yeah, yeah.
+sohan naik:  I feel it's hot only. I mean, I don't know, maybe 25, whatever. But it's hot only.
+Speaker 4:  Is it different compared to two years?
+Anil Vignesh:  Uh, no. Mumbai was never cold.
+Speaker 4:  Mm-hmm.
+sohan naik:  I mean, but I really like, uh, Pune, Bangalore, and Ahmedabad this time. Even Hyderabad. It's really good.
+sohan naik:  Pune too, I think it's better now, right, Sonam?
+Speaker 4:  No, man. I do feel it's so hot. It's really hot.
+Speaker 4:  Like, at night I feel like I should just switch on the AC. Wow.
+Deepk:  Here it's 18, Bangalore right now.
+Anil Vignesh:  Bangalore is crazy. I mean, it's so cold. I don't know.
+Anil Vignesh:  I don't know in 18 degrees how you have a view here.
+Deepk:  What? 18 degrees?
+Anil Vignesh:  I was telling Anil, in 18 degrees how is he having beer? You should bring the king out.
+Deepk:  Yeah.
+Anil Vignesh:  The king is the old fella.
+Speaker 4:  Old monk?
+Anil Vignesh:  Yeah.
+Deepk:  Yes. But I was recently reading somewhere, old monk, uh, the.
+Anil Vignesh:  Not really.
+Deepk:  Yeah.
+Anil Vignesh:  Yeah.
+Deepk:  It's flavored spirit.
+Anil Vignesh:  Flavored.
+Deepk:  Who cares?
+Anil Vignesh:  It's, it's not, uh, it's not a rum. It's, uh, it's like some.
+Deepk:  Some flavored spirit, basically.
+Anil Vignesh:  Spirit, yeah. But don't agree with old monk here.
+Deepk:  I don't think anyone cares.
+Anil Vignesh:  Dude, if we have actual rum, then our stomach might get upset. But not with old monk.
+Deepk:  So I don't know. So you, Vikasz, have you had the mango beer from here?
+Anil Vignesh:  Mango beer? Yeah. This is nice beer.
+Anil Vignesh:  Broken wounds. Awesome.
+Anil Vignesh:  Yeah, you don't feel like it's beer. You just, let's say, mango juice.
+Anil Vignesh:  You drink it after three if you're like tipsy, you know.
+Deepk:  That's the one in, uh, Jayanagar, no? Koramangala.
+Anil Vignesh:  Koramangala.
+Deepk:  Ah, okay, okay.
+Anil Vignesh:  It's too much so I don't. Broken bones. So my, I used to live nearby that last year.
+Anil Vignesh:  So that, it was used to be our sort of like a weekly or monthly afternoon parade. We'll go there, we'll have like three, four beers, walk back home, sleep.
+Anil Vignesh:  Nice. It's always fun.
+Anil Vignesh:  Today I went to this place called IBC, Independence Brewery.
+Speaker 4:  Yeah.
+sohan naik:  So we had this, uh, mango cider. But I didn't like it. Hefe is something I like.
+sohan naik:  So it's good.
+Speaker 4:  IBC also has this mango beer only.
+sohan naik:  So they have, they, they have, they had apple cider earlier, but now it's just the mango, mango cider. And they change their menu a lot. I mean, like every month the menu gets changed.
+sohan naik:  I don't know for what reason.
+sohan naik:  So on the group, uh, Unnathi had done a poll, right? With that poll, I'm assuming that.
+Deepk:  That might be a meetup, I guess.
+Anil Vignesh:  Yeah, yeah. I think there is a plan for meetup.
+Speaker 4:  By default, everything will happen in Bangalore only, na? Like 90% people are there, including the mentors and, like, the cohort.
+Anil Vignesh:  Hope they don't do it in HSR or Koramangala, then better I go to Kerala. Faster I will be.
+Speaker 4:  Pune to, I think, total seven people are there.
+Deepk:  Even if they do, they should be.
+Anil Vignesh:  They are in all.
+Aprameya Jamadagni:  Usually, yeah, I mean, uh, either Atharv or Unnathi, they travel to other cities and, uh, they, uh, call the people from that city. That happens. It's not just Bangalore.
+Aprameya Jamadagni:  So Pune, Delhi.
+Anil Vignesh:  But ages.
+Deepk:  Ha.
+Anil Vignesh:  So still I'll have to go to Pune only, right?
+Deepk:  Ha, ha. True.
+Anil Vignesh:  I don't think Atharv or Unnathi will come here for me.
+Deepk:  Mumbai may, apart from you, I don't think there's anyone else.
+Anil Vignesh:  But is it usual, like, from Bombay, nobody is there? Like, in all the cohorts or?
+Deepk:  I, I have not seen anyone from Bombay. Or maybe, um. No, no, there are.
+Deepk:  There are, I think, almost 40, 50 people.
+Anil Vignesh:  Damn.
+Deepk:  Oh. Okay. So major cities are what?
+Deepk:  Like, first is Bangalore, then there is, uh, uh, Delhi, then there is Pune, then there is Bombay, then there is Hyderabad, and then smaller cities. Of course, Ahmedabad and all.
+Deepk:  But then you go towards smaller cities, I would say.
+Anil Vignesh:  Hmm.
+Deepk:  But yes, Bombay said there are a lot of people, yar. It's like Arbaaz was from Bombay, na, Ajay? Oh, yeah, no.
+Deepk:  Correct. Arbaaz was from Bombay.
+Deepk:  Uh, Prateek is in Bombay. A lot of people.
+Deepk:  Abhishek, he was in Bombay. Rathore?
+Deepk:  Yeah, Rathore was in Bombay. Oh, okay, okay.
+Deepk:  He moved to Dubai now. Mm-hmm.
+Deepk:  Correct. Right.
+Anil Vignesh:  It's cool.
+Deepk:  Correct.
+Anil Vignesh:  It's happening in Bangalore, I think.
+Deepk:  Hmm?
+sohan naik:  Hmm? Well, I was saying I've spoken to Prateek, but sorry, but you're saying something. Yeah, yeah.
+Deepk:  Oh, you've spoken to Prateek Mehta? Got it. He's there in Bombay only.
+Deepk:  Yeah. Yeah, so Amara jo meetup, it's happening in Bangalore only.
+Anil Vignesh:  Hmm. So when is it happening?
+Deepk:  Yeah, dates are not decided yet. Uh, we have few things going on, right? Few launches are there.
+Deepk: So uske around we are deciding, but most probably next week. Next to next week, at max.
+Deepk: But most. Kya baat kar raha hai?
+Deepk: Haan, haan, yes. Itni jaldi?
+Deepk: Haan, are, absolutely. Hmm.
+Deepk:  Okay, okay. Right.
+Deepk:  So, uh, but most probably, uh, meetups are also going to happen in different cities as well.
+Anil Vignesh:  Hmm. So I think it will be difficult for us. I mean, for Mumbai Pune folks.
+Deepk: Haan, so Bombay Pune me shayad hoga. And recently, one, one of the events happened, na, Bombay me to. Pune also happened few months back.
+Anil Vignesh: Achha, not this month.
+Deepk: Haan.
+Anil Vignesh:  This month?
+Deepk:  Just last month it happened.
+Anil Vignesh:  Sure.
+Deepk:  But you will find.
+Anil Vignesh:  It's not bad.
+Deepk:  Ha, you will find a lot of people. So this is basically this cohort, but we keep on doing with external cohorts. Not external, which is like alum cohort, basically.
+Deepk:  Uh, so they organize by themselves in different cities. Like, once it happened in Pune, once it, very recently it happened in Delhi as well.
+Deepk:  I think there were 40, 50 people just in Delhi, right? So they organized by themselves and we got some funds and they run it their own ways, right?
+Deepk: So wo bhi hoga.
+Anil Vignesh:  Are there, like, are there like city-wise groups also of?
+Deepk:  Yeah, yeah, yeah. City-wise, country-wise, then different state-wise, uh, in different countries. That is also there.
+Anil Vignesh:  Okay.
+Deepk:  Ha, so basically you become a part of it once you complete your cohort with, I think, 90% plus credits, right? And then you become a part of all these groups.
+Anil Vignesh:  It's quite impressive.
+Deepk: Yeah. So, and ek aur cheez hui, na, abhi to recently we did our meetups in London, then it happened in Amsterdam. Nahi, sabse pehle hua tha isme, uh, Munich me, then Amsterdam, and then London, right?
+Deepk: And abhi usse pehle we were thinking that we will go to, uh, Seol. But wo nahi hua.
+Deepk: To abhi planning.
+Anil Vignesh:  That's a, that's a great place, yar. I also want to go there.
+Deepk:  Yeah, Seol is very nice. Shravan, Shravan was there, na? Shravan was there for his bachelor's.
+Anil Vignesh:  Oh, is it?
+Deepk:  Yeah, he was doing some internship with, uh, some, uh, some university in Seol. So he lived there for few, few months. So he has, he has traveled Seol at least twice or thrice.
+Deepk:  Seol or South, South Korea, basically.
+Anil Vignesh:  Yeah, yeah. Any, anybody has gone, been to Japan from our cohort? Like.
+Deepk: nahi, yaar. Bahut mazaa aaya, lekin gaya nahi hoon. Yeah, it's in the plan, I think.
+Deepk:  For two years, Entech group. Nobody has gone there yet.
+Deepk: Same, yaar. Japan toh main bhi bahut times soch raha hoon.
+Deepk: But mostly is cohort ke baad, yaar. Kahi toh plan kar rahe hain.
+Deepk:  But let's see.
+Anil Vignesh:  But Japan has become quite expensive, yar, in the last two, three years. I don't know why.
+Deepk:  It's, it's crazy expensive.
+Anil Vignesh:  Too expensive.
+Deepk: Yeah, yeah. Mere ko lagta hai it is as expensive as Singapore only. Matlab.
+Deepk:  More than Singapore. More than Singapore, I think.
+Anil Vignesh:  No, no, more than Singapore.
+Deepk:  Double than Singapore. No, bro, Singapore is too expensive. Singapore is the costliest city in the world.
+Deepk:  Ha, it's costliest in the world.
+Anil Vignesh:  But, but no, no, I'm not talking about. Sorry, yeah, sorry.
+Speaker 4:  Oh, boy. Say it.
+sohan naik: Main bol raha tha ki for as a tourist, if you have to go to Japan, it's expensive. But Singapore at least you can survive for four days.
+Deepk:  Hmm, hmm.
+Anil Vignesh:  That's what I feel.
+Deepk:  Yeah, yeah.
+Aprameya Jamadagni: Fair, fair. And wahan pe dekhne ko bhi zyada jagah hai, na, Japan mein. Toh the cost will increase anyway.
+Anil Vignesh: Main island kara, lots of islands are we need to fly to Singapore. There's one city right, and they have N2 and metro. So once you reach there, I think the main cost is accommodation.
+Anil Vignesh:  Everything else is managed.
+Deepk:  The food is very expensive. No, no, we don't go to restaurants in Singapore. You go to Hawker Streets.
+Deepk:  Very cheap. It's very healthy.
+Deepk:  Hygienic also. Yeah, with my family, I can't go to Hawker.
+Deepk:  Family, no. Yeah.
+Deepk:  So can't, can't risk that. But.
+Deepk:  Yeah, Singapore, I think I never went to even to a restaurant. That's fine dining in the South.
+Deepk:  You can't risk it.
+Anil Vignesh:  Why?
+Deepk:  Also, I just compared, uh, Tokyo with Taiwan, which is Taipei, which is the capital of Taiwan, right? So it's very close. It's not that expensive, yar.
+Deepk: Tu Taipei gaya tha, na, last time? Main, uh, we traveled the whole, uh, the whole of Taiwan.
+Deepk: Every city. Kahan-kahan, matlab poora?
+Deepk: Poora Taiwan. So it was a whole coastal region, which is Taipei, Tai Tung, Tai Chung, then Alishan, then we went to, uh, some city with the name of K, I forgot this name, right?
+Deepk:  Then one more city. And Huawei, Huawei, not Huawei, Hualin, Hualin.
+Deepk:  We went to Hualin, right? So then again to Taipei.
+Deepk:  And when we were in Taipei, uh, Jensen was spotted there. So there was this Meander group, which, which was a very nice hostel there, right?
+Deepk:  We were living. And it's a, it's, it's a damn cool hostel, right?
+Deepk: And so hostel mein kya hota hai, shaam ke time everybody sits, uh, in the ground floor. And you are just speaking to lots of, lots of pirangis there.
+Deepk:  And somebody started shouting, "Oh. Spotted Jensen here eating and this and that."
+Deepk:  And they was, they started sharing his pictures in the group, right? So and that was on the last day of the Taiwan trip.
+Deepk:  Ha, Vikasz, yes.
+Anil Vignesh:  You got to speak with Jensen.
+Deepk: Are nahi. He was just traveling, I think, to Taiwan. Taiwan has TSMC, right?
+Anil Vignesh:  Ha.
+Deepk: TSMC is like the, you know, largest supplier to Nvidia, hai na? So and it's, it's very close to Taipei, right? So and Tai the mark, the core market of Taipei, uh, I think it's called Taipei Night Market only, right?
+Deepk:  It is the most popular market in, in the whole of Taiwan, right? And he was basically having some chicken and some beer there, right?
+Deepk:  That's where he was spotted.
+Anil Vignesh:  Nice.
+Deepk:  Right, right. It's a, it's a very nice country. And I was just checking that how expensive was this as compared to Japan.
+Deepk:  So it says it's only, there's only difference of 10%. You only pay extra 10% in Japan.
+Deepk:  Right, so more like what, I think, 2 lakh rupees for a week.
+Deepk: Easily, yeah. Ha, kitna hi lagega?
+Deepk: Taiwan mein what did we pay? We were there for 10 days.
+Deepk: And we spent like almost 3.5 lakh rupees per person, right? So utna hi lagega, I think, Japan mein bhi.
+Deepk:  Maybe, maybe 4 lakh, 4.5 lakhs, 1 lakh up, but yes. Hmm.
+Deepk:  That is their rent.
+Deepk:  But I would want to go to Japan, yar. Since, since you have plotted this seed in my mind, it's going to keep on running for a while now.
+Deepk: Chalo, execute karte hain uspe. Agla show.
+Deepk: Haan, haan, I am, I am, bhai, I am totally in for it. Mera toh mann hai either, either some European country or.
+Anil Vignesh:  Let's go.
+Deepk: Haan, bro, let's go. Main toh chahta hi hoon jaana, yaar. I'm very much bored of Bangalore now.
+Deepk: Pehle retreat pe chalte hain kahin. Uske baad hum.
+Deepk: Yaar, retreat toh yaar, this time we are planning it a little, uh, without, you know, disclosing anything. A little big, I would say, right?
+Deepk:  If everything works on operationally. Because of course, retreat has its own cost on that side.
+Deepk: Uh, lekin usko because you are so many people, right? So you will have to bring it down.
+Deepk:  Then there is rethink fund. And we pay 50% from rethink fund, right?
+Deepk: So woh bhi you will have to make sure. Because a lot of money from rethink fund is used for, uh, funding startups of the students themselves, right?
+Deepk: That is used there, hai na? So we don't want to, you know, just use a lot of money just for going on retreat.
+Deepk: So but thik hai, some plannings are going on as of now. You can, you can, uh, you know, assume that.
+Deepk: So kuch toh ho raha hai.
+Anil Vignesh:  So it's, it's the way you're saying, I think it's outside India.
+Deepk:  Ha, could be. You never know. I'm not saying anything.
+Deepk:  I'm just saying could.
+Speaker 4:  In the, in one of the calls, you told one probable spot for it.
+Deepk:  Sri Lanka or something, right? Probable spot, I would say. Sri Lanka is what?
+Deepk:  It's south of India only.
+Anil Vignesh:  More cleaner, apparently.
+Deepk:  Yeah, more cleaner. But yeah, it's south of India only. But you never know.
+Deepk:  See, because if you're going internationals, uh, it becomes a little expensive. Because you have a whole group now, right?
+Deepk:  And, uh, even if you use some funds from rethink fund, then also affordability is still a little big of an issue, right? So we will have to cater that.
+Deepk: But dekhte hain, chalo, we don't know. It's still planning.
+Deepk: But yes, mazedaar toh hoti hai retreat, yaar.
+Deepk: Hmm, chalo thik hai, ek kaam karte hain. Let's, let's come back to this, right?
+Deepk:  Let's just close it ASAP. And then, you know, you can decide your own way of doing stuff this week.
+Deepk:  This week we are just going to evaluate you on this. 
+Deepk: Thik hai? Toh thik hai, dekho, pehla thing is you're framing the problem. Which, which includes everything like what problem is we're solving, why are we solving this, right?
+Deepk:  Dissecting the problems, uh, dissecting every word, coming on the common page, right? Now, where can you use AI here?
+Anil Vignesh:  For the definitions, for the meanings?
+Deepk:  Hmm, I would say there you will have to use AI plus your own comprehension. Yeah, like first we try to, uh, you know, kinda have our own meanings, like our basic understanding, and then find a discrete definition for each and everything. Yeah, but I would suggest you one thing, like it happened in the first, uh, first case study as well.
+Deepk:  You were searching for some meanings and it was giving you some dictionary meanings, right? So AI will make this mistake.
+Deepk:  And that is why your job becomes to comprehensively understand what it is giving you and asking it right questions, right? That is first thing.
+Deepk:  What is the second thing? Where, where will you use AI for?
+Speaker 4:  Combine our understanding.
+Deepk: Makes sense. Theek hai, for a common level understanding, if you combine it, what is next? It's, it's, it's a very important step in framing the problem.
+Deepk:  Assumptions. AI, AI can test your assumptions. 
+Deepk: Theek hai? This is the most important place where you should be using AI for it. AI is good at it.
+Deepk: Theek hai? Makes sense? Chalo, theek hai.
+Deepk:  Now, next step we come to usually, uh, your ecosystem mapping, and then we drill down to opportunity space and all, right? What is the core agenda?
+Deepk: Agenda ko hata do abhi ke liye. Uh, what is, where will you use AI here at?
+Speaker 4:  Secondary research.
+Deepk: Correct, secondary research then. And I think ecosystem mapping mein brainstorm ke liye we can use it. Correct, brainstorm ke liye you can also use it.
+Deepk: Theek hai? Running wise.
+Deepk:  Remember in ecosystem mapping, once you are understanding that, you know, uh, what is ecosystem mapping? Basically you are talking, speaking to a lot of people, random people, right?
+Deepk: Your persona is not specific here, hai na? That is what you are doing, right?
+Deepk:  So you will have your transcripts, you will have your interviews, right? You can run your transcripts, you can ask AI to semantically find what are the common patterns, right?
+Deepk:  What are the deeper reading between the lines, right? How do you do it?
+Deepk:  You ask it
+Sonam Khandelwal:  to run five bias. That is where you will find it, right? You will also ask AI to flag some biases, some contradictions that it can see, right?
+Sonam Khandelwal: And then what you do, you cluster your insights. And that is how you find ki wahi example, ki if you feel like that you have spoken to users and they are saying that they will not give your number to the restaurants, right?
+Sonam Khandelwal:  The problem itself is not number. It is privacy.
+Sonam Khandelwal:  And that is how you arrive at privacy. The more you do, I would suggest, do it with AI, right?
+Sonam Khandelwal:  That is where when you see something, you kind, your brain kind of comprehends it without even using AI. But yes, you can use AI here. 
+Sonam Khandelwal: Theek hai? What is next?
+Sonam Khandelwal:  What is the next step?
+Anil Vignesh:  Uh.
+Speaker 4:  They have done triangulating data, primary and secondary research data.
+Deepk:  Correct. You have done it. Now, what do you do?
+Anil Vignesh:  Uh, for the time, maybe we can.
+Deepk:  Opportunity space.
+Anil Vignesh:  Opportunity space.
+Sonam Khandelwal:  You, you look for opportunity space. And yes, you do TAM, SAM, SOM. It's all a part of your secondary research.
+Sonam Khandelwal:  Use AI here. But use AI very smartly.
+Sonam Khandelwal:  What I mean by that is, look for different, differ
+Deepk: ent, uh, let's say, research houses, some, uh, media houses, some, let's say, labs, which will give you data. Go to Reddit, go to product reviews, go to a lot of places, right? Extract data using AI.
+Deepk:  And then feed that data to, let's say, Claude or something, right? And then find clusters. 
+Deepk: Theek hai? Makes sense? And once you are deeper into opportunity space, right, try to generate structured value propositions.
+Deepk:  For example, what we did in the first case study. We found the dimensions first, right?
+Deepk:  We first found the dimensions. That what I like, dimensions was, uh, in individual houses versus society houses.
+Deepk: First is trust. Second is governance, hai na?
+Deepk: All those stuff. Those were dimensions, hai na?
+Deepk:  Use AI for this. AI is good at it, right?
+Deepk:  Then what is next? Once, let's say you have prioritized it, right?
+Deepk: Uh, let's say you have one problem, one persona, and you are looking for a solution right now. But usse pehle bhi kuch karte ho.
+Speaker 4:  Hypothesis building.
+Deepk:  Yes, absolutely. Hypothesis building, which is scope. You define the scope, right?
+Deepk:  And this is where AI can help you. It can actually help you with all the data that you have to create scope.
+Deepk:  But it is contingent on the fact that you are speaking to more and more users. This week we are actually going to do agentic discovery and agentic building.
+Deepk:  But remember, it will definitely save your time. But if you don't have, let's say, uh, 40, 50 user interviews at least, right, it will not work.
+Deepk: It will lead you to some sort of bias, right? Haan, Anil, yes.
+Anil Vignesh:  So Deepak, uh, so during our last week thing, uh, the restaurant thing, right, I talked with one of my friends as part of the interview, right? So she is actually doing a PhD in this, uh, economics, right? So something she told me is that this is the primary is that we can do qualitative and quantitative, right?
+Anil Vignesh:  So if it's qualitative, what you can do is maybe you can so qualitative means you go in Tharaveli, go to, like, directly speak with, let's say, 8, 10 people, right? And then you do quantitative where maybe you do a Google form or something.
+Anil Vignesh:  And using those two, then you can so it's like a multiplier. So you have quantitative means you get, let's say, 20, 50 people, and then you take the 8, and then you multiply that, and that is a good form to do the primary rather than, like, like.
+Deepk:  It works. Bro, it, it works, but it works for research. It doesn't work for building.
+Deepk:  Because research is basically institution funded.
+Anil Vignesh:  Okay.
+Deepk:  Right? Building is basically either you are funding it or your company is funding it. So there are chances of getting fired.
+Anil Vignesh: But Deepak, the problem is, like, how do you talk to that kind of people in these, let's say, we only have like 5, 6 days, right? What, I mean, you want us to, like, talk to them, but not like these forms, na? So.
+Deepk: dekho, forms mein the only problem is that once, for example, I'll give you one example that you can relate to. Do you remember the, before starting the cohort, you got a form, right? You got a Google form to fill, hai na?
+Deepk: aur chalo, very recently I gave you one link to do some test, and you, you put some sort of descriptive answer to that.
+Anil Vignesh:  Yeah, yeah.
+Deepk:  If you read that answer, 90% of it is not useful.
+Anil Vignesh:  Okay.
+Deepk: That is the problem with forms. And that is where human-to-human understanding, right, it is, it becomes extremely important for building, right? And yahi reason hai ki dekho, you will see a lot of other groups, they are spreading forms.
+Deepk:  But as if you want to try it, you can try, right? But my experience says that humans, once it comes to descriptive or MCQ, right, they start putting their brain.
+Deepk:  Once they are putting their brain, it means some bias is introduced, right? And this is also a fact that human will always try to give nurtured answers when it is in written format.
+Deepk:  Once they are speaking to you, you have ways to get things out. But in the return, usually people don't do it.
+Deepk:  And that is why it leads to wrong side of discovery, right? If you want to try this time, I would say try it.
+Deepk:  It's fine.
+Anil Vignesh:  Okay.
+Deepk: Right? To thik hai, you know what to use here. Now, what is next?
+Deepk:  Now you prioritized for the one sort of pain point, one smaller opportunity area, one specific persona. Then what?
+Deepk: dekho, do cheezein hain. Remember this.
+Deepk:  You are doubling down on two things. First is you are going wide in personas. 
+Deepk: thik hai? You are finding opportunity areas. Then you are finding sub-opportunity areas.
+Deepk: Then you are again looking for specific personas. Jaisa humne is bari case study mein we did, right?
+Deepk: We looked for multiple personas, hai na? We looked for one opportunity area which is decision making.
+Deepk:  Then we looked for smaller opportunity area which is group level decision making. And then we figured out, okay, for group level, there is a group which is guests.
+Deepk: There is a restaurant, and restaurant has three different personas, which is waiters, which is kitchen, and which is guests, right? And that is where we chose only one, hai na?
+Deepk:  Now that one persona will have multiple pain points, right? That also comes from your primary research.
+Deepk:  And that is where once you have finalized your persona, you again do a user interview. And that is why the whole week is actually enough.
+Deepk:  Do you, do you get my point? Your first level of user interviews are very high level.
+Deepk: It's like you are speaking to one or two people, everybody, right? So cumulatively, collectively, we spoke to at least, let's say, 20 people as a group, hai na?
+Deepk:  Once you finalized your persona, then you go ahead and you speak to at least four, five people, at least per person. That is how you will have a concrete pain point understanding, right?
+Deepk:  Once you understand the pain point, then you look for one specific prioritized pain point, and then end-to-end solution. End-to-end solution means one journey.
+Deepk:  Just only one journey. For example, when Shravan asked you, that is a good way that you are taking data from Swiggy and Zomato, right?
+Deepk:  But once you are taking to their, to your product, there were multiple things happening, right? If it were just one journey, you would have focused on how do you take data, what's in it for them, what's in it for the user, why would a user do this, why would Swiggy give you data, why would Zomato give you data, why would restaurant do this for you, right?
+Deepk:  How do somebody comes to your product, how do they click on the first feature, right? What is the next step of their journey?
+Deepk:  What is the next step of that journey, right? That is how you create the whole journey.
+Deepk:  You plan incentives on every part of the journey, right? That is how solutions are built. 
+Deepk: thik hai? And solution ke liye you can, what can you do? You can delegate it to AI.
+Deepk:  But considering your first few steps, which is discovery and PRD, remember, AI needs a very clear instruction design. It is called PRD, Product Requirement Document.
+Deepk:  And instruction design are same thing. It's just that you give it to AI, you call it instruction design, right?
+Deepk:  It's just one pager, one pager of solution of what you want, not problem, solution. And then you use multiple skills, like Grillme, Specme, right?
+Deepk:  Wayfinder, all these skills which Shravan has spoke about. 
+Deepk: thik hai? You, you have a specific clarity right now? Chalo, awesome.
+Deepk: ab mujhe ye batao, who is going to be the builder of the week?
+Deepk:  Awesome. Sona is the first builder of the week.
+Deepk: taaliyan. Taaliyan ho jayein.
+Deepk: taaliyan, taaliyan, taaliyan. Bahut badhiya.
+Deepk:  Who is the second builder of the week?
+Deepk: Are, do you want me to pick you, pick you folks or what?
+Deepk: Very nice. Chalo, Anil is the second builder of the week.
+Deepk: Theek hai? Awesome. Anil, pehle hi aa jaate yaar.
+Deepk:  Why did you, why did you waited for me to call you?
+Anil Vignesh:  Me?
+Deepk:  Yeah.
+Anil Vignesh:  No, I want a break from presentation. Last time was.
+Deepk: Theek hai. Don't worry. You can, you can swap your roles, right?
+Deepk: Dekho, it's up to you. You know the roles and responsibilities of a builder.
+Deepk: You know that, right? Sabko pata hai what, what are the roles and responsibilities of a builder?
+Deepk: Theek hai? Awesome. Ab aapko pata hai what do you have to achieve?
+Deepk: Yes or no? Are, yes or no?
+Speaker 4:  Yes, yes, yes.
+Deepk: This? Theek hai? Because dekho, my agent will not track that you are nodding your faces, right?
+Deepk: I can see that, but it, it can't track it, right? Toh theek hai.
+Deepk: Makes sense. Abhi whatever you want to do, do it your way.
+Deepk: If you feel like that I or AJ should be a part of it, if you feel like, then only we are going to give you directions. We will not give you haan, yeh hai.
+Deepk:  If we feel like that, we should intervene. And intervention comes on only two-three places.
+Deepk:  First is some sort of behavioral issue. Second is some sort of engagement issue.
+Deepk:  And it's, it's, it's a responsibility of both the builders to make sure that everybody is kind of participating and you bring the best output, right? Third is some sort of discovery issue or solution issue.
+Deepk: If we feel like that, that you can do more, hai na? We'll pitch in and we'll ask you to do it again.
+Deepk:  We are like the critics now. 
+Deepk: Theek hai? Sorted?
+Anil Vignesh:  Yep.
+Deepk: Chalo, badhiya. Over to you. Do whatever the hell you want to do.
+Deepk: haan, Sona? Yes.
+Speaker 4:  Uh, Deepak, two questions. One is that right now this case study is very focused on the creator economy.
+Deepk:  Correct.
+Speaker 4:  So unlike the last two case studies, like, we could use out to, or we could reach out to any user because there were multiple people.
+Deepk:  Yeah.
+Speaker 4:  So like, how do we go about doing our primary research because access to such people would be restricted and limited?
+Deepk:  That is true, and that's, that is why it is hard.
+Speaker 4:  Okay.
+Deepk:  That, that is why it is hard. And that is why you might have to look for some secondary data more, but try and reach out to creators. Try and reach out to people on LinkedIn.
+Deepk:  Uh, try and interview people, you know, who have some sort of brand, right? People will not say no.
+Deepk: dekho, people like, you know, if you interview somebody and you make them feel important, they like to do these stuff, right? And that is why it's creator economy, and that is the thing you have to be more creative this time.
+Speaker 4:  So are you and Shravan counted in the creator?
+Deepk: I don't know. I, I'm not sure if Shravan is going to be up for this. But thik hai?
+Deepk:  If you want, you can ask me some questions.
+Speaker 4:  Sure. Okay.
+Deepk: Yes. Awesome. haan, Vikas?
+Deepk:  Yes.
+Anil Vignesh:  So, uh, in this whole case study, there are, there is not just creator, right? There is also.
+Deepk:  Different personas.
+Vikas B:  So, yeah. So even, uh, can we take all such brands also, like, who are working with these guys? Their user interviews also can be considered?
+Deepk:  Absolutely. Absolutely. The whole, the whole, how do I say this?
+Deepk: Uh, chalo, ecosystem. The whole ecosystem is open to you.
+Deepk:  There are creators, there are consumers, there are brands, right? There are platforms.
+Deepk:  There are, let's say, providers, right? There are products which help creators to create their content.
+Deepk:  There are a lot of, you know, players in this ecosystem. Even, but I would say, first, speak to as many as you can, right?
+Speaker 4:  Okay.
+Deepk: Okay. thik hai?
+Anil Vignesh:  Thank you.
+Deepk:  Awesome. Any, any more questions? No?
+Anil Vignesh:  No.
+Deepk: chalo. Chill hai, chill hai. Over to you, builders and people.
+Deepk:  See you. Bye-bye.
+Deepk:  Take care. Adios.
+Speaker 4:  Bye.
+Deepk: oh, chachu.
+Speaker 4:  Bye-bye.
+Anil Vignesh:  Good night.
+Deepk: taata, bye-bye.
+Anil Vignesh:  Good night. Bye-bye. Take care.
+Deepk:  Okay.
+Anil Vignesh:  Bye-bye.
+Speaker 4:  Okay, what do we do now?
+Anil Vignesh:  First, first, two questions for everybody. Do we have any famous friends on Instagrams? Who has?
+Speaker 4:  Famous?
+Anil Vignesh:  Famous people, like contacts on Insta or LinkedIn or.
+Speaker 4:  Right.
+Anil Vignesh:  LinkedIn to nobody. Insta, Insta, YouTube.
+Speaker 4:  I haven't opened Insta for last three weeks. I'll have to open and see.
+Anil Vignesh:  Yeah.
+Speaker 4:  Do I still have people over there? I don't know. I knew.
+Speaker 4:  Okay. Yeah, AJ, that's it.
+Anil Vignesh:  Bye-bye. Good night.
+Speaker 4:  Bye-bye.
+Anil Vignesh:  See you. Bye-bye.
+Deepk:  See you. See you. Bye-bye.
+Anil Vignesh:  See you.
+Speaker 4:  I think maybe not really famous creators or as such, but there are a lot of struggling wannabe content creators in everyone's city.
+Anil Vignesh:  Even I have. I can maybe speak to those guys.
+Speaker 4:  Not many people are there.
+Anil Vignesh:  But not an immediate contact, kind of.
+Speaker 4:  And I think.
+Anil Vignesh:  And then I'll have to go to local one.
+Speaker 4:  I think influencers would be like.
+Anil Vignesh:  Yeah.
+Speaker 4:  They might probably respond.
+Anil Vignesh:  I know one.
+Speaker 4:  I mean, if, I don't know, will they respond? I said if, I mean, we don't have such contacts with them, right?
+Anil Vignesh:  You have to try. So, so guys, I think, uh, influence is one thing, but I mean, the buyers are on the other side, right? People who get influenced.
+Anil Vignesh:  We can talk to normal users and get their perspective also, right? Do they actually, I mean, I mean, let's first go by step by step, then we'll worry.
+Speaker 4:  I think we have to map the ecosystem first, then let's see.
+Anil Vignesh:  We'll do the.
+Speaker 4:  Come to common problem understanding. Let's start with step one. Come on.
+Deepk:  Yeah. Guys, again, this builder thing is for, one is for the, what were the two roles?
+Speaker 4:  PRD, PRD, presentation.
+Anil Vignesh:  One is PRD, one is presentation, yeah.
+Speaker 4:  That right thing we didn't assign as such today, right? So you can decide and.
+Anil Vignesh:  Choose between yourselves.
+Speaker 4:  Yes.
+Anil Vignesh:  Ayo.
+Speaker 4:  Anil will be the best for presentation?
+Anil Vignesh:  Dude, I can't take it two years, two weeks to give back to back.
+Speaker 4:  No, you become the leader and delegate it to someone else.
+Anil Vignesh:  Yeah.
+Speaker 4:  That is the best thing.
+Deepk:  You teach me last time.
+Speaker 4:  Okay, guys, let's start.
+Anil Vignesh:  Yeah.
+Speaker 4:  I think Anil, you did. Yesterday. Like, I think.
+Anil Vignesh:  Yeah, no, no. That was my mistake.
+Speaker 4:  Should I share this notepad? Whatever.
+Anil Vignesh:  Yeah, please.
+Speaker 4:  Now.
+Anil Vignesh:  Please.
+Deepk:  It helps.
+Anil Vignesh:  So guys, I actually did that first part.
+Speaker 4:  No, I was about to say that Anil already did that.
+Anil Vignesh:  Might have it somewhere. So. Like, keyword definitions thing.
+Deepk:  Yeah, I just, so I will share that. I'm just creating a skill based on what Deepak shared now, that sheet now. So I thought I can sort of automate some of it.
+Deepk:  Uh.
+Speaker 4:  First, have you all read the case study? Because this one is a small one.
+Deepk:  Yeah, yeah. We can do that here. I mean, it's.
+Speaker 4:  Or do we have? I think it would, if we can cover the first four questions today, which is like one thing only, right? We highlight the keywords, come with the definition, and build a common understanding of the problem statement.
+Anil Vignesh:  So ideally, by Wednesday, we need to do the primary research and have the results. We need to discuss the research on Wednesday night.
+Speaker 4:  Yeah.
+Anil Vignesh:  Right? So let's, let's do it like that. Uh, I think, so what I've done here is, guys, basically same thing, and I made Claude sort of go and find some of those keywords.
+Speaker 4:  Anil, you want to, you want to present?
+Anil Vignesh:  Oh, I thought mine is already visible now.
+Speaker 4:  Oh, yeah, yeah. Okay, okay.
+Anil Vignesh:  Yeah, so basically what it did is, it went and found out some terms which it found, like, based on repetition, relevance, etcetera, right? Uh, I can share this, and you can just see it. Immediately you can find the definition and the first principle explanation also here, right?
+Anil Vignesh:  And if you have anything more, you can just click on it and ask for it. It will give you the details.
+Speaker 4:  How did you do this? Sorry, Sonam, go ahead.
+Anil Vignesh:  Sorry, what? Hello?
+Speaker 4:  Yeah. So I was just asking, how did you create this document? Like, plain prompts you gave, just like that.
+Anil Vignesh:  Ha, I gave Deepak that sheet now.
+Speaker 4:  Ha, ha.
+Anil Vignesh:  That sheet as an input, and I told that this, this definition part also. So it created from here onwards. This common way of reference, right?
+Anil Vignesh:  Then I told her, let's put the case here also, and basic English here. I mean, that's not.
+Speaker 4:  Cool, cool, cool. Yeah, go ahead, Sonam. Sorry.
+Speaker 4:  No, I was asking, like, what the process for creating this document. That's it.
+Speaker 4:  Okay.
+Speaker 4:  It's ready for me. It's going to open.
+Anil Vignesh:  Okay. So I think maybe I'll share this. Let me.
+Anil Vignesh:  Hey, where is Saren, by the way?
+Speaker 4:  Hmm, that's correct. He messaged us from work.
+Anil Vignesh:  It's the office work something he was saying. Guys, uh, where can I get all your email IDs from? Uh, Drive maybe?
+Anil Vignesh:  You have put everything in the Drive, right?
+Deepk:  Yeah, yeah.
+Anil Vignesh:  If you want, I'll just put mine in the chat.
+Speaker 4:  Last time, I think I took it from our meeting link, just completely copy-pasted.
+Anil Vignesh:  Right, right.
+Speaker 4:  Like that I did. I'm late.
+Anil Vignesh:  And we can do one more thing, that in that reading case studies, we have some personal information kind of thing.
+Deepk:  Oh, okay, okay.
+Anil Vignesh:  I think we'll add that.
+Deepk:  Yeah, subgroup may, right? Yeah, yeah, yeah.
+Anil Vignesh:  Cohort contacts.
+Deepk:  Yeah, yeah.
+Anil Vignesh:  I'll just add one more, uh, column over there.
+Deepk:  ABD24.
+Speaker 4:  Actually, more people are missing today. Who else?
+Anil Vignesh:  Oshro is missing, I guess.
+Speaker 4: Oshro, Saren, and. That's it. hum itne hi log hain?
+Keerthisagar:  I think we are 10 now, right, after everyone. I think, uh, what was her name? She was Priya, left, right?
+Keerthisagar:  That time we were 11.
+Deepk:  Guys, just dump your email IDs in this document if you don't mind.
+Speaker 4:  Anyway.
+Speaker 4:  Okay. You got the email IDs?
+Speaker 4:  Anil?
+Deepk:  I will take it from the LMS.
+Speaker 4:  Okay. Do you want me to paste? I got almost everything.
+Deepk:  Yeah, yeah. Sorry.
+Anil Vignesh:  Deepik, can you just paste in the, in that sheet? It would be helpful. Next time we can easily access.
+Speaker 4:  Sorry. Sorry, which sheet you're talking?
+Anil Vignesh:  I shared you on the chat, Google Chat. This Meet chat.
+Speaker 4:  Okay. I just pasted them here.
+Anil Vignesh:  Use it from here. No worries.
+Speaker 4:  Yeah, cool.
+Speaker 4:  I think I covered everyone. One, two, three, four, five, six, seven, eight, nine, ten.
+Speaker 4:  Okay.
+Anil Vignesh:  Guys, just check your mail. I've sent you the invite so you get access to the. You can edit it also.
+Speaker 4:  Hmm.
+Speaker 4:  Uh, I did some research when, uh, AJ told to check how India's creator economy evolved. So I'll paste that artifact also.
+Speaker 4:  I mean, I don't, I didn't read through it yet.
+Deepk:  Uh, okay. So creator economy. Do you guys want to see the main ones it found, or you guys want to do it?
+Deepk:  So this is basically the main terms which Claude found, right? You can read through the.
+Speaker 4:  Yeah, here. I also want to say that what are we defining under, uh, creator economy? I mean, uh, sorry, this, um.
+Anil Vignesh:  Like, are we defining the actors or what, exactly?
+Speaker 4:  Like, yeah, when we talk about digital creator.
