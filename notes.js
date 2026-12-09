@@ -1552,4 +1552,486 @@ Built during the call from Deepak's prompt:
 - [ ] **Divide the remaining team** across the three workstreams
 - [ ] **Deepak to share his generated solution document** with the group
 `,
+  "2026-12-07": `
+# Retro on Our Process, and Where AI Fits
+
+> **Objective:** look back at how the team went from problem to solution in the first two case studies, agree on the principles that stay fixed, learn where AI belongs in each step, and start the creator economy case study with a process of the team's own.
+
+> **Deliverable:** the team designs its own way of working this week. Deepak: "This week we are just going to evaluate you on this." Primary research is to be done by **Wednesday**, with the results discussed on Wednesday night.
+
+## Key learnings
+
+1. **The approach changes; the principles do not.** Each case study asks for something different, so the steps change. The three fundamentals are always **problem selection, scope discipline and behavioural proof**.
+2. **Every step needs an objective that feeds the next.** What you take from problem discovery goes into ecosystem mapping, and from there into persona discovery. The leading metric of one step becomes the lagging metric of the next.
+3. **Look for existing effort, not what users say.** Someone who has the problem badly enough is already spending time, money or a workaround on it. Users "will say anything"; find the underlying problem.
+4. **Sell an outcome, not a list of features.** Find the one moment the user feels the value and ask how fast you can get them there.
+5. **Your real competitor is the current habit.** Netflix's biggest competitor is sleep: free and familiar. Ask why anyone would switch.
+6. **Use the Eisenhower matrix to split work between you and AI.** Judgement stays human, legwork goes to AI, and anything neither urgent nor important is dropped.
+7. **Agentic discovery still needs real interviews.** Without at least 40–50 user conversations, AI will lead you into bias.
+8. **Talk, don't survey.** Written answers are considered and polished; people open up in conversation.
+
+## Before the session (Deepak)
+
+Deepak opened with a few announcements before leaving the team to work.
+
+- **If you feel directionless, come and ask questions.** Otherwise the mentors will not tell you whether you are going right or wrong, this week or the next two. Figure it out
+- **Individual projects are coming soon.** This week is a group week, and next week might be one too. Then:
+  - **First individual week:** everyone works on the same case study but arrives at their own problem statement and builds their own solution. You still join the calls to discuss what you are solving and help each other
+  - **The week after:** fully individual. Mentors will not help; only your groupmates will. Ask Anil how he builds, deploys or uses the terminal, Sohan about distribution, and Keerthi, Himanshi, Sonam, Vikas or Rohit about discovery and talking to users
+  - **After that,** the groups change
+- **Sundays** (Anil asked): the group still picks only one case study to present, but every case study goes to Deepak and Aprameya for evaluation and then on to Shravan
+- **Interview transcripts carry marks.** Deepak has still not received the individual lists by email. Make a sheet of everyone you spoke to and email it
+- **Three things matter most for a PM, even in the agentic era:** how well you speak to users, how well you rally a team, and how quickly you see what is worth solving and build it. Technical and systems knowledge is secondary
+
+**Anil's question:** people from the wider cohort have asked him for calls on how he writes his LinkedIn posts. Is it fine to help? Deepak: yes, absolutely. People can see his posts working, which builds credibility within the same batch. Speak to as many as you can. Any relationship has two parts: respecting the person as a human, and respecting the work they do as an operator. The second is already happening for Anil; make sure the first does too.
+
+## The team's retro
+
+The team had about 25 minutes to write down the process it followed over the last two weeks, before the mentors returned.
+
+- Shravan's general feedback on last week's submissions was mostly about participation: **only about 50% of people are active**. He did not say who
+- Keerthi: the team went round in circles last week, so this is a retro. Keep what works and change what does not, since this week the team works alone
+- Sonam shared a notepad and wrote the steps down, checking them against the problem-to-solution document Deepak had shared
+
+### The steps, as reconstructed
+
+| # | Step | What it involved |
+|---|---|---|
+| 1 | **Read the case study and highlight keywords** | Always the first step |
+| 2 | **Define the keywords** | Split into groups, write your own understanding from first principles, merge into one common understanding |
+| 3 | **Inception questions** (strategic alignment) | What has fundamentally changed? Why does the change matter? Why is this ecosystem worth investigating? Also why apartments grow, what a restaurant or casual dining is (Sohan) |
+| 4 | **Pick the market** | Which geography, which market, which year. Last week this led to casual dining; the first week to medium-sized apartments |
+| 5 | **Ecosystem and stakeholder mapping** | Who the actors are, why they exist, their relationships and motivations, who creates value, market size and geography |
+| 6 | **Primary research** | User interviews |
+| 7 | **Secondary research and triangulation** | Find patterns across interviews and back them with secondary evidence to reach unmet needs |
+| 8 | **List and rank the opportunity spaces** | Frequency, depth, effort, impact and ROI |
+| 9 | **Persona and segmentation** | Decide whom to solve for and what to solve |
+| 10 | **Final problem articulation** | Also the hypothesis the solution is built on |
+| 11 | **Diverge on solutions** | Competitor analysis happens here |
+
+- **The diamond shape:** the team noticed it had diverged and converged more than once, as in a double diamond, with a lot of back and forth in the first week
+- **Ranking without numbers:** the team placed opportunities in quadrants, everyone voted, and the votes were averaged. Sonam: "We just used our common sense that time"
+- **Persona timing:** Anil thought it could run in parallel with stakeholder mapping. Sonam placed it after the opportunity space, as in Shravan's class: problem identification, opportunity space, then market sizing, segmentation and personas
+- **Competitors** came up early, when asking why a problem still exists despite existing products, but formal competitor analysis belongs to the solution stage, once you know what you are building against
+- **Osho's two LLMs** debating the PRD section by section happened at the PRD stage, at the very end
+- The first week's chosen opportunity was **unrealised collective value**
+- **Power user versus payer:** the person the product serves is not necessarily the one who pays
+- Someone joked that the opportunity space was never really found by the team: Deepak "hijacks" it every time, like a genie telling them what to do next
+- Anil suggested checking the final list against Sarin's playbook
+
+### What changed between the two weeks
+
+| | Week 1 (apartments) | Week 2 (restaurants) |
+|---|---|---|
+| **Brief** | Open: a high-level problem about the apartment ecosystem | Focused: a customer journey was given |
+| **Boundary** | The team had to find what to solve | Aprameya set a mandate to stay within the journey, from the diner arriving to leaving (Rohit) |
+| **Research order** | Primary research first, then narrowing down | Secondary research and narrowing first, then primary (Sonam) |
+
+Rohit felt the narrower brief helped, because everyone was thinking along the same line.
+
+**Proposed order for this week:** primary research first, then secondary, then a second round of primary research with sharper questions once the problem and stakeholders are narrowed. Sonam noted this matches what Shravan taught. The concern raised was time.
+
+### Ecosystem or dimension?
+
+Someone asked what the difference is, since they had been treating the two as the same.
+
+- **Ecosystem** is the umbrella: the stakeholders, the relationships between them, and the procedures and processes that exist
+- **Dimensions** are the angles you look at it from, such as economic or operational. Anil's first-week list: demand, infrastructure, consumption, labour, trust, information, identity, resources
+
+## Two-minute summaries
+
+When Deepak and Aprameya rejoined, Deepak said everything would be time-limited from now on: two minutes each on the process, what you learned, what to improve and what felt unnecessary.
+
+**Anil** walked through the flow: mark keywords to understand the case, which shapes the ecosystem and the inception questions (what a restaurant is; how apartments in Tier 1 and Tier 2 cities changed over 20 years); diverge on the ecosystem, dimensions and possible stakeholders; talk to users to find where the real pain is; club that with secondary research to find opportunity spaces; then competitor analysis, friction, reach, impact, value and ROI to size the opportunity; then the final problem articulation and the MVP.
+
+Deepak then asked for the three most critical things.
+
+| Who | Three critical things |
+|---|---|
+| **Vikas** | Understand exactly what the problem is; talk to many users about why; align the team on the problems and converge |
+| **Sonam** | Agreed with Vikas |
+| **Another member** | An overarching layer: why the change matters and why the ecosystem is worth investigating |
+| **Anil** | Go to first principles, as with what a gated society is and why it exists; that is where unmet needs show up |
+| **Keerthi** | Setting boundaries. Without a focus on what to look at, the team wanders (booking restaurants, finding restaurants) |
+| **Rohit** | Same flow both weeks: keywords, a common definition, diverge and converge to unmet needs and an opportunity space, then the solution. But week 2's brief was focused, so the team dug deeper within a boundary |
+| **Himanshi** | Understand the ecosystem and ask why the problem exists; primary and secondary research with stakeholders mapped; back it all with evidence before the solution |
+
+## Deepak's three fundamentals
+
+Taking Rohit's point: each case study asks for something different, so the approach changes. The fundamental principles never do. Write them down:
+
+1. **Problem selection**
+2. **Scope discipline**
+3. **Behavioural proof**
+
+Last week the team did not follow the week-one process, and this week will be different again. You do not need to follow a fixed list of steps, but **when moving from one step to the next, know the objective of the step you are leaving.** The approach is up to you; the mental model is common sense.
+
+### Leading metrics become lagging metrics
+
+Anil asked what this meant. Deepak used two examples:
+
+- **The gym:** you cannot bench press your body weight on day one. You start at 10 kg, and only when you can manage the reps does your trainer move you to 20 kg
+- **Walking:** take on 20,000 steps a day and you might manage three days before it falls apart. Start at 5,000 instead. You might learn that 5,000 in one go does not work, but five walks of 1,000 do. Take that learning to 10,000, where you might find the problem is your shoes
+- **Every milestone has an objective that is usable at the next one.** In problem discovery, the first objective is a common meaning: if asked "what is a society?", everyone should give the same answer
+- **Set the right objectives first.** Have one outcome metric; without it you cannot know your input metrics
+
+### Three questions to ask yourself
+
+**1. Who has this problem badly enough to already be doing something about it?**
+
+- You are a PM and a builder, not a salesperson, marketer, BA or project manager. Your first duty is to be user-focused
+- Find the **existing effort**: time, money or a workaround. Gather the strongest proof that the pain is real
+- **Not what users say.** They do not know what they want. Example: a diner says they will not share their phone number with a restaurant. Would they share their email? No. The problem is not the phone number; it is **privacy**, the fear that the data will leak or be used against them, mostly over money, time or being bothered. Always look for the underlying factor
+
+**2. What is the one moment they feel the value, and how fast can you take them there?**
+
+- The product should be an outcome, something the user achieves. A list of features will not bring users back
+- That is why discovery solves for the most frequent issue
+
+**3. Why would a user switch from what they do now to your product?**
+
+- This is not only about rival products. Netflix's largest competitor (answers from the room: other apps, cable TV, sports) is **sleep**
+- Understand the current habit, which is free and familiar, and why anyone would leave it
+
+These three questions are where first principles, second-order effects and Chesterton's fence sit.
+
+## The Eisenhower matrix
+
+Deepak's new mental model for the day. Sonam described it: a two-by-two of impact and urgency, where the urgent and impactful is done now. Anil asked whether it is like RICE. Deepak: no. "RICE is a very shitty framework." **Any framework you cannot use across domains, drop.**
+
+| | Urgent | Not urgent |
+|---|---|---|
+| **Important** | **Do it now. A 100% human job, never AI:** user interviews, observing behaviour, picking the persona from that, prioritising pain points, defining the user's value moment, deciding what to kill | **Schedule it. Protect your time, but use AI:** persistent agents run the work (Deepak named Hermes and similar tools); for example, review AI output against the raw evidence once the data is in. AI executes, you review |
+| **Not important** | **Delegate it to AI:** clustering transcripts, interview guides, secondary research, competitor scans, prototypes, edge cases, test scripts. Copy is the exception: it is important | **Delete it (neglect):** extra features, extra solutions, extra personas, full segmentation in an MVP, eight-dimensional scoring, visual polish |
+
+**Sohan's question:** in B2B, "product sustenance" says a product needs features nobody uses yet, to open a future market. Where do they go? Deepak: delete them for now.
+
+- Example: voice user interfaces are neither important nor urgent for the AI labs today, so they are not pushing them, even though graphical interfaces will die soon. Being early gains nothing
+- **It is not a backlog either.** A backlog is scheduling. You do not touch it until it becomes critical for the business
+
+## Where to use AI at each step
+
+Deepak asked the team to go through its own steps and say where AI helps, since this week they design a new workflow.
+
+| Step | Use AI for | Watch out |
+|---|---|---|
+| **Framing the problem** (definitions, common understanding) | Definitions alongside your own comprehension; combining everyone's understanding; above all, **testing your assumptions**. "AI is good at it" | In the first case study AI returned dictionary meanings. Understand what it gives you and ask it the right questions |
+| **Ecosystem mapping** | Brainstorming; secondary research; running interview transcripts to find common patterns semantically, read between the lines, flag biases and contradictions, and cluster insights | Doing it yourself trains your brain to see the pattern without AI |
+| **Opportunity space** | TAM, SAM and SOM from secondary research. Pull data from research houses, media houses, labs, Reddit and product reviews, feed it to Claude and find clusters. Generate structured value propositions and dimensions (trust and governance, from the apartments case) | "Use AI very smartly" |
+| **Hypothesis and scope** | Building the scope from all your data | Only works with enough interviews. Fewer than 40–50 leads to bias |
+| **Solution** | Delegate the build, with skills such as Grill Me, Spec Me and Wayfinder that Shravan spoke about | AI needs a clear instruction design, which is the PRD: a one-page description of the solution, not the problem |
+
+**This week is agentic discovery and agentic building.** It will save time, but only on top of real conversations.
+
+### Forms versus interviews
+
+**Anil** shared advice from a friend doing a PhD in economics: combine qualitative interviews (8–10 people in person) with a quantitative Google form (20–50 people) as a multiplier. With only five or six days, how else do you reach enough people?
+
+- **Deepak:** that works for research, which is institution-funded. It does not work for building, where you or your company pays and you can be fired
+- Example: the descriptive answers the cohort gave on the pre-cohort form and on a recent test link. **90% of it was not useful**
+- Once people write, they start thinking, which brings bias, and written answers come out polished. In conversation you have ways to draw things out
+- Other groups are sending forms. Try it if you want, but his experience says it leads discovery astray
+
+### Go wide, then narrow, then interview again
+
+1. Go wide on personas and opportunity areas, then sub-opportunity areas, then specific personas
+2. Restaurant example: decision-making, then group decision-making, then the group of guests. The restaurant itself had three personas (waiters, kitchen, guests), and the team picked one
+3. The first round of interviews is high-level: one or two people each, about 20 across the group
+4. **Once the persona is final, interview again: at least four or five people per person.** That gives a concrete grasp of the pain points, and it is why a week is enough
+5. Pick one prioritised pain point and build an **end-to-end solution, meaning one journey**
+
+**Shravan's question last week** about pulling data from Swiggy and Zomato is the example. With one journey, the team would have focused on why Swiggy, Zomato and the restaurant would share data, what is in it for the user, how they arrive, which feature they tap first and what comes next. **Plan incentives at every step of the journey.** That is how solutions are built.
+
+## Builders and the new case study
+
+- **Builders of the week:** Sonam (first) and Anil (second). Anil had hoped for a break from presenting; Deepak said the builders can swap roles and know their responsibilities
+- **Mentors are now critics.** They step in only for a behavioural issue, an engagement issue, or a discovery or solution issue where the team can do more, in which case they will ask for it to be redone
+- **Both builders are responsible** for making sure everyone participates and the output is the best it can be
+
+**This week's case study is the creator economy.**
+
+- **Sonam:** unlike the last two cases, not just anyone is a user. Access to creators is limited. Deepak: that is why it is hard. Lean more on secondary data, but reach out to creators and people with a brand on LinkedIn. People rarely say no when an interview makes them feel important. Be more creative this time
+- Asked whether he and Shravan count as creators, Deepak was not sure Shravan would be up for it, but the team can ask him questions
+- **Vikas:** can brands that work with creators be interviewed too? Deepak: yes. The whole ecosystem is open: creators, consumers, brands, platforms, service providers and the products that help creators make content. Speak to as many as you can first
+
+## After the mentors left
+
+- **Finding interviewees:** Anil asked who has well-known contacts on Instagram or YouTube. Few do, but most cities have plenty of aspiring creators who might respond. Anil also pointed to the other side: the consumers who get influenced
+- **Roles still open:** the PRD and presentation owners were not assigned. Someone suggested Anil present, then lead and delegate; Anil did not want to present two weeks in a row
+- **Plan:** cover the first steps today (highlight keywords, define them, reach a common understanding of the problem statement). Primary research done by Wednesday, discussed on Wednesday night
+- **Anil's keyword document:** he gave Claude Deepak's sheet and the case study, and it picked out terms by repetition and relevance, each with a definition and a first-principles explanation. He is turning the sheet into a skill to automate part of the process, and sent everyone edit access by email
+- One member had already researched how India's creator economy evolved, as Aprameya suggested, and will share the artifact
+- **Attendance:** Osho and Sarin were missing (Sarin was held up at work). The group is now 10; it was 11 before Priya left
+- **Community:** a cohort meetup is planned in Bangalore, probably next week or the week after; alumni organise their own in other cities. A retreat is being planned, possibly larger this time, with Rethink's fund covering 50%
+
+The session ended as the team started on the question of what exactly falls under "creator economy".
+
+## Next steps
+
+- [ ] **Read the creator economy case study, highlight and define the keywords,** and reach a common understanding of the problem statement (using Anil's Claude-generated keyword document)
+- [ ] **Design the team's own process for the week,** keeping problem selection, scope discipline and behavioural proof, with a clear objective for each step
+- [ ] **Map the ecosystem:** creators, consumers, brands, platforms, service providers and creator tools
+- [ ] **Reach out to creators and brands** on LinkedIn, Instagram and YouTube, including local aspiring creators
+- [ ] **Finish primary research by Wednesday** and discuss the results on Wednesday night
+- [ ] **Decide the PRD and presentation owners** (builders: Sonam and Anil)
+- [ ] **Email Deepak the sheet of everyone you have interviewed,** with transcripts. It carries marks
+- [ ] **Share the research on how India's creator economy evolved** with the group
+`,
+  "2026-12-08": `
+# Creator Economy: Setting the Boundary, Then Archetypes and Incentives
+
+> **Objective:** work out what the creator economy is and what has changed, decide how to narrow a very wide problem space, and agree how to research it when creators are hard to reach.
+
+> **Deliverable:** per the case study, a clearly defined and finalised problem statement by **Wednesday**, and the solution must carry a revenue model (Anil, reading the brief).
+
+## Key learnings
+
+1. **The fundamental change is distribution.** Writers once needed a publisher and musicians a studio and distributor. Platforms now give anyone distribution, and cheap data gives consumers near-unlimited content at no extra cost per piece.
+2. **Production quality is not what makes creators break out.** Most of the creators the team studied still shoot on a phone. Breakthroughs followed a change of format, persona or language, and usually one viral moment after a long run of consistent posting.
+3. **When the people in a problem are many and varied, map the archetypes first.** Otherwise you keep spiralling back to the one type you already know (AJ).
+4. **Distribution is what every creator wants; what they do with it is the incentive.** Selling a product, selling a service, pushing a narrative, building a name. Money is one outcome, not the only one.
+5. **An unmet incentive for an archetype is an opportunity space, not a pain point.** Find the incentives, map them to archetypes ("map" in product management means match the following), then prioritise by urgency and severity.
+6. **Choose a segment with data, not opinion.** Pick the segment where secondary research gives the most information pointing to genuine pain points, and bring data-backed reasons. "Everything comes back to money" is a bias, not evidence.
+7. **Do not paste one prompt into Claude and call it research.** Frame one or two fundamental questions after picking a direction, then use Claude as a thinking partner. Apply 5W1H (what, why, where, when, who, how) to every sentence.
+8. **Come to the call with the homework done.** Calls are for taking action and deciding, not for open discussion (AJ, relayed by Anil).
+
+## Part 1: late-night session on the creator economy
+
+The transcript opens in the previous night's session, which ran to about 1:40 AM.
+
+### Who counts as a creator?
+
+- **A working definition:** anyone producing consumable content in any format (images, video, podcasts, writing) who has their own distribution and reach, which may or may not be monetised. It can be a person, a group or a media house
+- **Anil:** basically anybody who has captured people's attention. Brands come once the attention is large enough
+- Influencers usually start as a single face and add a team or production house as they grow. Claude's definition also centred on a single person
+- **Sohan** asked whether films count, using Lagaan driving sales of cricket equipment. The group stuck to digital formats
+- **Money comes directly and indirectly.** Brands pay creators directly; YouTube pays through ads, which brands fund. Both count
+
+### What has fundamentally changed?
+
+| Who | Point |
+|---|---|
+| **Sohan** | User behaviour changed. Smartphones were the inflection point: people now read news and watch films on their phones, and the algorithm gave influencers their chance |
+| **Keerthi** | Trust: people trust someone like themselves more than a celebrity |
+| **Sonam** | **Democratisation of distribution.** A book needed a publisher; a 2001 music video needed a studio and a distributor. Now LinkedIn, Substack, YouTube and Instagram are the distribution. For consumers, cheap data removed the cost per book or cassette that used to make them stop |
+| **Sohan** | Or decentralisation: nobody holds absolute power, so a Dhinchak Pooja song can go viral while a star's song flops |
+| **Vikas** | A mother sharing her journey can now gather a following that brands collaborate with, where a big film star might not work today |
+| **Sonam** | It is a loop: social media grew because it has endless content, and content grew because of social media |
+| **Anil** | The emphasis may have moved from the quality of the content to the quality of production, and from quality to attention |
+
+### Setting the boundary
+
+The brief puts no restriction on scope, though it warns against boiling the ocean and invites the team to explore beyond its examples.
+
+- **Rohit:** digital media is wider than social media. OTT platforms, publishing houses and production houses all release content online. He proposed approaching the problem from the **consumer side**, since everyone knows consumers and few know creators
+- **Anil:** films are out. The brief's problem space is about coordinating studios, equipment and photographers, which film productions already have sorted. It targets creators who lack this in-house, and the people who supply those services
+- **Himanshi:** there are three sides (creators, suppliers of resources, consumers) and the team lacks the time to research all three with random questions. Decide who to solve for first, so the questions are meaningful
+- **Sonam:** interview consumers, but do not drop creators. Narrow to one or two formats (video on YouTube or Instagram, or writing on LinkedIn and Substack). Do not forget **small D2C brands**, for whom creating content is a big pain point
+- **Sonam's filter: access.** An opportunity area is no use if you cannot reach its people
+- **Vikas:** look where brands collaborate with creators and need conversions, since views alone are not enough for a brand. That is where the money is
+- **Keerthi:** the PRD should still list every actor and stakeholder, then show why only three or four were chosen. Also consider small-scale suppliers such as photographers and videographers
+- Some creators have managers or management companies; Anil has seen "managed by" on pages around 100K followers
+
+**Where it landed:** individual creators, or creators with a team of four or five, rather than studios and production houses. One member made the case with Ramayana: about ₹2,000 crore to make the first part and ₹1,932 crore collected, which alone could be the market for most creators. Films hold large value in small numbers, which is the mismatch worth naming in the PRD. Format stays open (podcasts or video) until the interviews come back.
+
+**Himanshi's question:** does narrowing need evidence in the PRD, or is it opinion? Anil admitted that in practice you decide first and back it later. The team agreed to follow last week's route: secondary research for market size and high-value segments, as with the casual dining figures.
+
+### Finding people to interview
+
+- **Anil's wife** is a micro-influencer: 104 videos, mostly in Malayalam and English, with friends who have videos past 1 million views
+- **Anil:** a friend with about 5,000 followers had reels reach 1 million views and got approaches from handbag and sari brands. Creators like her earn about ₹10,000–20,000 a month
+- **Keerthi** follows small badminton creators on Instagram and will message them
+- **Rohit's** wife's cousin runs a student journalism channel at Allahabad University and covered the NEET protest in Delhi, getting 20,000–30,000 views
+- **Anil** emailed Dhruv Rathee's team, without much hope of a reply
+- One member is in an alumni group and will post a request there
+- Reach out to small creators directly on Instagram: they are often happy to talk
+- Post in the larger cohort group for anyone who creates part-time
+
+### Monetisation in the brief
+
+- **Anil:** the brief asks for a revenue model, and says only 8–10% of influencers make money. Does targeting micro-creators fit?
+- Reply: then the target may be the 90% who do not. Monetisation is hardest for creators with 15,000–30,000 followers; larger ones get brand deals anyway
+- Another member: look at the whole loop, including social media managers, not just creators
+
+### Asides
+
+- **LinkedIn posting:** Anil has automated his posts with an approval email; his quick-commerce delivery charge post reached almost a lakh while his AI and finance posts did not land. Sonam does not want to post anything she does not know well. Keerthi drafts posts and deletes them
+- **A RAG demo:** one member showed an "Ask Osho" app inspired by Shravan's Krishna app. Public sources were scraped with Firecrawl, the backend is Python on the Claude API, and the design took cues from Mobbin. Anil asked about rate limits before sharing it widely, and suggested ElevenLabs or a small self-hosted voice model for audio. Running costs could reach about ₹20,000 a month; it is a learning project
+
+## Part 2: the 8 December session
+
+### Status at the start
+
+- Mentors will not participate actively from this week; call them if help is needed. **This week's builders are Anil and Sohan**
+- AJ asked the team to keep an attendance list. Sonam recalled that Abhinav, Osho and Sarin missed the previous call. Today Sohan and Rohit were away, and Himanshi and Sarin were joining late
+- **Interviews so far (Sonam):** two yeses. A woman who runs supper clubs in Jaipur, and Sonam's fitness trainer, who has about 16K followers
+- Abhinav messaged many people with no replies. Keerthi expects about 5 replies per 50 messages and suggested visiting creator or podcast studios
+
+### The ecosystem so far (Anil)
+
+**Actors:** creators, brands, agencies and talent managers, studios, AI tools, live producers, social media platforms, the audience, gear rental places, freelancers, regulators and marketplaces.
+
+**A typical production flow:** plan, find suppliers, coordinate, shoot, deliver, get paid. Payment can come 60 to 120+ days late.
+
+**From news and secondary research:**
+
+- Payment delays of 4–6 months, and shoots cancelled without notice
+- Agencies between creator and brand with hidden fees and terms. In one example a brand offers ₹1 lakh for the creator, the studio charges ₹2.5 lakh, and the creator never finds out
+- Crew and equipment are found through WhatsApp groups and word of mouth, not dedicated platforms. Only a few well-funded creators keep a full-time crew
+
+### How successful creators broke through
+
+AJ asked in the group chat for a look at successful creators: how they started, what worked and what changed. He also framed the boundary as **underserved creators**: why they stay underserved, unrepresented and unnoticed, and why they cannot make money.
+
+**Abhinav's wife** has posted makeup videos on YouTube for about two years without much growth. Her problems: deciding what content will get views, what to include, and making phone footage clear and audible, including finding a good voiceover.
+
+**Anil's cases:**
+
+| Creator | What happened |
+|---|---|
+| **Bhuvan Bam** | About 10 million subscribers and still shoots alone on a phone |
+| **Dhruv Rathee** | Solo; took off with political commentary |
+| **Sharan Hegde** | iPhone only until 15K followers; his viral moment was a skit explaining things as a 10-year-old |
+| **Khaby Lame** | Does not speak, still shoots on a phone |
+| **Village Cooking Channel** | Eight months of professional recipes with no traction. After a cyclone they cooked village food with no professional angle, and it clicked |
+| A musician | Switched from music to satire |
+
+- **Anil's conclusion:** he expected production quality to be the differentiator, but it was not. Everyone had one viral moment. Quality still means clean edits and a proper voiceover, not a studio
+- **Abhinav:** these are early movers who started when audiences were organic
+- **Downfalls** were behavioural or controversy-driven. Sonam: there is little common to learn from them
+
+**Figures Claude surfaced:**
+
+- Of 32.9 million small YouTube channels, 1.5% reached 1,000 subscribers within a year, and 83% added no videos at all
+- Channels that added 52+ videos reached 1,000 subscribers 31% of the time
+- At 1,000 subscribers, 89% of channels earn under $20 a month
+- Half of creators report burnout (Sonam: this came up in her survey too)
+- India has 41.2 million creators, two-thirds outside metros; most get one paid campaign a year, and only a micro-creator doing five campaigns comes close to a salary
+- Informal phone videos beat studio recordings for engagement, though professional photos help brand posts
+- Parasocial bonds drive influence more than reach
+- No data was found on what Indian creators spend on gear, studios and courses, or how many earn it back
+
+**Sonam's proposal:** list 40–50 well-known creators across domains and ask Claude to analyse each timeline (start, inflection point, spike in viewership) and find the patterns.
+
+### The brand side
+
+#### Vikas's company (bicycles and baby products)
+
+1. An **influencer marketer** reaches out to influencers; bigger ones have social media managers. Both sides check each other out
+2. The deal covers money, copyright and how often the brand can reuse the content. Small creators often take a **barter deal**: free product instead of money
+3. Scripts go back and forth until both agree, then the shoot, then brand feedback
+4. For a big launch many micro-influencers post at a set time, and the influencer marketer follows up with each one
+5. Fees range from lakhs of rupees to ₹10,000, or just a free bicycle. Finding influencers is manual, with no tools
+
+- **Why micro-influencers:** views from a big influencer did not convert. Splitting ₹1 lakh into five ₹20,000 deals spreads the risk, like holding five stocks instead of one
+- Very small creators who approach the brand are offered affiliate deals, paid per conversion
+- **Content reuse matters** because much of the sales come from performance marketing, and fresh content avoids fatigue. Many D2C brands rely only on performance marketing: stop it and revenue stops
+- Vikas's company has itself been late paying influencers. He will interview his influencer marketer
+
+#### Sonam's company (automobiles)
+
+| Tier | How the brand works with them |
+|---|---|
+| **1 million+ followers** | Paid deals: upfront on delivery for the biggest names, or a standing contract with a budget for a quarter or a year |
+| **About 50K–80K** | Paid, but tied to content performance; the brand checks the content and often supplies the script |
+| **Micro-influencers** | Handled by regional marketing teams: goodies, reshares on the brand handle, or product samples (barter, common in FMCG, skincare and makeup) |
+
+- Micro-creators often join small talent management companies or regional influencer agencies (Pune has several) that hold ties with both creators and brands
+- **Brands vet profiles:** past content, imagery, audience, and fake followers. Some accounts have 30,000–40,000 followers and 5–10 likes a post
+- It is about 90% industry-specific; auto uses bikers only
+- **Big influencers** get a standing relationship: first rides at launches, a brand tie-up (Dino, a large auto influencer), and an unwritten rule to raise anything negative with the brand first
+- **Regional activation:** if the brand is weak in Tamil Nadu, the regional team uses local agencies to find creators covering the brand or competitors
+- **In-kind benefits** small creators cannot get: India Bike Week passes from several brands, racetrack access for shoots. Tarini Peshawaria creates content at L'Oréal's research centre and represented L'Oréal at Cannes
+
+#### Performance marketing
+
+- **Sonam:** any ad spend measured against a specific conversion: Meta, Google Search, the Google Display Network, bought by auction. Digital allows one-to-one mapping of spend to result
+- **Anil** worked on ad attribution in data science but had not used the term
+- **Abhinav:** performance marketing is the strategy of paying for measurable actions; attribution is the framework that decides which touchpoint gets the credit
+
+### Open questions from Sarin's dissection document
+
+- **Creator-influenced consumer spending is expected to exceed 1 trillion.** How is it measured? Abhinav: affiliate links, promo codes, shopping tags and surveys
+- **What is the supporting infrastructure** around an influencer? Discussed only at a high level so far
+- **Was cheap data demand-led or supply-led?** (Sonam) Vikas: supply first, demand followed. The first inflection point was 2016–2018 with Jio; the second was the TikTok ban in 2020, during COVID, when Reels and Shorts arrived. Abhinav: COVID brought data, spare time and creators together
+- **YouTube versus Instagram (Sonam):** YouTube pays through ads placed in videos, and an old video keeps earning while it gets views. On Instagram creators mainly earn through brand deals, and posts have a short life. Vikas: Instagram's ads sit between scrolls, not inside a creator's reel
+
+### Agencies and PR
+
+- On payment delays, Anil wondered whether fixed accounting cycles are the cause: invoices due by the 30th, payouts on a fixed day
+- **AJ:** content creation can also be PR for a company. Large organisations contract agencies to handle it. Sonam named a big one, Marina Meher Communications
+- **Sonam:** this is why small brands that hire micro-creators stay in scope
+- A member had seen the same at a D2C summit: brands would rather spread budget across many micro-influencers than one big name
+- **AJ on AEVY** (Varun Mayya's company): it runs cohorts that train video editors and places them with creators on merit, with better performers introduced to bigger creators. He recommended Varun Mayya's "Katas" videos
+
+## AJ: is money the only reason to create?
+
+AJ pointed out that for two days the team had talked only about making money.
+
+- **Himanshi:** small creators often start for social or educational reasons, personal values or fame. Money comes later
+- **Sonam** (from podcasts): fame, power, influence and money. Creators grew about 5x from 2020 to 2025 while value grew about 1.5x, so many earn nothing. What drives them?
+- **AJ:** creators have to create value in the ecosystem before it rewards them. Ask why they are not creating value
+- **Abhinav:** self-expression (cooking channels, mimicry, MJO's animation), recognition in a community (an educator from a poor family who wanted to reach students), and COVID job losses pushing people to look for another income
+
+### The archetypes exercise
+
+AJ asked the team to identify **all the archetypes of content creators worldwide**, not only in India, using Claude.
+
+- **Why:** when a problem involves a very large population, as in the week 1 society case, mapping archetypes first stops you circling back to the same one
+- **Two halves:** people who create and people who consume. Find the archetypes in each, then research each half thoroughly
+- **Then ask Claude for the pain points** and apply first principles to each one: ask why until you reach the root cause, as Deepak taught
+- **Choosing a segment:** pick the one where secondary research gives the most information that points to genuine pain points. It can have low monetary value, and monetisation is now a valid reason because research shows it is a problem across segments
+- **His simple trick:** use the segment you have the most data on. For interviews, talk to whoever is in your connections; if you know more brand managers, interview brand managers
+- **Interview Unati and Deepak**, ten minutes each. Managers of creators count too, but they sit in the wider media business. "Media" widens the scope again
+- **Order:** identify the segment, then its problems, then the served, underserved and unserved needs, then pick the problem. The opportunity space comes later
+- **Bring hypotheses as you would to management:** "Whenever I come back, give me valid reasons backed by data for why you chose this segment"
+
+### Incentives
+
+**Anil's question:** whatever the motive, does it not all end in money? Does the data show that?
+
+- **Sonam:** creators either build reach so they are known, which leads to success in some form, or use content as distribution to sell a product or service. Either way it turns into something monetary, but not necessarily brand deals
+- **AJ:** her first point is an insight, not an observation. **Distribution is what everyone wants**, individual or company. What you do with it is the incentive: sell a product, sell a service, spread propaganda or push a narrative. Think of the negative uses too; propaganda may not lead to money
+- **On Anil's assumption:** it is common sense, but it comes from observation and bias, not data. It worked here; do not rely on it in other problems
+- **Divergence** comes from first principles, primary research and secondary research. Together they let you converge on an opportunity space. The team is still in the problem space
+
+**Archetype first or incentive first?** (Abhinav, noting that Deepak had suggested incentives and AJ archetypes)
+
+- An archetype is a type of creator defined by motivation. Find the list of incentives first, then match each incentive to the right archetype and segment. If the matching is hard, ask Claude
+- **Anil:** so incentives an archetype cannot get are the pain points? **AJ:** they are the opportunity space. If your product gives value that most solutions do not, that is your opportunity
+
+**Questions to ask about incentives:**
+
+1. What is it?
+2. How is it designed or structured?
+3. What actions must a creator take to realise it? (Sonam: if the incentive is reach, the action is volume of content)
+4. Why do they need it?
+5. Where does it come from?
+
+- **Prioritising:** for each unmet incentive, how urgent is it and how badly does it affect the creator now? That gives severity and priority. This comes after the mapping
+- **Himanshi's summary of the process:** research incentives, question them with 5W1H, find the unmet ones, map them to archetypes and segments, then judge impact, importance and urgency to reach the opportunity space
+
+### AJ's advice
+
+- He had not worked this out before the call. It is not a superpower: be curious, question everything, play devil's advocate
+- No solutions yet
+- **His zero-to-one product** was in the identity industry, which he barely knew. It has three segments: who issues an identity, who holds it and who verifies it. Any product had to sit in one of those. Content will also have a few fundamental pillars where the opportunity lies. The team knows content far better than he knew identity
+- In a company you cannot spend long on discovery. You hypothesise across segments quickly, prototype and get feedback. B2C companies like Zepto and Meesho run far more experiments than B2B, though AI is speeding B2B up
+- **The team is itself an archetype:** hobbyists at the earliest stage, posting on LinkedIn. Interview each other. When one member said LinkedIn writing is too personal, AJ suggested the previous cohort, or him, with questions written as a group so every answer shares the same anchor points
+- Calls are not transcribed automatically and the team has no access to the Gemini recording. AJ asked for members' own transcripts to go to Himanshi straight after the call
+
+## Next steps
+
+- [ ] **Map the archetypes of content creators and consumers worldwide** with Claude
+- [ ] **Research incentives** (what, how structured, actions to realise, why, where from) and map them to archetypes, individually before the next call
+- [ ] **Himanshi to run the incentive research today** (2–3 hours), bringing clarifying questions with answers
+- [ ] **Share call transcripts with Himanshi** straight after the call
+- [ ] **Decide the segment with data-backed reasons**, then discuss pain points and the problem statement at the next call
+- [ ] **Finalise the problem statement by Wednesday**, per the case study
+- [ ] **Frame interview questions as a group** so all answers share the same anchor points
+- [ ] **Line up interviews:** Sonam's supper club host and fitness trainer, Anil's wife, Keerthi's badminton creators, Rohit's brother-in-law, Himanshi's contact who manages creators, Unati and Deepak, previous cohort members
+- [ ] **Vikas to interview his company's influencer marketer** on payments and how influencers are found
+- [ ] **Analyse 40–50 well-known creators** for inflection points and patterns (Sonam)
+- [ ] **Keep an attendance list** for each call (AJ)
+`,
 };
