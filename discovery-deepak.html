@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mental models: study notes</title>
+<meta name="claude:search" content="Beginner study notes on mental models in five stages: truth-seeking (Feynman, first principles, potato paradox, metacognition), user behaviour (behavioural economics, habits, influence), product systems (systems thinking, stocks and flows, feedback loops, delays, second-order thinking, leverage, input metrics, system traps), shipping and scaling (Murphy, Chesterton, Conway, Ship of Theseus) and long-term strategy (Lindy effect, Peter principle, game theory, Naval Ravikant). Each concept is summarised from a classic book, with YouTube videos and free reading. Includes a book list and an 11-week checklist, laid out like a reference book with a contents sidebar.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--ground:light-dark(#fcfcfa,#141619);--panel:light-dark(#f4f3ee,#1b1e22);--ink:light-dark(#1c1f23,#e9e7e2);--muted:light-dark(#555b63,#a7abb1);--rule:light-dark(#e4e2db,#2c3036);
+--accent:light-dark(#2847c4,#8fa6ff);--accent-soft:light-dark(#eef1fd,#1f2747);--mark:light-dark(#fdeea0,#5a4b0e);--mark-ink:light-dark(#1c1f23,#fff6d1);
+--sans:"Inter",system-ui,sans-serif;--serif:"Source Serif 4",Georgia,serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px}
+body{margin:0;background:var(--ground);color:var(--ink);font:17px/1.65 var(--serif);overflow-x:clip;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+::selection{background:var(--mark);color:var(--mark-ink)}
+a{color:var(--accent);text-underline-offset:3px}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:4px}
+h1,h2,h3,h4{font-family:var(--sans);color:var(--ink);text-wrap:balance;letter-spacing:-.015em}
+p,li,dd{text-wrap:pretty}
+mark{background:var(--mark);color:var(--mark-ink);padding:.05em .2em;border-radius:3px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.scroll{overflow-x:auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.layout{display:grid;grid-template-columns:272px minmax(0,1fr);max-width:1240px;margin:0 auto}
+.toc{position:sticky;top:0;height:100vh;overflow:auto;padding:40px 24px 40px 28px;border-right:1px solid var(--rule);font-family:var(--sans)}
+.toc .title{font-size:15px;font-weight:700;line-height:1.3;color:var(--ink);text-decoration:none;display:block;margin-bottom:6px}
+.toc .sub{font-size:13px;color:var(--muted);margin:0 0 24px}
+.toc h4{font-size:12px;font-weight:600;color:var(--muted);margin:22px 0 6px 10px;letter-spacing:0}
+.toc ol{list-style:none;margin:0;padding:0}
+.toc a.item{display:block;font-size:14px;line-height:1.35;color:var(--muted);text-decoration:none;padding:7px 10px;border-radius:6px}
+.toc a.item:hover{color:var(--ink);background:var(--panel)}
+.toc a.item.active{color:var(--accent);background:var(--accent-soft);font-weight:600}
+.toc .prog{margin-top:28px;padding:0 10px;font-size:12px;color:var(--muted)}
+.toc .bar{height:4px;border-radius:4px;background:var(--rule);margin-top:6px;overflow:hidden}
+.toc .bar i{display:block;height:100%;width:0;background:var(--accent)}
+.topbar{display:none}
+@media (max-width:900px){
+  .layout{grid-template-columns:1fr}
+  .topbar{display:flex;position:sticky;top:0;z-index:10;align-items:center;justify-content:space-between;gap:12px;padding:10px 16px;background:var(--ground);border-bottom:1px solid var(--rule);font-family:var(--sans)}
+  .topbar b{font-size:15px}
+  .topbar button{font:600 14px var(--sans);color:var(--ink);background:var(--panel);border:1px solid var(--rule);border-radius:8px;min-height:44px;padding:0 14px;cursor:pointer}
+  .toc{display:none;position:fixed;inset:65px 0 0 0;height:auto;z-index:9;background:var(--ground);border-right:0;padding:16px}
+  .toc.open{display:block}
+  .toc .title,.toc .sub{display:none}
+  .toc a.item{padding:11px 10px;font-size:15px}
+}
+</style>
+<div class="topbar"><b>Mental models</b><button type="button" id="tocBtn" aria-expanded="false" aria-controls="toc">Contents</button></div>
+
+<div class="layout">
+<nav class="toc" id="toc" aria-label="Contents">
+  <a class="title" href="#top">Mental models</a>
+  <p class="sub">Study notes</p><h4>Start here</h4><ol><li><a class="item" href="#overview">How to use these notes</a></li></ol><h4>Stage 1: Problem discovery and truth-seeking</h4><ol><li><a class="item" href="#feynman">Feynman's rules</a></li><li><a class="item" href="#first-principles">First principles</a></li><li><a class="item" href="#potato">Potato paradox</a></li><li><a class="item" href="#decisions">Metacognition</a></li></ol><h4>Stage 2: User behaviour and adoption</h4><ol><li><a class="item" href="#behavioural">Behavioural economics</a></li><li><a class="item" href="#habits">Habits and environment</a></li><li><a class="item" href="#sales">Sales psychology</a></li></ol><h4>Stage 3: Product architecture and prioritisation</h4><ol><li><a class="item" href="#systems">Systems thinking</a></li><li><a class="item" href="#stocks">Stocks and flows</a></li><li><a class="item" href="#reinforcing">Reinforcing loops</a></li><li><a class="item" href="#balancing">Balancing loops and delays</a></li><li><a class="item" href="#second-order">Second-order thinking</a></li><li><a class="item" href="#leverage">Leverage</a></li><li><a class="item" href="#inputs">Input metrics</a></li><li><a class="item" href="#principles">Principles and traps</a></li></ol><h4>Stage 4: Shipping, legacy and scaling</h4><ol><li><a class="item" href="#murphy">Murphy's law</a></li><li><a class="item" href="#chesterton">Chesterton's fence</a></li><li><a class="item" href="#conway">Conway's law</a></li><li><a class="item" href="#theseus">Ship of Theseus</a></li></ol><h4>Stage 5: Durable strategy and career growth</h4><ol><li><a class="item" href="#lindy">Lindy effect</a></li><li><a class="item" href="#peter">Peter principle</a></li><li><a class="item" href="#game-theory">Game theory</a></li><li><a class="item" href="#naval">Naval Ravikant</a></li></ol><h4>Study</h4><ol><li><a class="item" href="#books">The books</a></li><li><a class="item" href="#plan">11-week plan</a></li></ol><div class="prog"><span id="progText">Plan: 0 of 11 weeks</span><div class="bar"><i id="progBar"></i></div></div>
+</nav>
+
+<style>
+main{padding:64px 56px 120px;max-width:880px}
+.col{max-width:70ch}
+header.doc h1{font-size:clamp(34px,4.6vw,48px);line-height:1.08;font-weight:700;margin:0 0 16px}
+header.doc p{font-size:20px;line-height:1.55;color:var(--muted);margin:0;max-width:60ch}
+section{padding-top:72px}
+.stage{margin-top:96px;padding-top:24px;border-top:3px solid var(--ink)}
+.stage span{display:block;font-family:var(--sans);font-size:15px;font-weight:600;color:var(--accent);margin-bottom:4px}
+.stage-title{font-size:clamp(28px,3.6vw,38px);line-height:1.1;font-weight:700;margin:0 0 8px}
+.stage p{font-size:19px;color:var(--muted);margin:0}
+.stage + section{padding-top:40px}
+.book{font-family:var(--sans);font-size:14.5px;color:var(--muted);margin:-4px 0 16px}
+.book cite,cite{font-style:italic}
+.ideas{list-style:none;padding:0;margin:0 0 16px}
+.ideas li{margin:0 0 12px;padding-left:0}
+.ideas strong{font-family:var(--sans);font-size:15.5px}
+.lev li::marker{color:var(--accent);font-family:var(--sans);font-weight:600}
+.part{margin-top:96px;padding-top:24px;border-top:3px solid var(--ink)}
+.part-title{font-size:clamp(28px,3.6vw,38px);line-height:1.1;font-weight:700;margin:0 0 8px}
+.part p{font-size:19px;color:var(--muted);margin:0}
+.part + section{padding-top:40px}
+.learn{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:4px 28px;margin:28px 0 0;padding:18px 20px;border:1px solid var(--rule);border-radius:10px;font-family:var(--sans);font-size:14.5px;line-height:1.45}
+.learn h4{font-size:13px;font-weight:600;color:var(--muted);margin:0 0 6px;letter-spacing:0}
+.learn ul{list-style:none;margin:0 0 10px;padding:0}
+.learn li{margin:0 0 8px}
+.learn a{font-weight:500}
+.learn span{color:var(--muted)}
+
+section > h2{font-size:30px;line-height:1.15;font-weight:700;margin:0 0 14px;padding-top:28px;border-top:1px solid var(--rule)}
+h3{font-size:19px;line-height:1.3;font-weight:600;margin:36px 0 8px}
+p{margin:0 0 14px}
+ul,ol.list{margin:0 0 16px;padding-left:22px}
+li{margin:6px 0}
+li::marker{color:var(--muted)}
+strong{font-weight:600}
+.key{font-size:19px;line-height:1.55;margin:0 0 22px}
+.note{font-family:var(--sans);font-size:15px;line-height:1.55;background:var(--panel);border:1px solid var(--rule);border-radius:10px;padding:14px 18px;margin:20px 0}
+.note b{font-weight:600}
+dl{margin:0 0 16px}
+dt{font-family:var(--sans);font-weight:600;font-size:16px;margin-top:16px}
+dd{margin:4px 0 0}
+table{width:100%;border-collapse:collapse;font-family:var(--sans);font-size:14.5px;line-height:1.5;margin:8px 0 20px}
+th{text-align:left;font-weight:600;color:var(--ink);padding:10px 12px;border-bottom:2px solid var(--ink);vertical-align:bottom}
+td{padding:11px 12px;border-bottom:1px solid var(--rule);vertical-align:top;color:var(--ink)}
+td:first-child{font-weight:600}
+tr.group td{background:var(--panel);font-weight:600;color:var(--muted);font-size:13px;padding:8px 12px}
+.flow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;font-family:var(--sans);margin:12px 0 20px;border:1px solid var(--rule);border-radius:10px;overflow:hidden}
+.flow div{padding:14px 16px;border-right:1px solid var(--rule)}
+.flow div:last-child{border-right:0}
+.flow b{display:block;font-size:13px;color:var(--muted);font-weight:600}
+.flow span{font-size:15px}
+.flow .stock{background:var(--accent-soft)}
+.flow .stock b{color:var(--accent)}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));font-family:var(--sans);margin:12px 0 20px;border:1px solid var(--rule);border-radius:10px;overflow:hidden}
+.steps div{padding:14px 16px;border-right:1px solid var(--rule)}
+.steps div:last-child{border-right:0}
+.steps b{display:block;font-size:13px;color:var(--muted);font-weight:600}
+.steps span{font-size:14.5px;line-height:1.45}
+.ladder{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;font-family:var(--sans);margin:12px 0 20px}
+.ladder div{padding:14px 16px;border-radius:10px;font-size:14.5px;line-height:1.45}
+.ladder b{display:block;font-size:15px;margin-bottom:4px}
+.l1{background:var(--panel)}.l2{background:var(--accent-soft)}.l3{background:var(--accent);color:var(--ground)}
+.potato{display:grid;grid-template-columns:1fr auto 1fr;gap:16px;align-items:center;font-family:var(--sans);margin:16px 0 20px}
+.potato .box{border:1px solid var(--rule);border-radius:10px;padding:18px;text-align:center}
+.potato .big{font-size:40px;font-weight:700;line-height:1.1;letter-spacing:-.02em}
+.potato small{display:block;font-size:13px;color:var(--muted);margin-top:4px}
+.potato .arrow{font-size:24px;color:var(--muted)}
+.plan{list-style:none;padding:0;margin:8px 0 20px;font-family:var(--sans)}
+.plan li{display:grid;grid-template-columns:28px 72px minmax(0,1fr);gap:10px;align-items:start;padding:12px 0;border-bottom:1px solid var(--rule);margin:0}
+.plan input{width:20px;height:20px;margin:2px 0 0;accent-color:var(--accent);cursor:pointer}
+.plan .wk{font-weight:600;font-size:14px;color:var(--muted);font-variant-numeric:tabular-nums}
+.plan .what{font-size:15px;line-height:1.5}
+.plan li.done .what{color:var(--muted);text-decoration:line-through}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:56px;padding-top:20px;border-top:1px solid var(--rule);font-family:var(--sans);font-size:14px}
+@media (max-width:900px){main{padding:36px 18px 96px}section{padding-top:48px}}
+@media (max-width:640px){
+  body{font-size:16.5px}
+  .flow,.ladder{grid-template-columns:1fr}.flow div{border-right:0;border-bottom:1px solid var(--rule)}.flow div:last-child{border-bottom:0}
+  .steps{grid-template-columns:1fr 1fr}.steps div:nth-child(2){border-right:0}.steps div:nth-child(-n+2){border-bottom:1px solid var(--rule)}
+  .potato{grid-template-columns:1fr}.potato .arrow{display:none}
+  table{font-size:13.5px}
+  table.stack thead{display:none}table.stack tr{display:grid;padding:10px 0;border-bottom:1px solid var(--rule)}table.stack td{display:block;border:0;padding:3px 0}
+  table.stack td::before{content:attr(data-l);display:block;font-size:12px;font-weight:600;color:var(--muted)}
+  table.stack tr.group{border:0}table.stack tr.group td{padding:8px 10px;margin-top:8px}table.stack tr.group td::before{display:none}
+  .plan li{grid-template-columns:28px minmax(0,1fr)}.plan .what{grid-column:2}
+}
+</style>
+
+<main id="top">
+<div class="col">
+<header class="doc">
+  <h1>Mental models</h1>
+  <p>Study notes in five stages, each concept summarised from the classic book on it, with videos and free reading for beginners.</p>
+</header>
+<section id="overview">
+  <h2>How to use these notes</h2>
+  <p class="key"><mark>Each concept is summarised from the classic book on it.</mark> Read the summary, watch one video, then explain the idea aloud in your own words. These are short summaries in my own words; read the books for the full arguments.</p>
+  <div class="scroll"><table class="stack"><thead><tr><th>Stage</th><th>Focus</th><th>Concepts</th></tr></thead><tbody><tr><td data-l="Stage"><a href="#stage-1">Stage 1</a></td><td data-l="Focus">Problem discovery and truth-seeking</td><td data-l="Concepts">Feynman's rules, First principles, Potato paradox, Metacognition</td></tr><tr><td data-l="Stage"><a href="#stage-2">Stage 2</a></td><td data-l="Focus">User behaviour and adoption</td><td data-l="Concepts">Behavioural economics, Habits and environment, Sales psychology</td></tr><tr><td data-l="Stage"><a href="#stage-3">Stage 3</a></td><td data-l="Focus">Product architecture and prioritisation</td><td data-l="Concepts">Systems thinking, Stocks and flows, Reinforcing loops, Balancing loops and delays, Second-order thinking, Leverage, Input metrics, Principles and traps</td></tr><tr><td data-l="Stage"><a href="#stage-4">Stage 4</a></td><td data-l="Focus">Shipping, legacy and scaling</td><td data-l="Concepts">Murphy's law, Chesterton's fence, Conway's law, Ship of Theseus</td></tr><tr><td data-l="Stage"><a href="#stage-5">Stage 5</a></td><td data-l="Focus">Durable strategy and career growth</td><td data-l="Concepts">Lindy effect, Peter principle, Game theory, Naval Ravikant</td></tr></tbody></table></div>
+  <h3>Best places to start</h3>
+  <ul>
+    <li><a href="https://www.youtube.com/watch?v=O96fE1E-rf8" target="_blank" rel="noopener">Learning How to Learn</a> · Barbara Oakley's TEDx talk, watch this first</li>
+    <li><a href="https://fs.blog/mental-models/" target="_blank" rel="noopener">Mental Models: The Best Way to Make Intelligent Decisions</a> · Farnam Street's free guide</li>
+    <li><a href="https://www.youtube.com/watch?v=Wgt7QcayA6U" target="_blank" rel="noopener">Thinking in Systems in 13 minutes</a> · the quickest way into systems</li>
+    <li><a href="https://ncase.me/trust/" target="_blank" rel="noopener">The Evolution of Trust</a> · a 30-minute interactive on game theory</li>
+  </ul>
+</section>
+<div class="stage" id="stage-1"><span>Stage 1</span><h2 class="stage-title">Problem discovery and truth-seeking</h2><p>Find out what is really true before deciding anything.</p></div>
+<section id="feynman">
+  <h2>Feynman's rules of thinking</h2>
+  <p class="book">Notes from <cite>Surely You're Joking, Mr. Feynman!</cite> (1985) and <cite>What Do You Care What Other People Think?</cite> (1988) by Richard Feynman with Ralph Leighton</p>
+  <p class="key"><mark>Understand things for yourself, and be honest about what you don't know.</mark> Both books are collections of stories, and the thinking rules come through the stories.</p>
+  <h3>Key ideas from the book</h3>
+  <ul class="ideas"><li><strong>Knowing the name isn't knowing the thing.</strong> As a boy, his father pointed out that you can learn a bird's name in every language and still know nothing about the bird. Watch what it does instead.</li><li><strong>Memorising isn't understanding.</strong> Teaching in Brazil, he met students who could recite definitions perfectly but didn't recognise the same idea when it was in front of them.</li><li><strong>Don't fool yourself.</strong> In "Cargo Cult Science", the last chapter, he describes work that copies the look of science without its honesty. Report what counts against you, not only what supports you.</li><li><strong>Play leads to discovery.</strong> Burned out, he decided to do physics just for fun. Working out the wobble of a plate thrown in a cafeteria led to the work he later won the Nobel prize for.</li><li><strong>Check things yourself.</strong> On a committee choosing school textbooks, he actually read them and found many were wrong. Some members had rated a book whose pages were blank.</li><li><strong>Test simply and directly.</strong> In the Challenger disaster inquiry, he dropped a piece of the seal rubber into iced water on live TV to show it lost its springiness in the cold.</li><li><strong>Stay curious about everything.</strong> Safecracking at Los Alamos, drumming, drawing: he learned by tinkering, not by being told.</li></ul>
+  <h3>How to use it</h3>
+  <ul><li>Use the Feynman technique: explain the idea in plain words, find where you stumble, go back to the source, simplify again.</li><li>Before trusting a report or a dashboard, ask: have I actually read it or checked it myself?</li><li>Look for one simple test that would show whether a claim is true.</li></ul>
+  <aside class="learn" aria-label="Learn more"><div><h4>Watch</h4><ul><li><a href="https://www.youtube.com/watch?v=m9NEkfS0ilY" target="_blank" rel="noopener">Feynman on knowing the name of something vs knowing something</a> <span>· short clip</span></li><li><a href="https://www.youtube.com/watch?v=_f-qkGJBPts" target="_blank" rel="noopener">How to Learn Faster with the Feynman Technique</a> <span>· Thomas Frank</span></li></ul></div><div><h4>Read</h4><ul><li><a href="https://calteches.library.caltech.edu/51/2/CargoCult.htm" target="_blank" rel="noopener">Cargo Cult Science</a> <span>· Feynman's 1974 Caltech talk, free</span></li><li><a href="https://fs.blog/feynman-learning-technique" target="_blank" rel="noopener">The Feynman Learning Technique</a> <span>· Farnam Street</span></li></ul></div></aside>
+</section>
+
+<section id="first-principles">
+  <h2>First-principles thinking</h2>
+  <p class="book">Notes from <cite>Think Like a Rocket Scientist</cite> (2020) by Ozan Varol</p>
+  <p class="key"><mark>Strip a problem down to what you know is true, then build it back up.</mark> Varol, who worked on a Mars rover mission, shows how rocket scientists' habits work in everyday life.</p>
+  <h3>Key ideas from the book</h3>
+  <ul class="ideas"><li><strong>Embrace uncertainty.</strong> Certainty is a feeling, not a fact. Progress happens at the edge of what you don't know.</li><li><strong>Reason from first principles.</strong> Separate real constraints from assumptions. Keep asking why until you reach something you know is true. Copying how others do it carries their mistakes with it.</li><li><strong>Run thought experiments.</strong> Test an idea in your head before spending money or time on it.</li><li><strong>Think in moonshots.</strong> Aiming for ten times better forces new approaches; aiming for ten percent better invites small tweaks.</li><li><strong>Reframe the question.</strong> The first way you state a problem is rarely the best. Ask what you are really trying to solve.</li><li><strong>Try to prove yourself wrong.</strong> Argue against your own idea before others do.</li><li><strong>Test as you fly.</strong> Test under real conditions. A test designed to pass teaches you nothing.</li><li><strong>Learn from failure, distrust success.</strong> Failure is information. Success hides problems, which is how small warning signs before disasters get ignored.</li></ul>
+  <h3>How to use it</h3>
+  <ul><li>List every assumption behind a decision and mark each one as fact, constraint or habit.</li><li>Ask: what would this look like if it had to be ten times better?</li><li>Balance it with Chesterton's fence: question everything, but find out why it exists before you throw it out.</li></ul>
+  <aside class="learn" aria-label="Learn more"><div><h4>Watch</h4><ul><li><a href="https://www.youtube.com/watch?v=grRlK2syqxQ" target="_blank" rel="noopener">Ozan Varol: Think Like a Rocket Scientist</a> <span>· author talk</span></li><li><a href="https://www.youtube.com/watch?v=HZRDUZuIKg4" target="_blank" rel="noopener">The Most Powerful Way to Think | First Principles</a></li></ul></div><div><h4>Read</h4><ul><li><a href="https://jamesclear.com/first-principles" target="_blank" rel="noopener">First Principles: Elon Musk on the Power of Thinking for Yourself</a> <span>· James Clear</span></li></ul></div></aside>
+</section>
+
+<section id="potato">
+  <h2>The potato paradox and number sense</h2>
+  <p class="book">Notes from <cite>Innumeracy</cite> (1988) by John Allen Paulos; the potato puzzle appears in his <cite>A Mathematician Reads the Newspaper</cite> (1995)</p>
+  <p class="key"><mark>Near 100%, a tiny change in a percentage can be a huge change in the whole.</mark> You have 100 kg of potatoes that are 99% water. They dry until they are 98% water. They now weigh 50 kg.</p>
+  <h3>Key ideas from the book</h3>
+  <ul class="ideas"><li><strong>Number blindness is common.</strong> Paulos argues that being bad with numbers is as widespread and costly as being bad with words, but people rarely admit it.</li><li><strong>Get a feel for size.</strong> Estimate, round and compare big numbers with things you know, so that a million and a billion feel different.</li><li><strong>Coincidences are normal.</strong> With enough people and events, unlikely things happen all the time. In a room of 23 people, it's more likely than not that two share a birthday.</li><li><strong>Accurate tests still mislead.</strong> A 99% accurate test for a rare condition produces mostly false alarms, because healthy people vastly outnumber sick ones.</li><li><strong>Always ask: percent of what?</strong> Percentages without a base hide the real size of a change.</li></ul>
+  <h3>The potato paradox, worked through</h3>
+  <div class="potato">
+    <div class="box"><div class="big">100 kg</div><small>99% water, 1 kg solid</small></div>
+    <div class="arrow" aria-hidden="true">&rarr;</div>
+    <div class="box"><div class="big">50 kg</div><small>98% water, still 1 kg solid</small></div>
+  </div>
+  <p><strong>Why:</strong> the solid part stays at 1 kg. At 99% water it is 1% of the total; at 98% water it is 2%. For 1 kg to be 2%, the total must be 50 kg. Doubling a small share halves the whole.</p>
+  <h3>How to use it</h3>
+  <ul><li>Uptime: going from 99% to 99.9% sounds tiny but cuts downtime from about 3.65 days a year to under 9 hours.</li><li>Success rates: falling from 99% to 98% doubles the failures.</li><li>Near 0% or 100%, turn percentages into counts and look at the small remainder.</li></ul>
+  <aside class="learn" aria-label="Learn more"><div><h4>Watch</h4><ul><li><a href="https://www.youtube.com/watch?v=RAGrBikLtTA" target="_blank" rel="noopener">The Potato Paradox</a> <span>· Vsauce2</span></li></ul></div><div><h4>Read</h4><ul><li><a href="https://en.wikipedia.org/wiki/Potato_paradox" target="_blank" rel="noopener">Potato paradox</a> <span>· Wikipedia</span></li></ul></div></aside>
+</section>
+
+<section id="decisions">
+  <h2>Metacognition: thinking about your thinking</h2>
+  <p class="book">Notes from <cite>Thinking in Bets</cite> (2018) by Annie Duke</p>
+  <p class="key"><mark>Every decision is a bet made with incomplete information.</mark> So judge a decision by how it was made, not by how it turned out. Duke is a former professional poker player.</p>
+  <h3>Key ideas from the book</h3>
+  <ul class="ideas"><li><strong>Life is poker, not chess.</strong> In chess everything is visible; in life, as in poker, information is hidden and luck plays a part.</li><li><strong>Avoid resulting.</strong> Judging a decision only by its outcome. The book opens with a famous American football call that was labelled the worst ever because it failed, even though the reasoning behind it was sound.</li><li><strong>Beliefs are bets.</strong> Asking yourself "Wanna bet?" makes you check how sure you really are.</li><li><strong>Think in percentages.</strong> Say "I'm 70% sure" instead of yes or no. Then you can update a little instead of flipping completely.</li><li><strong>Separate luck from skill.</strong> We credit our skill for wins and blame luck for losses. Be honest about which was which.</li><li><strong>Find a truth-seeking group.</strong> People who reward accuracy over agreement and challenge your reasoning.</li><li><strong>Travel in time.</strong> Ask how you'll feel in 10 minutes, 10 months and 10 years. Use pre-mortems, and commit in advance to avoid in-the-moment mistakes.</li></ul>
+  <h3>Five questions for any important thought</h3>
+  <ol class="list"><li>What exactly am I thinking? Say it in one sentence.</li><li>Where did it come from: evidence, habit, someone else, a feeling?</li><li>How sure am I, as a percentage?</li><li>What would prove me wrong?</li><li>Which lens am I missing?</li></ol>
+  <h3>How to use it</h3>
+  <ul><li>Keep a decision journal: the decision, your reasons, your confidence. Review it months later.</li><li>Slow down when you feel certain very fast, feel defensive, or everyone agrees instantly.</li><li>Learn how to learn: test yourself, space out reviews and explain ideas aloud.</li></ul>
+  <aside class="learn" aria-label="Learn more"><div><h4>Watch</h4><ul><li><a href="https://www.youtube.com/watch?v=uYNsSeYjkp4" target="_blank" rel="noopener">Thinking in Bets</a> <span>· Annie Duke, talk</span></li><li><a href="https://www.youtube.com/watch?v=O96fE1E-rf8" target="_blank" rel="noopener">Learning How to Learn</a> <span>· Barbara Oakley, TEDx</span></li></ul></div><div><h4>Read</h4><ul><li><a href="https://fs.blog/mental-models/" target="_blank" rel="noopener">Mental Models: The Best Way to Make Intelligent Decisions</a> <span>· Farnam Street</span></li></ul></div></aside>
+</section>
+<div class="stage" id="stage-2"><span>Stage 2</span><h2 class="stage-title">User behaviour and adoption</h2><p>Understand how real people decide, form habits and say yes.</p></div>
+<section id="behavioural">
+  <h2>Behavioural economics</h2>
+  <p class="book">Notes from <cite>Thinking, Fast and Slow</cite> (2011) by Daniel Kahneman</p>
+  <p class="key"><mark>Most judgements come from a fast, automatic mind that takes shortcuts, checked only now and then by a slower, lazier one.</mark> Kahneman won the Nobel prize in economics for this work with Amos Tversky.</p>
+  <h3>Key ideas from the book</h3>
+  <ul class="ideas"><li><strong>Two systems.</strong> System 1 is fast and automatic. System 2 is slow and effortful, and usually accepts System 1's answer. A bat and ball cost $1.10 and the bat costs $1 more: most people say the ball is 10 cents. It's 5.</li><li><strong>What you see is all there is.</strong> We build confident stories from whatever information is in front of us and rarely ask what's missing.</li><li><strong>Shortcuts.</strong> Anchoring (the first number sticks), availability (we judge how common something is by how easily examples come to mind), and ignoring base rates.</li><li><strong>Overconfidence and the planning fallacy.</strong> Plans assume the best case. Fix it with the outside view: how long did similar projects actually take?</li><li><strong>Loss aversion.</strong> We judge outcomes as gains or losses from a reference point, and losses feel about twice as strong as equal gains.</li><li><strong>Framing.</strong> "90% survive" and "10% die" are the same fact, yet people, doctors included, choose differently.</li><li><strong>Two selves.</strong> We remember experiences by their peak and their end, and mostly ignore how long they lasted.</li></ul>
+  <h3>Priming</h3>
+  <p>What you see or hear just before a decision shapes how you read the next thing: read "yellow" and you recognise "banana" faster. Simple word and image priming is well established. Many dramatic "social priming" findings failed when repeated, and in 2017 Kahneman said he had relied too much on small studies in that chapter.</p>
+  <h3>How to use it</h3>
+  <ul><li>Choose defaults carefully: most people keep whatever is preselected.</li><li>Show the anchor you want first, and frame choices honestly.</li><li>Before a big estimate, take the outside view and ask what information is missing.</li></ul>
+  <aside class="learn" aria-label="Learn more"><div><h4>Watch</h4><ul><li><a href="https://www.youtube.com/watch?v=CjVQJdIrDJ0" target="_blank" rel="noopener">Thinking, Fast and Slow</a> <span>· Daniel Kahneman, Talks at Google</span></li><li><a href="https://www.youtube.com/watch?v=dqxQ3E1bubI" target="_blank" rel="noopener">Behavioral Economics: Crash Course Economics #27</a></li><li><a href="https://www.youtube.com/watch?v=xNppieZG_c4" target="_blank" rel="noopener">Priming Psychology (Easiest Explanation)</a></li></ul></div><div><h4>Read</h4><ul><li><a href="https://www.youtube.com/playlist?list=PLRk6tqWzeieXh4Om55MGJ0kUI65g3jTNR" target="_blank" rel="noopener">A Beginner's Guide to Irrational Behavior</a> <span>· Dan Ariely, free course videos</span></li></ul></div></aside>
+</section>
+
+<section id="habits">
+  <h2>Habits, patterns and environment</h2>
+  <p class="book">Notes from <cite>Atomic Habits</cite> (2018) by James Clear</p>
+  <p class="key"><mark>Results come from systems, not goals.</mark> Change your environment and your small daily habits, and behaviour follows.</p>
+  <h3>Key ideas from the book</h3>
+  <ul class="ideas"><li><strong>Small habits compound.</strong> Getting 1% better every day makes you about 37 times better over a year. Results lag, so early effort feels wasted.</li><li><strong>Systems beat goals.</strong> Winners and losers often share the same goals. What differs is the daily system.</li><li><strong>Habits shape identity.</strong> Focus on who you want to become: "I'm not a smoker" is stronger than "I'm trying to quit".</li><li><strong>The habit loop.</strong> Cue, craving, response, reward.</li><li><strong>Four laws to build a habit.</strong> Make it obvious, attractive, easy and satisfying. To break one, make it invisible, unattractive, difficult and unsatisfying.</li><li><strong>Design the environment.</strong> It's easier to avoid temptation than to resist it. Remove the cues for bad habits and put the cues for good ones in plain sight.</li><li><strong>Small tactics.</strong> Stack a new habit onto an existing one, start with a two-minute version, and never miss twice in a row.</li></ul>
+  <h3>Seeing the pattern: an example</h3>
+  <div class="steps">
+    <div><b>Event</b><span>"I had a cigarette."</span></div>
+    <div><b>Pattern</b><span>Four or five a day, at the same moments: after coffee, after stress, with certain people.</span></div>
+    <div><b>Structure</b><span>Cue, routine, reward. Withdrawal adds a balancing loop that pulls back to the usual level.</span></div>
+    <div><b>Mental model</b><span>"Smoking is how I take a break."</span></div>
+  </div>
+  <p>Quitting smoking is hard because the habit is held in place by a whole system: cues, routines, people, places and withdrawal. For a better diet, check your environment first: what's in the kitchen and what's easiest to grab when tired.</p>
+  <h3>How to use it</h3>
+  <ul><li>Count, don't judge: note when a behaviour happens. Timing and triggers reveal the pattern.</li><li>In products, make the right action the obvious, easy default and remove friction from the first step.</li><li>Watch out: people see patterns in randomness. Check enough examples first.</li></ul>
+  <aside class="learn" aria-label="Learn more"><div><h4>Watch</h4><ul><li><a href="https://www.youtube.com/watch?v=U_nzqnXWvSo" target="_blank" rel="noopener">Atomic Habits: How to Get 1% Better Every Day</a> <span>· James Clear, talk</span></li><li><a href="https://www.youtube.com/watch?v=PZ7lDrwYdZc" target="_blank" rel="noopener">Atomic Habits summary</a> <span>· animated</span></li></ul></div></aside>
+</section>
+
+<section id="sales">
+  <h2>Sales psychology and influence</h2>
+  <p class="book">Notes from <cite>Influence: The Psychology of Persuasion</cite> (1984, expanded edition 2021) by Robert Cialdini</p>
+  <p class="key"><mark>People often say yes on autopilot, triggered by a few reliable shortcuts.</mark> Cialdini spent years undercover in sales and fundraising jobs to see these shortcuts in action.</p>
+  <h3>Key ideas from the book</h3>
+  <ul class="ideas"><li><strong>Reciprocity.</strong> A gift, even an unwanted one, creates a sense of obligation. A big request that is refused makes a smaller follow-up feel like a concession.</li><li><strong>Commitment and consistency.</strong> Small commitments, especially written or public ones, grow. Homeowners who agreed to a tiny safety sign were far more likely to accept a huge one later.</li><li><strong>Social proof.</strong> When unsure, we copy people like us. It's why canned laughter works.</li><li><strong>Liking.</strong> We say yes to people we like: similar, friendly, complimentary, connected to things we like.</li><li><strong>Authority.</strong> Titles, uniforms and expertise trigger obedience, sometimes far too much.</li><li><strong>Scarcity.</strong> Things feel more valuable when they're rare, newly rare, or competed for.</li><li><strong>Unity.</strong> Added in 2021: shared identity. "We" persuades more than "you".</li><li><strong>Defend yourself.</strong> When you notice a principle being faked, such as invented urgency or fake reviews, walk away.</li></ul>
+  <h3>How to use it</h3>
+  <ul><li>Use social proof and authority honestly: real customers, real results.</li><li>Lower the buyer's risk: trials, guarantees, easy exits.</li><li>Fake urgency wins one sale and loses trust, referrals and repeat business.</li></ul>
+  <aside class="learn" aria-label="Learn more"><div><h4>Watch</h4><ul><li><a href="https://www.youtube.com/watch?v=cFdCzN7RYbw" target="_blank" rel="noopener">Science of Persuasion</a> <span>· animated, narrated by Robert Cialdini</span></li><li><a href="https://www.youtube.com/watch?v=GPVkuPT9WFI" target="_blank" rel="noopener">Influence: animated summary</a></li></ul></div></aside>
+</section>
+<div class="stage" id="stage-3"><span>Stage 3</span><h2 class="stage-title">Product architecture and prioritisation</h2><p>See the system, predict its behaviour and push where it counts.</p></div>
+<section id="systems">
+  <h2>Systems thinking</h2>
+  <p class="book">Notes from <cite>The Fifth Discipline</cite> (1990) by Peter Senge</p>
+  <p class="key"><mark>Problems that keep coming back are produced by structure.</mark> Look beneath the events for the patterns, and beneath the patterns for the structure.</p>
+  <h3>Key ideas from the book</h3>
+  <ul class="ideas"><li><strong>Five disciplines.</strong> A learning organisation needs personal mastery, mental models, shared vision, team learning, and systems thinking, the fifth, which ties the others together.</li><li><strong>Three levels of explanation.</strong> Events (what happened), patterns (what keeps happening) and structure (why it happens). Only structure lets you change the outcome. This is often drawn as an iceberg.</li><li><strong>The Beer Game.</strong> Players running a simulated supply chain create wild swings in orders even when customer demand barely changes. The cause is delays and each player's narrow view, not bad people.</li><li><strong>Learning disabilities.</strong> "I am my job", "the enemy is out there", fixating on events, and not noticing slow, gradual threats (the boiled frog).</li><li><strong>Archetypes.</strong> Recurring structures such as Limits to Growth and Shifting the Burden. Learn them and you start seeing them everywhere.</li></ul>
+  <h3>How to use it</h3>
+  <ul><li>When a problem repeats, ask what structure keeps producing it.</li><li>Draw the causal loops before proposing a fix.</li><li>Stop looking for someone to blame; look for what made the mistake likely.</li></ul>
+  <aside class="learn" aria-label="Learn more"><div><h4>Watch</h4><ul><li><a href="https://youtube.com/watch?v=eXdzKBWDraM" target="_blank" rel="noopener">Peter Senge: Introduction to Systems Thinking</a> <span>· author talk</span></li><li><a href="https://www.youtube.com/watch?v=9I5YvLm5KXI" target="_blank" rel="noopener">The Iceberg Model for Systems Thinkers</a></li></ul></div></aside>
+</section>
+
+<section id="stocks">
+  <h2>Stocks and flows</h2>
+  <p class="book">Notes from <cite>Thinking in Systems: A Primer</cite> (2008) by Donella Meadows</p>
+  <p class="key"><mark>A system's behaviour comes from inside it, and the simplest structure is a stock with its flows.</mark> Meadows opens the book with a Slinky: shake it from above and it bounces because of how it's built, not because of your hand.</p>
+  <h3>Key ideas from the book</h3>
+  <ul class="ideas"><li><strong>What a system is.</strong> Elements, the connections between them, and a purpose. The purpose matters most and the elements least, even though elements are the easiest to see.</li><li><strong>Stocks.</strong> Anything that builds up: water in a bath, customers, money, trust, a backlog.</li><li><strong>Flows.</strong> The rates that fill a stock (inflow) or drain it (outflow).</li><li><strong>Stocks change slowly.</strong> They change only through their flows, so they act as buffers and give a system momentum.</li><li><strong>Stocks decouple flows.</strong> A reservoir lets water come in and go out at different rates. Inventory does the same for production and sales.</li></ul>
+  <div class="flow">
+    <div><b>Inflow</b><span>New customers per month</span></div>
+    <div class="stock"><b>Stock</b><span>Active customers</span></div>
+    <div><b>Outflow</b><span>Customers lost per month</span></div>
+  </div>
+  <h3>How to use it</h3>
+  <ul><li>If inflow is bigger than outflow, the stock grows, even while inflow is falling.</li><li>Plugging the outflow is often easier than speeding up the inflow.</li><li>Expect stocks like trust or technical debt to take a long time to build or pay down.</li></ul>
+  <aside class="learn" aria-label="Learn more"><div><h4>Watch</h4><ul><li><a href="https://www.youtube.com/watch?v=Wgt7QcayA6U" target="_blank" rel="noopener">Thinking in Systems by Donella Meadows: 13 Minute Summary</a></li><li><a href="https://www.youtube.com/watch?v=X8RrWXnpGhk" target="_blank" rel="noopener">Systems Mapping: The Basics</a> <span>· stocks and flows</span></li></ul></div><div><h4>Read</h4><ul><li><a href="https://www.climateinteractive.org/the-climate-leader/stocks-and-flows" target="_blank" rel="noopener">Stocks and Flows: the bathtub lesson</a> <span>· Climate Interactive</span></li></ul></div></aside>
+</section>
+
+<section id="reinforcing">
+  <h2>Reinforcing loops</h2>
+  <p class="book">Notes from <cite>Thinking in Systems</cite> by Donella Meadows</p>
+  <p class="key"><mark>Change that feeds on itself: more leads to more, or less to less.</mark></p>
+  <h3>Key ideas from the book</h3>
+  <ul class="ideas"><li><strong>They create exponential growth or collapse.</strong> Interest on savings, population growth, word of mouth, and death spirals all work this way.</li><li><strong>Doubling time.</strong> Something growing at a steady rate doubles in roughly 72 divided by the growth rate: about 10 years at 7% a year.</li><li><strong>Growth always meets a limit.</strong> Every reinforcing loop eventually runs into a balancing loop, often from a resource that runs out.</li><li><strong>Loops take turns.</strong> A system's behaviour changes when a different loop becomes dominant, which is why growth suddenly flattens.</li></ul>
+  <h3>How to use it</h3>
+  <ul><li>Find the loop you want to start, and the one running backwards that you need to stop.</li><li>Example: happy users tell friends, which brings more users and feedback, which improves the product. Outages run the same loop in reverse.</li><li>Ask early what limit the growth will hit.</li></ul>
+  <aside class="learn" aria-label="Learn more"><div><h4>Watch</h4><ul><li><a href="https://www.youtube.com/watch?v=n3ixl_LH8u4" target="_blank" rel="noopener">Understanding Feedback Loops: Reinforcement vs. Balancing</a></li><li><a href="https://www.youtube.com/watch?v=hdGxIameiM8" target="_blank" rel="noopener">Systems Thinking: Reinforcing Loop</a> <span>· everyday examples</span></li></ul></div></aside>
+</section>
+
+<section id="balancing">
+  <h2>Balancing loops and delays</h2>
+  <p class="book">Notes from <cite>Thinking in Systems</cite> by Donella Meadows</p>
+  <p class="key"><mark>Balancing loops resist change; delays make them overshoot.</mark></p>
+  <h3>Key ideas from the book</h3>
+  <ul class="ideas"><li><strong>Balancing loops seek a goal.</strong> Like a thermostat, the system compares where it is with a target and acts to close the gap. They create stability.</li><li><strong>Delays cause oscillation.</strong> Meadows' car dealer example: the dealer adjusts orders to match sales, but the delays in noticing, deciding and delivery make the stock swing up and down.</li><li><strong>Faster isn't always better.</strong> In that example, reacting faster made the swings worse. Reacting more slowly calmed them.</li><li><strong>Bounded rationality.</strong> Each person acts sensibly on what they can see, yet the whole system behaves badly.</li><li><strong>Resistance means a goal.</strong> If something won't budge however hard you push, a balancing loop is defending a goal. Find it.</li></ul>
+  <h3>How to use it</h3>
+  <ul><li>Before reacting to a signal, ask how old it is.</li><li>Make smaller moves and wait for the effect, or shorten the delay itself.</li><li>Example: hiring for this quarter's spike means new people arrive after the spike has passed.</li></ul>
+  <aside class="learn" aria-label="Learn more"><div><h4>Watch</h4><ul><li><a href="https://www.youtube.com/watch?v=WvP6o2atESQ" target="_blank" rel="noopener">Balancing loops and time delays</a> <span>· short lesson</span></li><li><a href="https://www.youtube.com/watch?v=VVxMMhSgSE8" target="_blank" rel="noopener">Balancing and reinforcing loops</a> <span>· causal loop tutorial</span></li></ul></div></aside>
+</section>
+
+<section id="second-order">
+  <h2>Second-order thinking</h2>
+  <p class="book">Notes from <cite>The Great Mental Models, Volume 1</cite> (2019) by Shane Parrish and Rhiannon Beaubien</p>
+  <p class="key"><mark>Keep asking "and then what?"</mark> First-order effects happen straight away; second-order effects happen because of them; third-order effects are where the surprises are.</p>
+  <h3>Key ideas from the book</h3>
+  <ul class="ideas"><li><strong>A toolkit of general models.</strong> The book covers the map is not the territory, circle of competence, first principles, thought experiments, second-order thinking, probabilistic thinking, inversion, Occam's razor and Hanlon's razor.</li><li><strong>Consequences have consequences.</strong> Most bad decisions only look good at first order.</li><li><strong>Two big uses.</strong> Choosing long-term benefits over quick wins, and making stronger arguments by showing you've thought through the knock-on effects.</li><li><strong>Don't overdo it.</strong> You can't trace every ripple. Focus on the most likely effects, or you'll never decide.</li></ul>
+  <h3>Example: a city makes buses free</h3>
+  <div class="flow"><div><b>First order</b><span>More people ride the bus.</span></div><div><b>Second order</b><span>Buses get crowded; fewer people drive; traffic eases.</span></div><div><b>Third order</b><span>Shops on bus routes gain customers; the city needs more buses and a new way to pay for them.</span></div></div>
+  <h3>How to use it</h3>
+  <ul><li>Ask "and then what?" at least twice.</li><li>Check different time frames: 10 minutes, 10 months, 10 years.</li><li>Go through each group affected, one at a time.</li></ul>
+  <aside class="learn" aria-label="Learn more"><div><h4>Watch</h4><ul><li><a href="https://www.youtube.com/watch?v=UXhOT4eED0o" target="_blank" rel="noopener">Second-Order Thinking Explained</a></li></ul></div><div><h4>Read</h4><ul><li><a href="https://fs.blog/second-order-thinking/" target="_blank" rel="noopener">Second-Order Thinking: What Smart People Use to Outperform</a> <span>· Farnam Street</span></li></ul></div></aside>
+</section>
+
+<section id="leverage">
+  <h2>Leverage</h2>
+  <p class="book">Notes from <cite>Thinking in Systems</cite> by Donella Meadows, and her essay "Leverage Points: Places to Intervene in a System" (1997)</p>
+  <p class="key"><mark>Leverage is a big result from a small, well-placed effort.</mark> The places people push first are usually the weakest.</p>
+  <h3>Key ideas from the book</h3>
+  <ul class="ideas"><li><strong>Leverage points are counterintuitive.</strong> People often find the right lever and then push it in the wrong direction.</li><li><strong>Numbers are weakest.</strong> Changing a target or budget is easy and rarely changes how a system behaves.</li><li><strong>Information is surprisingly strong.</strong> Showing a number to the people who cause it can change behaviour without any new rule.</li><li><strong>Goals and mindsets are strongest.</strong> Change what the system is for, and everything else rearranges around it.</li></ul>
+  <h3>Meadows' twelve leverage points, weakest to strongest</h3>
+  <ol class="list lev">
+    <li>Numbers: budgets, targets, subsidies, standards.</li>
+    <li>The size of buffers and stocks compared with their flows.</li>
+    <li>The physical structure of stocks and flows.</li>
+    <li>The length of delays.</li>
+    <li>The strength of balancing loops.</li>
+    <li>The strength of reinforcing loops.</li>
+    <li>Who gets what information, and when.</li>
+    <li>The rules: incentives, punishments, constraints.</li>
+    <li>The power to change or self-organise the structure.</li>
+    <li>The goals of the system.</li>
+    <li>The mindset or paradigm the system comes from.</li>
+    <li>The ability to step outside any one paradigm.</li>
+  </ol>
+  <h3>How to use it</h3>
+  <ul><li>Ask which input, if it moved, would move everything downstream.</li><li>High-leverage work multiplies others: a clear decision, a document that stops repeated questions, something built once that many people reuse.</li><li>Inputs tell you where the flows are; leverage tells you which one to push.</li></ul>
+  <aside class="learn" aria-label="Learn more"><div><h4>Watch</h4><ul><li><a href="https://www.youtube.com/watch?v=VvrUt9zYxKk" target="_blank" rel="noopener">Leverage Points: Places to Intervene in a System</a></li></ul></div><div><h4>Read</h4><ul><li><a href="https://donellameadows.org/archives/leverage-points-places-to-intervene-in-a-system/" target="_blank" rel="noopener">Leverage Points: Places to Intervene in a System</a> <span>· Donella Meadows, free essay</span></li></ul></div></aside>
+</section>
+
+<section id="inputs">
+  <h2>Input metrics: work on the inflows</h2>
+  <p class="book">Notes from <cite>Working Backwards</cite> (2021) by Colin Bryar and Bill Carr</p>
+  <p class="key"><mark>You can't move a result directly; you can only change what feeds it.</mark> Bryar and Carr were long-time Amazon executives, and the book explains how Amazon runs.</p>
+  <h3>Key ideas from the book</h3>
+  <ul class="ideas"><li><strong>Controllable inputs versus outputs.</strong> Outputs like revenue are what you want, but you can't change them this week. Inputs like selection, price and delivery speed are what the team controls.</li><li><strong>The first input is usually wrong.</strong> Amazon first tracked the number of product pages. That grew without lifting sales, so they refined it until it measured whether items people viewed were in stock and ready to ship.</li><li><strong>The weekly business review.</strong> Leaders go through the input metrics every week to catch problems early.</li><li><strong>Work backwards from the customer.</strong> Write the press release and FAQ before building anything.</li><li><strong>Narratives, not slides.</strong> Six-page written memos, read silently at the start of meetings, force clearer thinking.</li><li><strong>Single-threaded leaders.</strong> One person owns one thing completely, without competing priorities.</li></ul>
+  <h3>Example input matrix</h3>
+  <div class="scroll"><table class="stack">
+    <thead><tr><th>Output</th><th>Inputs that grow it</th><th>Inputs that protect it</th><th>Signal to watch weekly</th></tr></thead>
+    <tbody>
+      <tr><td data-l="Output">Customers</td><td data-l="Grow">Sign-ups; share who finish onboarding</td><td data-l="Protect">Weekly active users; unresolved complaints</td><td data-l="Weekly signal">Share of new customers active in week 2</td></tr>
+      <tr><td data-l="Output">Fitness</td><td data-l="Grow">Workouts done; hours slept</td><td data-l="Protect">Missed sessions; injuries</td><td data-l="Weekly signal">Workouts per week</td></tr>
+      <tr><td data-l="Output">Savings</td><td data-l="Grow">Money set aside automatically</td><td data-l="Protect">Impulse buys; unused subscriptions</td><td data-l="Weekly signal">Monthly savings rate</td></tr>
+      <tr><td data-l="Output">Knowledge</td><td data-l="Grow">Pages read; ideas explained aloud</td><td data-l="Protect">Forgetting, from no review</td><td data-l="Weekly signal">Review sessions per week</td></tr>
+    </tbody>
+  </table></div>
+  <h3>How to use it</h3>
+  <ul><li>Name the output you care about, then map what flows in and out.</li><li>Pick three to five inputs you can change in a week or two, and track them weekly.</li><li>Check monthly that the output followed. If it didn't, choose a better input.</li></ul>
+  <aside class="learn" aria-label="Learn more"><div><h4>Watch</h4><ul><li><a href="https://www.youtube.com/watch?v=aAkkoOsBomA" target="_blank" rel="noopener">Colin Bryar on the Practice of Amazon's Weekly Business Review</a></li></ul></div><div><h4>Read</h4><ul><li><a href="https://commoncog.com/the-amazon-weekly-business-review/" target="_blank" rel="noopener">The Amazon Weekly Business Review</a> <span>· Commoncog</span></li><li><a href="https://holistics.io/blog/obsess-over-controllable-input-metrics" target="_blank" rel="noopener">Obsess Over Controllable Input Metrics</a> <span>· Holistics</span></li></ul></div></aside>
+</section>
+
+<section id="principles">
+  <h2>Principles and traps of systems</h2>
+  <p class="book">Notes from <cite>Thinking in Systems</cite> by Donella Meadows and <cite>The Fifth Discipline</cite> by Peter Senge</p>
+  <p class="key"><mark>Same structure, same results, whoever is inside it.</mark> These rules describe how any system behaves: a team, a market, a body, a city.</p>
+  <h3>Key ideas from the book</h3>
+  <ul class="ideas"><li><strong>Why systems work well.</strong> Resilience (backups and slack), self-organisation (they create new structure) and hierarchy (smaller systems serving bigger ones).</li><li><strong>Why they surprise us.</strong> Delays, nonlinear effects, the boundaries we draw, limiting factors and bounded rationality.</li><li><strong>How to live with them.</strong> Meadows advises watching how a system behaves before changing it, sharing information widely, and paying attention to what matters, not only what's easy to count.</li></ul>
+  <h3>Meadows' eight system traps, and the way out</h3>
+  <div class="scroll"><table class="stack">
+    <thead><tr><th>Trap</th><th>What happens</th><th>Way out</th></tr></thead>
+    <tbody>
+      <tr><td data-l="Trap">Policy resistance</td><td data-l="What happens">Each side pulls toward its own goal, so nothing changes.</td><td data-l="Way out">Stop pulling; find a goal everyone shares.</td></tr>
+      <tr><td data-l="Trap">Tragedy of the commons</td><td data-l="What happens">A shared resource is overused because no one feels the cost.</td><td data-l="Way out">Make users feel the cost, or regulate access.</td></tr>
+      <tr><td data-l="Trap">Drift to low performance</td><td data-l="What happens">Standards slip as people measure against recent bad results.</td><td data-l="Way out">Keep standards fixed, set by the best results.</td></tr>
+      <tr><td data-l="Trap">Escalation</td><td data-l="What happens">Each side tries to outdo the other, without limit.</td><td data-l="Way out">Refuse to compete, or negotiate a stop.</td></tr>
+      <tr><td data-l="Trap">Success to the successful</td><td data-l="What happens">Winners get the means to keep winning.</td><td data-l="Way out">Level the field for others.</td></tr>
+      <tr><td data-l="Trap">Shifting the burden</td><td data-l="What happens">A quick fix hides the problem and weakens the system's own ability to cope.</td><td data-l="Way out">Fix the underlying ability, then remove the crutch.</td></tr>
+      <tr><td data-l="Trap">Rule beating</td><td data-l="What happens">People follow the letter of a rule, not its purpose.</td><td data-l="Way out">Redesign rules around their purpose.</td></tr>
+      <tr><td data-l="Trap">Seeking the wrong goal</td><td data-l="What happens">The system optimises a measure, not the real aim.</td><td data-l="Way out">Measure what you actually want.</td></tr>
+    </tbody>
+  </table></div>
+  <h3>Principles every system follows</h3>
+  <div class="scroll"><table class="stack">
+    <thead><tr><th>Principle</th><th>What it means</th><th>Example</th></tr></thead>
+    <tbody>
+      <tr class="group"><td colspan="3">Structure</td></tr>
+      <tr><td data-l="Principle">Structure drives behaviour</td><td data-l="Meaning">The same structure produces the same results, whoever is in it.</td><td data-l="Example">Replacing people rarely fixes a recurring problem; changing incentives does.</td></tr>
+      <tr><td data-l="Principle">Results reveal design</td><td data-l="Meaning">Every system is perfectly designed to get the results it gets.</td><td data-l="Example">If work keeps piling up, the process is producing the pile.</td></tr>
+      <tr><td data-l="Principle">Purpose shows in behaviour</td><td data-l="Meaning">A system's real goal is what it does, not what it says.</td><td data-l="Example">The stated goal is quality; speed is rewarded; you get speed.</td></tr>
+      <tr><td data-l="Principle">Emergence</td><td data-l="Meaning">The whole does things no single part does.</td><td data-l="Example">Traffic jams, culture and market prices belong to no one.</td></tr>
+      <tr><td data-l="Principle">Interdependence</td><td data-l="Meaning">Change one part and others shift. You can never do just one thing.</td><td data-l="Example">A price change affects demand, support and reputation.</td></tr>
+      <tr><td data-l="Principle">Boundaries are chosen</td><td data-l="Meaning">Where you draw the edge decides what you can see.</td><td data-l="Example">Optimising one team's number can hurt the whole.</td></tr>
+      <tr class="group"><td colspan="3">Dynamics</td></tr>
+      <tr><td data-l="Principle">Stocks and flows</td><td data-l="Meaning">Stocks change only through flows, so they change slowly.</td><td data-l="Example">Trust builds and drains over time, not overnight.</td></tr>
+      <tr><td data-l="Principle">Feedback</td><td data-l="Meaning">Reinforcing loops amplify; balancing loops stabilise.</td><td data-l="Example">Word of mouth compounds; capacity caps growth.</td></tr>
+      <tr><td data-l="Principle">Delays</td><td data-l="Meaning">Cause and effect are apart in time, which causes overshoot.</td><td data-l="Example">Building for today's demand arrives too late.</td></tr>
+      <tr><td data-l="Principle">Nonlinearity</td><td data-l="Meaning">Effects aren't proportional; thresholds and tipping points exist.</td><td data-l="Example">A little slower is fine; twice as slow and people leave.</td></tr>
+      <tr><td data-l="Principle">Limiting factor</td><td data-l="Meaning">Growth is set by the scarcest input. Fix it and another becomes the limit.</td><td data-l="Example">Faster sales just moves the bottleneck to delivery.</td></tr>
+      <tr><td data-l="Principle">Bounded rationality</td><td data-l="Meaning">Each person acts sensibly on what they can see, yet the whole goes wrong.</td><td data-l="Example">Every team hits its goals; the customer's journey still breaks.</td></tr>
+      <tr class="group"><td colspan="3">Health and change</td></tr>
+      <tr><td data-l="Principle">Resilience</td><td data-l="Meaning">Systems survive through backups and slack, not efficiency.</td><td data-l="Example">A team with no slack breaks at the first shock.</td></tr>
+      <tr><td data-l="Principle">Self-organisation</td><td data-l="Meaning">Systems create new structure and learn.</td><td data-l="Example">People invent workarounds; they are signals.</td></tr>
+      <tr><td data-l="Principle">Hierarchy</td><td data-l="Meaning">Systems nest inside systems; parts should serve the whole.</td><td data-l="Example">Team goals should add up to the organisation's goal.</td></tr>
+      <tr><td data-l="Principle">Requisite variety</td><td data-l="Meaning">A controller needs as many responses as the situations it faces.</td><td data-l="Example">A script with three answers can't handle fifty problems.</td></tr>
+      <tr><td data-l="Principle">Gall's law</td><td data-l="Meaning">Complex systems that work grew from simple ones that worked.</td><td data-l="Example">Start simple; don't design the big version up front.</td></tr>
+      <tr><td data-l="Principle">Policy resistance</td><td data-l="Meaning">Push on a system and it pushes back.</td><td data-l="Example">Rules create workarounds; change the incentive instead.</td></tr>
+      <tr class="group"><td colspan="3">Senge's laws</td></tr>
+      <tr><td data-l="Principle">Yesterday's solutions</td><td data-l="Meaning">Today's problems come from yesterday's solutions.</td><td data-l="Example">Last year's quick fix is this year's mess.</td></tr>
+      <tr><td data-l="Principle">Better before worse</td><td data-l="Meaning">Fixes often help briefly, then make things worse.</td><td data-l="Example">Discounts lift sales, then teach buyers to wait.</td></tr>
+      <tr><td data-l="Principle">Faster is slower</td><td data-l="Meaning">Every system has a best pace.</td><td data-l="Example">Rushing creates rework that slows everything.</td></tr>
+      <tr><td data-l="Principle">The cure can be worse</td><td data-l="Meaning">Help can create dependence on the helper.</td><td data-l="Example">Doing tasks for people means they never learn.</td></tr>
+      <tr><td data-l="Principle">Leverage is hidden</td><td data-l="Meaning">Small, well-placed changes beat big ones, but are rarely obvious.</td><td data-l="Example">Showing a number to the people who cause it.</td></tr>
+      <tr><td data-l="Principle">No blame</td><td data-l="Meaning">You and the cause are part of the same system.</td><td data-l="Example">Ask what made the mistake likely.</td></tr>
+    </tbody>
+  </table></div>
+  <h3>How to use it</h3>
+  <ul><li>When something keeps going wrong, match it to a trap and try the way out.</li><li>Use Senge's laws as a checklist before any big fix.</li></ul>
+  <aside class="learn" aria-label="Learn more"><div><h4>Watch</h4><ul><li><a href="https://www.youtube.com/watch?v=BYSFvq8sr7A" target="_blank" rel="noopener">Thinking in Systems, Ch. 5: System Traps</a></li><li><a href="https://www.youtube.com/watch?v=xbkpr0plpvw" target="_blank" rel="noopener">Understanding Systems Thinking: Insights from Peter Senge</a> <span>· the eleven laws</span></li></ul></div></aside>
+</section>
+<div class="stage" id="stage-4"><span>Stage 4</span><h2 class="stage-title">Shipping, legacy and scaling</h2><p>Build things that survive failure, history, organisations and change.</p></div>
+<section id="murphy">
+  <h2>Murphy's law</h2>
+  <p class="book">Notes from <cite>The Checklist Manifesto</cite> (2009) by Atul Gawande</p>
+  <p class="key"><mark>Anything that can go wrong will go wrong, so design work that catches mistakes before they cause harm.</mark> The law is named after Captain Edward Murphy, an engineer on US Air Force rocket-sled tests in 1949. Gawande, a surgeon, shows the simplest defence.</p>
+  <h3>Key ideas from the book</h3>
+  <ul class="ideas"><li><strong>Two kinds of failure.</strong> Ignorance (we don't know enough) and ineptitude (we know, but fail to apply it). Today most failures are the second kind.</li><li><strong>Experts forget simple steps.</strong> The more complex the work, the easier it is to skip something obvious under pressure.</li><li><strong>Aviation's lesson.</strong> After an advanced bomber prototype crashed in 1935 because pilots missed a step, the fix wasn't more training; it was a checklist.</li><li><strong>Medicine's proof.</strong> A short checklist for inserting central lines cut hospital infections sharply. A WHO surgical checklist he helped create reduced complications by about a third and deaths by almost half in its first trial.</li><li><strong>Good checklists are short.</strong> Five to nine critical items, at clear pause points, in simple words. Either do-then-confirm or read-then-do.</li><li><strong>Checklists also force communication.</strong> Making team members introduce themselves and say their concerns catches problems no single person would.</li></ul>
+  <h3>How to use it</h3>
+  <ul><li>Write a short release checklist of the steps that cause the worst failures when skipped.</li><li>Run a pre-mortem: imagine it has failed and ask why.</li><li>Design the recovery path first, and remove single points of failure.</li></ul>
+  <div class="note"><b>Related laws:</b> Sod's law says it goes wrong at the worst moment. Hofstadter's law says it always takes longer than you expect, even when you allow for Hofstadter's law.</div>
+  <aside class="learn" aria-label="Learn more"><div><h4>Watch</h4><ul><li><a href="https://www.youtube.com/watch?v=9gLFJOW0b4M" target="_blank" rel="noopener">Checklist Manifesto</a> <span>· Atul Gawande</span></li><li><a href="https://www.youtube.com/watch?v=Arik2-ndPpc" target="_blank" rel="noopener">How Rocket Sled Tests Gave Birth to Murphy's Law</a></li></ul></div><div><h4>Read</h4><ul><li><a href="https://en.wikipedia.org/wiki/Murphy%27s_law" target="_blank" rel="noopener">Murphy's law</a> <span>· Wikipedia</span></li></ul></div></aside>
+</section>
+
+<section id="chesterton">
+  <h2>Chesterton's fence</h2>
+  <p class="book">Notes from <cite>Seeing Like a State</cite> (1998) by James C. Scott</p>
+  <p class="key"><mark>Don't remove a fence until you know why it was put up.</mark> G. K. Chesterton made the point in 1929. Scott's book shows what happens when planners ignore it on a grand scale.</p>
+  <h3>Key ideas from the book</h3>
+  <ul class="ideas"><li><strong>Planners simplify to see.</strong> States make the world "legible" with maps, standard measures, surnames and grids, so it can be counted and controlled.</li><li><strong>Simplified plans can fail badly.</strong> German scientific forestry replaced mixed forests with neat rows of one tree. The first crop thrived; the next generation sickened, because the plan ignored everything the old forest did that no one had measured.</li><li><strong>Top-down redesigns.</strong> Planned cities and forced farm collectivisation failed for the same reason: they removed arrangements whose purpose the planners didn't understand.</li><li><strong>Local know-how matters.</strong> Scott calls practical, local knowledge "metis": knowledge gained by doing, which never shows up in the plan.</li><li><strong>His four rules.</strong> Take small steps, prefer changes you can reverse, plan for surprises, and plan for people's ingenuity.</li></ul>
+  <h3>How to use it</h3>
+  <ul><li>Before removing a rule, process or feature, find out who added it and why.</li><li>If the reason is gone, remove it. If you can't find out, remove it in a way you can undo, and watch.</li><li>Don't use it as an excuse never to change: understand first, then decide.</li></ul>
+  <aside class="learn" aria-label="Learn more"><div><h4>Watch</h4><ul><li><a href="https://www.youtube.com/watch?v=fnPSEFUmh9A" target="_blank" rel="noopener">Seeing Like a State (James C. Scott)</a> <span>· summary</span></li><li><a href="https://www.youtube.com/watch?v=qPGbl2gxGqI" target="_blank" rel="noopener">Chesterton Fence: Don't Destroy What You Don't Understand!</a></li></ul></div><div><h4>Read</h4><ul><li><a href="https://fs.blog/chestertons-fence/" target="_blank" rel="noopener">Chesterton's Fence: A Lesson in Thinking</a> <span>· Farnam Street</span></li></ul></div></aside>
+</section>
+
+<section id="conway">
+  <h2>Conway's law</h2>
+  <p class="book">Notes from <cite>Team Topologies</cite> (2019) by Matthew Skelton and Manuel Pais</p>
+  <p class="key"><mark>Organisations build systems that mirror how their teams communicate.</mark> Melvin Conway observed this in 1968. Team Topologies turns it into a way to design teams on purpose.</p>
+  <h3>Key ideas from the book</h3>
+  <ul class="ideas"><li><strong>Use the law deliberately.</strong> The inverse Conway manoeuvre: design your teams around the system you want, and the system will follow.</li><li><strong>Four team types.</strong> Stream-aligned teams own a flow of work end to end. Platform teams provide shared services. Enabling teams coach others. Complicated-subsystem teams own specialist parts.</li><li><strong>Three ways to interact.</strong> Collaborating closely, providing something as a service, or facilitating. Each has a cost; choose on purpose.</li><li><strong>Respect cognitive load.</strong> A team can only own as much as it can understand. Overloaded teams produce tangled systems.</li><li><strong>Build the thinnest platform.</strong> Shared platforms should be as small as possible while still removing work from other teams.</li></ul>
+  <h3>How to use it</h3>
+  <ul><li>When a product feels fragmented, look at the team structure before the design.</li><li>Before a reorganisation, ask what system the new structure will produce.</li><li>Give shared capabilities a team that owns them.</li></ul>
+  <aside class="learn" aria-label="Learn more"><div><h4>Watch</h4><ul><li><a href="https://www.youtube.com/watch?v=bh7uUbdI21Y" target="_blank" rel="noopener">What are the core team types in Team Topologies?</a> <span>· the authors</span></li><li><a href="https://www.youtube.com/watch?v=Wtfs7DfJ-ok" target="_blank" rel="noopener">Understanding Conway's Law</a></li></ul></div><div><h4>Read</h4><ul><li><a href="https://blog.acolyer.org/2019/12/13/how-do-committees-invent/" target="_blank" rel="noopener">How Do Committees Invent?</a> <span>· summary of Conway's 1968 paper</span></li></ul></div></aside>
+</section>
+
+<section id="theseus">
+  <h2>Ship of Theseus</h2>
+  <p class="book">Notes from <cite>How Buildings Learn</cite> (1994) by Stewart Brand</p>
+  <p class="key"><mark>Replace every part over time and the thing can still be itself, because identity lives in form and purpose, not materials.</mark> Plutarch told the story of the Athenians replacing the ship's planks one by one. Brand shows how buildings survive the same way.</p>
+  <h3>Key ideas from the book</h3>
+  <ul class="ideas"><li><strong>Buildings have layers.</strong> Site, structure, skin, services, space plan and stuff. Each changes at a different speed, from centuries for the site to days for furniture.</li><li><strong>Let fast layers change freely.</strong> Buildings last when fast-changing layers can be replaced without tearing down slow ones.</li><li><strong>Low-road buildings adapt best.</strong> Cheap, plain buildings that nobody minds changing often become the most creative places.</li><li><strong>Plans are guesses.</strong> Every building is a prediction about future use, and those predictions are usually wrong, so design for change.</li><li><strong>Maintenance is the real work.</strong> What keeps a building alive is the steady replacement of parts after it's built.</li></ul>
+  <h3>How to use it</h3>
+  <ul><li>Keep the layers users recognise stable (name, main workflows, data) and replace what's underneath gradually.</li><li>Migrate in small steps so the ship keeps sailing, rather than switching everything at once.</li><li>Watch for drift: many small reasonable changes can add up to something nobody designed.</li></ul>
+  <aside class="learn" aria-label="Learn more"><div><h4>Watch</h4><ul><li><a href="https://www.youtube.com/watch?v=AvEqfg2sIH0" target="_blank" rel="noopener">How Buildings Learn, episode 1: "Flow"</a> <span>· Stewart Brand, BBC series</span></li><li><a href="https://www.youtube.com/watch?v=dYAoiLhOuao" target="_blank" rel="noopener">Metaphysics: Ship of Theseus</a> <span>· Jennifer Wang, Stanford</span></li></ul></div><div><h4>Read</h4><ul><li><a href="https://en.wikipedia.org/wiki/Ship_of_Theseus" target="_blank" rel="noopener">Ship of Theseus</a> <span>· Wikipedia</span></li></ul></div></aside>
+</section>
+<div class="stage" id="stage-5"><span>Stage 5</span><h2 class="stage-title">Durable strategy and career growth</h2><p>Bet on what lasts, grow without stalling, and play long-term games.</p></div>
+<section id="lindy">
+  <h2>Lindy effect</h2>
+  <p class="book">Notes from <cite>Antifragile</cite> (2012) by Nassim Nicholas Taleb</p>
+  <p class="key"><mark>For things that don't wear out, like ideas, books and technologies, the longer something has lasted, the longer it is likely to last.</mark></p>
+  <h3>Key ideas from the book</h3>
+  <ul class="ideas"><li><strong>Fragile, robust, antifragile.</strong> Fragile things break under stress, robust things resist it, and antifragile things get stronger from it, like muscles.</li><li><strong>The Lindy effect.</strong> For perishable things like people, each extra day means less time left. For non-perishable things like ideas, each extra day of survival suggests a longer future.</li><li><strong>Beware the new.</strong> Taleb warns against loving things just because they're new; time filters out what doesn't work.</li><li><strong>Subtract before you add.</strong> Removing harmful things often does more good than adding clever new ones.</li><li><strong>The barbell.</strong> Keep most of your risk very safe and a small part very bold, and avoid the risky middle.</li><li><strong>Keep options open.</strong> Choices that cost little and could pay off a lot let you benefit from uncertainty.</li><li><strong>Skin in the game.</strong> Trust people who bear the consequences of their own advice.</li></ul>
+  <h3>How to use it</h3>
+  <ul><li>Favour old books that are still read, and long-lived tools and skills.</li><li>Build on needs that don't change; treat the current format as replaceable.</li><li>Watch out for survivorship bias: you only see what survived.</li></ul>
+  <aside class="learn" aria-label="Learn more"><div><h4>Watch</h4><ul><li><a href="https://www.youtube.com/watch?v=S3REdLZ8Xis" target="_blank" rel="noopener">Antifragile: Things That Gain from Disorder</a> <span>· Nassim Taleb, Authors at Google</span></li><li><a href="https://www.youtube.com/watch?v=ppHMrM0dYdI" target="_blank" rel="noopener">What is the Lindy Effect? How Things Age in Reverse</a></li></ul></div><div><h4>Read</h4><ul><li><a href="https://en.wikipedia.org/wiki/Lindy_effect" target="_blank" rel="noopener">Lindy effect</a> <span>· Wikipedia</span></li></ul></div></aside>
+</section>
+
+<section id="peter">
+  <h2>Peter principle</h2>
+  <p class="book">Notes from <cite>The Peter Principle</cite> (1969) by Laurence J. Peter and Raymond Hull</p>
+  <p class="key"><mark>In a hierarchy, people keep getting promoted until they reach a job they can't do well, and then they stay there.</mark> The book was written as satire but became a bestseller because readers recognised it.</p>
+  <h3>Key ideas from the book</h3>
+  <ul class="ideas"><li><strong>The level of incompetence.</strong> Success in one job is rewarded with a harder, different job, until the person finally lands in one they can't do.</li><li><strong>Who does the work.</strong> Over time, the useful work is done by people who haven't yet reached their level of incompetence.</li><li><strong>Kicked upstairs.</strong> Struggling people are often moved to grand-sounding but harmless roles, or sideways with a longer title, rather than demoted.</li><li><strong>Extreme competence can be punished too.</strong> Hierarchies value fitting in, so the exceptionally good can be seen as disruptive.</li><li><strong>Creative incompetence.</strong> Peter suggested deliberately avoiding the final promotion that would take you out of work you're good at.</li></ul>
+  <h3>How to use it</h3>
+  <ul><li>Promote for the next role's skills, tested through trial projects or acting periods.</li><li>Offer an expert career path so people can grow without managing others.</li><li>A 2018 study of sales firms found the best salespeople were most likely to be promoted, and made worse managers.</li></ul>
+  <aside class="learn" aria-label="Learn more"><div><h4>Watch</h4><ul><li><a href="https://www.youtube.com/watch?v=Oq9_5aZI1iA" target="_blank" rel="noopener">The Peter Principle explained by author Dr Laurence J. Peter</a> <span>· 1974 interview</span></li></ul></div><div><h4>Read</h4><ul><li><a href="https://www.nber.org/digest/may18/peter-principle-isnt-just-real-its-costly" target="_blank" rel="noopener">The Peter Principle Isn't Just Real, It's Costly</a> <span>· NBER summary of the 2018 study</span></li></ul></div></aside>
+</section>
+
+<section id="game-theory">
+  <h2>Game theory</h2>
+  <p class="book">Notes from <cite>The Art of Strategy</cite> (2008) by Avinash Dixit and Barry Nalebuff</p>
+  <p class="key"><mark>Your best move depends on what others will do, and they're thinking about you too.</mark></p>
+  <h3>Key ideas from the book</h3>
+  <ul class="ideas"><li><strong>Look forward, reason backward.</strong> When moves take turns, picture where each path ends and work back to your first move.</li><li><strong>Use dominant strategies.</strong> If one choice is best whatever others do, take it. Rule out choices that are always worse.</li><li><strong>Find the equilibrium.</strong> A Nash equilibrium is where no one gains by changing their move alone. It's stable, but not always good.</li><li><strong>Escaping the Prisoner's Dilemma.</strong> Cooperation lasts when cheating can be spotted and punished and the game repeats. Tit-for-tat (start nice, then copy the other side) does well.</li><li><strong>Be unpredictable when needed.</strong> Like a penalty taker, mix your moves so opponents can't exploit a pattern.</li><li><strong>Make credible commitments.</strong> Threats and promises only work if people believe you'll follow through, sometimes by deliberately cutting off your own way back.</li><li><strong>Signal and screen.</strong> Costly actions show what you know; well-designed choices make others reveal what they know.</li></ul>
+  <h3>How to use it</h3>
+  <ul><li>In a negotiation, map players, options, payoffs, and whether you'll meet again.</li><li>Look for Prisoner's Dilemmas and ask what would change the payoffs.</li><li>When you set prices or rules, you're designing the game.</li></ul>
+  <aside class="learn" aria-label="Learn more"><div><h4>Watch</h4><ul><li><a href="https://www.youtube.com/watch?v=PCcVODWm-oY" target="_blank" rel="noopener">Game Theory and Oligopoly: Crash Course Economics #26</a></li><li><a href="https://www.youtube.com/playlist?list=PL6EF60E1027E1A10B" target="_blank" rel="noopener">Game Theory with Ben Polak</a> <span>· free Yale course</span></li></ul></div><div><h4>Read</h4><ul><li><a href="https://ncase.me/trust/" target="_blank" rel="noopener">The Evolution of Trust</a> <span>· interactive, about 30 minutes</span></li></ul></div></aside>
+</section>
+
+<section id="naval">
+  <h2>The Almanack of Naval Ravikant</h2>
+  <p class="book">Notes from <cite>The Almanack of Naval Ravikant</cite> (2020) by Eric Jorgenson</p>
+  <p class="key"><mark>Wealth comes from specific knowledge, multiplied by leverage, guided by judgement, over a long time.</mark> Jorgenson collected Naval Ravikant's tweets, essays and interviews into one book on wealth and happiness.</p>
+  <h3>Key ideas from the book</h3>
+  <ul class="ideas"><li><strong>Specific knowledge.</strong> Knowledge that can't be taught in a course because it grows from your own curiosity and experience. It often feels like play to you and work to others.</li><li><strong>Leverage.</strong> Labour and capital need someone's permission. Code and media don't, and they keep working while you sleep.</li><li><strong>Accountability.</strong> Take risks under your own name; being accountable for results lets you earn from them.</li><li><strong>Judgement.</strong> With leverage, being right matters more than working longer hours.</li><li><strong>Long-term games.</strong> Play long-term games with long-term people. Wealth, relationships and knowledge all compound.</li><li><strong>Wealth, not status.</strong> Wealth is assets that earn while you sleep, and creating it helps others. Status is a ranking, so someone has to lose.</li><li><strong>Happiness is a skill.</strong> It can be learned. Desires are agreements to be unhappy until you get something, so choose them carefully.</li></ul>
+  <h3>How to use it</h3>
+  <ul><li>Notice what feels easy to you but hard to others; that's a clue to your specific knowledge.</li><li>Combine two or three rare skills, and share your work publicly.</li><li>Ask of any task: will this keep paying off after I stop?</li></ul>
+  <aside class="learn" aria-label="Learn more"><div><h4>Watch</h4><ul><li><a href="https://www.youtube.com/watch?v=1-TZqOsVCNM" target="_blank" rel="noopener">How to Get Rich</a> <span>· Naval's own podcast, full episode</span></li></ul></div><div><h4>Read</h4><ul><li><a href="https://nav.al/rich" target="_blank" rel="noopener">How to Get Rich</a> <span>· full transcript on nav.al</span></li></ul></div></aside>
+</section>
+<div class="stage" id="study"><h2 class="stage-title">Study</h2><p>The books, and a week-by-week plan.</p></div>
+<section id="books">
+  <h2>The books behind these notes</h2>
+  <p class="key">One book per concept, in study order. If you only read three, start with <cite>Thinking, Fast and Slow</cite>, <cite>Thinking in Systems</cite> and <cite>Influence</cite>.</p>
+  <div class="scroll"><table class="stack"><thead><tr><th>Stage</th><th>Concept</th><th>Book</th></tr></thead><tbody><tr><td data-l="Stage">Stage 1</td><td data-l="Concept"><a href="#feynman">Feynman's rules</a></td><td data-l="Book"><cite>Surely You're Joking, Mr. Feynman!</cite> (1985) and <cite>What Do You Care What Other People Think?</cite> (1988) by Richard Feynman with Ralph Leighton</td></tr><tr><td data-l="Stage">Stage 1</td><td data-l="Concept"><a href="#first-principles">First principles</a></td><td data-l="Book"><cite>Think Like a Rocket Scientist</cite> (2020) by Ozan Varol</td></tr><tr><td data-l="Stage">Stage 1</td><td data-l="Concept"><a href="#potato">Potato paradox</a></td><td data-l="Book"><cite>Innumeracy</cite> (1988) by John Allen Paulos; the potato puzzle appears in his <cite>A Mathematician Reads the Newspaper</cite> (1995)</td></tr><tr><td data-l="Stage">Stage 1</td><td data-l="Concept"><a href="#decisions">Metacognition</a></td><td data-l="Book"><cite>Thinking in Bets</cite> (2018) by Annie Duke</td></tr><tr><td data-l="Stage">Stage 2</td><td data-l="Concept"><a href="#behavioural">Behavioural economics</a></td><td data-l="Book"><cite>Thinking, Fast and Slow</cite> (2011) by Daniel Kahneman</td></tr><tr><td data-l="Stage">Stage 2</td><td data-l="Concept"><a href="#habits">Habits and environment</a></td><td data-l="Book"><cite>Atomic Habits</cite> (2018) by James Clear</td></tr><tr><td data-l="Stage">Stage 2</td><td data-l="Concept"><a href="#sales">Sales psychology</a></td><td data-l="Book"><cite>Influence: The Psychology of Persuasion</cite> (1984, expanded edition 2021) by Robert Cialdini</td></tr><tr><td data-l="Stage">Stage 3</td><td data-l="Concept"><a href="#systems">Systems thinking</a></td><td data-l="Book"><cite>The Fifth Discipline</cite> (1990) by Peter Senge</td></tr><tr><td data-l="Stage">Stage 3</td><td data-l="Concept"><a href="#stocks">Stocks and flows</a></td><td data-l="Book"><cite>Thinking in Systems: A Primer</cite> (2008) by Donella Meadows</td></tr><tr><td data-l="Stage">Stage 3</td><td data-l="Concept"><a href="#reinforcing">Reinforcing loops</a></td><td data-l="Book"><cite>Thinking in Systems</cite> by Donella Meadows</td></tr><tr><td data-l="Stage">Stage 3</td><td data-l="Concept"><a href="#balancing">Balancing loops and delays</a></td><td data-l="Book"><cite>Thinking in Systems</cite> by Donella Meadows</td></tr><tr><td data-l="Stage">Stage 3</td><td data-l="Concept"><a href="#second-order">Second-order thinking</a></td><td data-l="Book"><cite>The Great Mental Models, Volume 1</cite> (2019) by Shane Parrish and Rhiannon Beaubien</td></tr><tr><td data-l="Stage">Stage 3</td><td data-l="Concept"><a href="#leverage">Leverage</a></td><td data-l="Book"><cite>Thinking in Systems</cite> by Donella Meadows, and her essay "Leverage Points: Places to Intervene in a System" (1997)</td></tr><tr><td data-l="Stage">Stage 3</td><td data-l="Concept"><a href="#inputs">Input metrics</a></td><td data-l="Book"><cite>Working Backwards</cite> (2021) by Colin Bryar and Bill Carr</td></tr><tr><td data-l="Stage">Stage 3</td><td data-l="Concept"><a href="#principles">Principles and traps</a></td><td data-l="Book"><cite>Thinking in Systems</cite> by Donella Meadows and <cite>The Fifth Discipline</cite> by Peter Senge</td></tr><tr><td data-l="Stage">Stage 4</td><td data-l="Concept"><a href="#murphy">Murphy's law</a></td><td data-l="Book"><cite>The Checklist Manifesto</cite> (2009) by Atul Gawande</td></tr><tr><td data-l="Stage">Stage 4</td><td data-l="Concept"><a href="#chesterton">Chesterton's fence</a></td><td data-l="Book"><cite>Seeing Like a State</cite> (1998) by James C. Scott</td></tr><tr><td data-l="Stage">Stage 4</td><td data-l="Concept"><a href="#conway">Conway's law</a></td><td data-l="Book"><cite>Team Topologies</cite> (2019) by Matthew Skelton and Manuel Pais</td></tr><tr><td data-l="Stage">Stage 4</td><td data-l="Concept"><a href="#theseus">Ship of Theseus</a></td><td data-l="Book"><cite>How Buildings Learn</cite> (1994) by Stewart Brand</td></tr><tr><td data-l="Stage">Stage 5</td><td data-l="Concept"><a href="#lindy">Lindy effect</a></td><td data-l="Book"><cite>Antifragile</cite> (2012) by Nassim Nicholas Taleb</td></tr><tr><td data-l="Stage">Stage 5</td><td data-l="Concept"><a href="#peter">Peter principle</a></td><td data-l="Book"><cite>The Peter Principle</cite> (1969) by Laurence J. Peter and Raymond Hull</td></tr><tr><td data-l="Stage">Stage 5</td><td data-l="Concept"><a href="#game-theory">Game theory</a></td><td data-l="Book"><cite>The Art of Strategy</cite> (2008) by Avinash Dixit and Barry Nalebuff</td></tr><tr><td data-l="Stage">Stage 5</td><td data-l="Concept"><a href="#naval">Naval Ravikant</a></td><td data-l="Book"><cite>The Almanack of Naval Ravikant</cite> (2020) by Eric Jorgenson</td></tr></tbody></table></div>
+  <p>Also useful for learning itself: <cite>Make It Stick</cite> by Brown, Roediger and McDaniel.</p>
+</section>
+<section id="plan">
+  <h2>11-week study plan</h2>
+  <p class="key">Follow the stages in order. Tick off each week; progress is saved in this browser.</p>
+  <ul class="plan" id="planList"><li><input type="checkbox" id="w0" aria-label="Week 0 done"><span class="wk">Week 0</span><span class="what"><strong>Learning to learn.</strong> Watch Oakley's talk; skim <cite>Make It Stick</cite>; start a decision journal.</span></li><li><input type="checkbox" id="w1" aria-label="Week 1 done"><span class="wk">Week 1</span><span class="what"><strong>Stage 1.</strong> Feynman's rules and first principles; explain each aloud without notes.</span></li><li><input type="checkbox" id="w2" aria-label="Week 2 done"><span class="wk">Week 2</span><span class="what"><strong>Stage 1.</strong> Thinking in Bets and the potato paradox; log your confidence on three decisions.</span></li><li><input type="checkbox" id="w3" aria-label="Week 3 done"><span class="wk">Week 3</span><span class="what"><strong>Stage 2.</strong> <cite>Thinking, Fast and Slow</cite>, parts 1 and 2; spot biases in daily life.</span></li><li><input type="checkbox" id="w4" aria-label="Week 4 done"><span class="wk">Week 4</span><span class="what"><strong>Stage 2.</strong> <cite>Atomic Habits</cite> and <cite>Influence</cite>; redesign one habit and one sign-up flow.</span></li><li><input type="checkbox" id="w5" aria-label="Week 5 done"><span class="wk">Week 5</span><span class="what"><strong>Stage 3.</strong> Systems thinking, stocks and flows, reinforcing loops; draw one loop a day.</span></li><li><input type="checkbox" id="w6" aria-label="Week 6 done"><span class="wk">Week 6</span><span class="what"><strong>Stage 3.</strong> Balancing loops, delays, leverage and the system traps.</span></li><li><input type="checkbox" id="w7" aria-label="Week 7 done"><span class="wk">Week 7</span><span class="what"><strong>Stage 3.</strong> Second-order thinking and input metrics; pick three inputs for something you own.</span></li><li><input type="checkbox" id="w8" aria-label="Week 8 done"><span class="wk">Week 8</span><span class="what"><strong>Stage 4.</strong> Murphy's law and Chesterton's fence; write a release checklist and trace one old rule.</span></li><li><input type="checkbox" id="w9" aria-label="Week 9 done"><span class="wk">Week 9</span><span class="what"><strong>Stage 4.</strong> Conway's law and the Ship of Theseus; sketch your team structure next to your system.</span></li><li><input type="checkbox" id="w10" aria-label="Week 10 done"><span class="wk">Week 10</span><span class="what"><strong>Stage 5.</strong> Lindy effect, Peter principle, game theory and the Naval almanack; run one real decision through all five stages.</span></li></ul>
+  <div class="note"><b>Questions for any decision, stage by stage:</b> What is actually true? How will people really behave? What system is it part of, and what happens next? What could go wrong, and why does the current way exist? Will it last?</div>
+</section>
+</div>
+</main>
+</div>
+
+<script>
+{
+  const KEY='mm-notes-plan';
+  const get=k=>{try{return localStorage.getItem(k)}catch(e){return null}};
+  const put=(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}};
+  const boxes=[...document.querySelectorAll('#planList input')];
+  let saved={};try{saved=JSON.parse(get(KEY)||'{}')}catch(e){}
+  const render=()=>{
+    let n=0;boxes.forEach(b=>{b.closest('li').classList.toggle('done',b.checked);if(b.checked)n++});
+    document.getElementById('progText').textContent='Plan: '+n+' of '+boxes.length+' weeks';
+    document.getElementById('progBar').style.width=(n/boxes.length*100)+'%';
+  };
+  boxes.forEach(b=>{b.checked=!!saved[b.id];b.addEventListener('change',()=>{saved[b.id]=b.checked;put(KEY,JSON.stringify(saved));render()})});
+  render();
+
+  const toc=document.getElementById('toc'),btn=document.getElementById('tocBtn');
+  const setOpen=o=>{toc.classList.toggle('open',o);btn.setAttribute('aria-expanded',o);btn.textContent=o?'Close':'Contents'};
+  btn.addEventListener('click',()=>setOpen(!toc.classList.contains('open')));
+  toc.addEventListener('click',e=>{if(e.target.closest('a'))setOpen(false)});
+  document.addEventListener('keydown',e=>{if(e.key==='Escape')setOpen(false)});
+
+  const links=[...toc.querySelectorAll('a.item')];
+  const secs=links.map(a=>document.querySelector(a.getAttribute('href')));
+  const spy=()=>{
+    const y=window.scrollY+140;let idx=0;
+    secs.forEach((s,i)=>{if(s&&s.offsetTop<=y)idx=i});
+    links.forEach((a,i)=>{const on=i===idx;a.classList.toggle('active',on);if(on)a.setAttribute('aria-current','true');else a.removeAttribute('aria-current')});
+  };
+  addEventListener('scroll',spy,{passive:true});spy();
+}
+</script>
+</body>
+</html>
