@@ -121,8 +121,10 @@
     1: [["🧠 Mental models", "/discovery-deepak"], ["🎤 Discovery questionnaire", "/discovery"], ["📋 26 Nov assignment", "/assignment"],
         ["🧭 Discovery PRD", "/prd"], ["🗂 Interviews & research", "/supporting"]],
     2: [["🗓 Week 2 timeline and decisions", "/week-2-timeline"], ["🧾 Summary: how we got here", "/summary"], ["🍽 Food Passport prototype", "/food-passport"], ["🧭 Food Passport PRD", "/prd?week=2"], ["🗂 Week 2 documents", "/supporting?week=2"]],
-    4: [["🧠 Deepak discovery mantras", "/discovery-deepak"]]
+    4: [["🧠 Deepk discovery mantras", "/discovery-deepak"]]
   };
+  // Weeks with no classes: no dates are listed, only the label and any documents.
+  const NO_CLASS_WEEKS = { 4: "Building our solutions" };
   const HUES = ["#0071e3","#5856d6","#8944ab","#d30f45","#c93400","#248a3d","#0e7a8d","#0071a4","#7f6545"];
   const pad = n => String(n).padStart(2, "0");
   const key = d => `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`;
@@ -134,7 +136,7 @@
     const days = [];
     for (let i = 0; i < 7; i++) {
       const day = new Date(y, m - 1, d + w * 7 + i);
-      if (CONFIG.classDays.includes(day.getDay())) days.push(day);
+      if (!NO_CLASS_WEEKS[w + 1] && CONFIG.classDays.includes(day.getDay())) days.push(day);
     }
     weeks.push(days);
   }
@@ -171,8 +173,8 @@
       ${done ? `<button class="btn full" onclick="downloadAll()">⬇ Download all notes</button>` : ""}
       ${weeks.map((days, w) => {
         const wk = days.map(key);
-        return `<details style="--hue:${HUES[w % HUES.length]}" ${wk.includes(cur) ? "open" : ""}>
-          <summary><span class="chip">${w + 1}</span>Week ${w + 1}<span class="count">${wk.filter(has).length}/${wk.length}</span></summary>
+        return `<details style="--hue:${HUES[w % HUES.length]}" ${wk.includes(cur) || NO_CLASS_WEEKS[w + 1] ? "open" : ""}>
+          <summary><span class="chip">${w + 1}</span>Week ${w + 1}<span class="count">${NO_CLASS_WEEKS[w + 1] || `${wk.filter(has).length}/${wk.length}`}</span></summary>
           <div class="days">${days.map(dt => {
             const k = key(dt);
             return `<a class="day ${has(k) ? "" : "empty"} ${k === cur ? "active" : ""}" href="#${k}">
